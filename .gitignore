@@ -20,3 +20,6 @@ robots.txt
 llms.txt
 articles/
 zh/
+
+# 例外：知识库在线发布副本（docs/share/index.html 需要跟踪以便重发）
+!docs/share/index.html
