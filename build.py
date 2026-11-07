@@ -20,6 +20,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_NAME = "CXDMO"
 DOMAIN = "https://cxdmo.com"
 
+# IndexNow 密钥（Bing / Yandex / Naver 等即时索引协议）。
+# 密钥同时作为「验证文件名」与「文件内容」：构建后部署于 https://cxdmo.com/<key>.txt，
+# 搜索引擎首次校验该文件即确认站点所有权；新文章上线后用 submit_indexnow.py 推送 URL。
+# 切勿改动此值——改了需重新在 Bing Webmaster Tools 里更新密钥。
+INDEXNOW_KEY = "9dd68b70-7253-463b-8237-663621e6c172"
+
 # Google Analytics 4（GA）跟踪挂钩：填入 GA4 媒体资源的 Measurement ID（形如 G-XXXXXXX）后，
 # 全站自动加载 gtag.js；留空则不加载任何跟踪代码。
 GA_MEASUREMENT_ID = "G-G6E4LDGGKG"
@@ -1620,6 +1626,10 @@ def build():
         f"- {max(a['date'] for a in articles)}",
     ]
     files["llms.txt"] = "\n".join(llms_lines) + "\n"
+
+    # IndexNow 验证密钥文件：密钥即文件名与内容，部署后位于 https://cxdmo.com/<key>.txt，
+    # 供 Bing/Yandex/Naver 等校验站点所有权；URL 推送见 submit_indexnow.py。
+    files[f"{INDEXNOW_KEY}.txt"] = INDEXNOW_KEY
 
     for path, content in files.items():
         full = os.path.join(ROOT, "dist", path)
