@@ -349,7 +349,7 @@ T = {
     "zh": {
         "nav": [("index.html", "首页", "Home"), ("news.html", "资讯", "News"),
                 ("companies.html", "企业", "Companies"), ("capacity.html", "数据库", "Data"),
-                ("topics.html", "专题", "Reports"), ("about.html", "关于", "About")],
+                ("topics.html", "专题", "Reports"), ("metrics.html", "指标", "Metrics"), ("about.html", "关于", "About")],
         "hero_kicker": "CXDMO INDUSTRY NEWS · 行业资讯门户",
         "hero_h1": "追踪全球 CXDMO 产业脉动",
         "hero_sub": '聚焦药明康德、药明生物、药明合联、康龙化成、凯莱英、博腾等中国 CXDMO 龙头，<br class="br">以及三星生物、Lonza 等全球前沿 CDMO 的财报、产能、并购与合作动态。',
@@ -393,11 +393,21 @@ T = {
         "cap_related": "相关动态", "cap_related_en": "Related",
         "cap_note_title": "数据说明", "cap_note_title_en": "Notes",
         "cap_note": "产能数值来自各公司官网、财报与官方新闻稿（{asof}）。带「未公开聚合」者表示公司未披露单一总产能，仅列出反应器规格；标 * 为非生物药 CDMO（药明康德以小分子 CRDMO 为主、英矽智能为 AI 药物发现），仅供对照。",
+        "metrics_h1": "CDMO 关键指标 2026", "metrics_h1_en": "Key Metrics 2026",
+        "metrics_sub": "一份可被引用的行业快照：汇总 cxdmo.com 追踪的 CXDMO 企业 2026 年关键经营信号——营收与订单、产能与新模态、并购与合作，每条均链接原始报道。",
+        "metrics_asof": "数据截至",
+        "metrics_band_title": "关键数字",
+        "metrics_section": "企业关键信号", "metrics_section_en": "Company Signals",
+        "metrics_company": "企业", "metrics_ticker": "代码", "metrics_signal": "2026 关键信号", "metrics_latest": "最新", "metrics_src": "来源",
+        "metrics_note_title": "数据说明",
+        "metrics_note": "本页信号取自 cxdmo.com 对各公司的「最新一篇」报道摘要；数值以各公司财报、公告与主流财经/行业媒体公开报道为准，每条均附原始来源链接。产能口径见「数据库」页。",
+        "metrics_cite_title": "引用与来源",
+        "metrics_cite": "本页为 cxdmo.com 编辑部整理的 CXDMO 行业数据快照，数据来自公司财报、公告与公开报道（每条附来源）。如需引用，请注明：cxdmo.com · CXDMO 关键指标 2026。",
     },
     "en": {
         "nav": [("index.html", "Home", ""), ("news.html", "News", ""),
                 ("companies.html", "Companies", ""), ("capacity.html", "Data", ""),
-                ("topics.html", "Reports", ""), ("about.html", "About", "")],
+                ("topics.html", "Reports", ""), ("metrics.html", "Metrics", ""), ("about.html", "About", "")],
         "hero_kicker": "CXDMO INDUSTRY NEWS",
         "hero_h1": "Tracking the Global CXDMO Pulse",
         "hero_sub": 'Covering WuXi AppTec, WuXi Biologics, WuXi XDC, Pharmaron, Asymchem and Porton — China\u2019s CXDMO leaders —<br class="br">plus Samsung Biologics, Lonza and the global CDMO frontier: results, capacity, M&A and partnerships.',
@@ -442,6 +452,16 @@ T = {
         "co_desc": "Profiles and latest updates for WuXi AppTec, WuXi Biologics, WuXi XDC, Pharmaron, Asymchem, Porton, Samsung Biologics and Lonza.",
         "about_title": "About — CXDMO",
         "about_desc": "CXDMO news portal: positioning, coverage and content sources.",
+        "metrics_h1": "CDMO Key Metrics 2026", "metrics_h1_en": "",
+        "metrics_sub": "A citable industry snapshot: the 2026 key operating signals of the CXDMOs tracked by cxdmo.com — revenue & orders, capacity & new modalities, M&A & partnerships — each linked to its original report.",
+        "metrics_asof": "As of",
+        "metrics_band_title": "Key Figures",
+        "metrics_section": "Company Signals", "metrics_section_en": "",
+        "metrics_company": "Company", "metrics_ticker": "Ticker", "metrics_signal": "2026 Key Signal", "metrics_latest": "Latest", "metrics_src": "Source",
+        "metrics_note_title": "Notes",
+        "metrics_note": "Each signal is the summary of cxdmo.com's latest story on that company. Figures follow each company's filings, announcements and mainstream financial/industry reporting; every row links to its original source. Capacity figures follow the 'Data' page.",
+        "metrics_cite_title": "Citation & Sources",
+        "metrics_cite": "This page is a CXDMO industry data snapshot compiled by the cxdmo.com editorial team from company filings, announcements and public reporting (each with a source link). To cite, please attribute: cxdmo.com · CDMO Key Metrics 2026.",
     },
 }
 
@@ -679,7 +699,8 @@ def page(lang, title, desc, active, content, p="index.html", extra_head=""):
         <a href="{lang_path(lang, 'news.html')}">{t["nav"][1][1]}</a>
         <a href="{lang_path(lang, 'companies.html')}">{t["nav"][2][1]}</a>
         <a href="{lang_path(lang, 'capacity.html')}">{t["nav"][3][1]}</a>
-        <a href="{lang_path(lang, 'about.html')}">{t["nav"][4][1]}</a>
+        <a href="{lang_path(lang, 'topics.html')}">{t["nav"][4][1]}</a>
+        <a href="{lang_path(lang, 'metrics.html')}">{t["nav"][5][1]}</a>
       </div>
     <div class="footer-col">
       <h4>{t["footer_decl"]}</h4>
@@ -1203,6 +1224,114 @@ def topics_jsonld(lang):
     return _jsonld(data)
 
 
+# ---------------- 可引用数据页（CXDMO Key Metrics 2026）----------------
+def metrics_jsonld(lang):
+    """数据页 Dataset 结构化数据：强化 GEO / 被引用时的实体识别。"""
+    asof = max(a["date"] for a in articles)
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": T[lang]["metrics_h1"],
+        "description": T[lang]["metrics_sub"],
+        "creator": {"@type": "Organization", "name": "CXDMO", "url": DOMAIN},
+        "datePublished": asof,
+        "dateModified": asof,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "url": f"{DOMAIN}{lang_path(lang, 'metrics.html')}",
+    }
+    return _jsonld(data)
+
+
+def build_metrics(lang):
+    """可引用数据页：头部关键数字 + 各追踪企业「最新一篇」报道信号表 + 引用说明。
+    每条信号/来源均链接到原始报道，便于同行与媒体自然引用（外链建设杠杆页）。"""
+    t = T[lang]
+    asof = max(a["date"] for a in articles)
+
+    # 头部关键数字（均来自已收录报道，附来源链接）
+    band_items = [
+        (str(len(COMPANIES)), t["co_h1"] if lang == "zh" else "Companies Tracked",
+         lang_path(lang, "companies.html")),
+        (str(len(articles)), "收录资讯" if lang == "zh" else "Stories Tracked",
+         lang_path(lang, "news.html")),
+        ("¥767亿" if lang == "zh" else "¥76.7B", "药明康德在手订单" if lang == "zh" else "WuXi AppTec backlog",
+         lang_path(lang, "articles/wuxi-apptec-investor-day-2026.html")),
+        ("+30%", "康龙化成新签订单" if lang == "zh" else "Pharmaron new orders",
+         lang_path(lang, "articles/pharmaron-q3-2026.html")),
+        ("4→9", "Lonza 美国基地" if lang == "zh" else "Lonza US sites",
+         lang_path(lang, "articles/lonza-merck-us-cdmo-2026.html")),
+    ]
+    band = "".join(
+        f'<div class="cap-stat"><b>{esc(v)}</b>'
+        f'<span><a href="{esc(href)}">{esc(label)} ↗</a></span></div>'
+        for v, label, href in band_items)
+
+    # 企业关键信号表：取每家公司「最新一篇」报道摘要
+    rows = []
+    for c in COMPANIES:
+        cz = c["name"]
+        cands = [a for a in articles if cz in a.get("company", "") or a.get("company", "") in cz]
+        latest = max(cands, key=lambda a: a["date"]) if cands else None
+        if latest:
+            sig = (f'<a href="{lang_path(lang, "articles/" + latest["id"] + ".html")}">'
+                   f'{esc(a_summary(latest, lang))}</a>')
+            src = (f'<a href="{esc(a_source_url(latest, lang))}" target="_blank" rel="noopener">'
+                   f'{esc(a_source(latest, lang))} ↗</a>')
+            latest_date = date_of(latest["date"], lang)
+        else:
+            sig, src, latest_date = "—", "—", "—"
+        name = c["name_en"] if lang == "en" else c["name"]
+        rows.append(f'''<tr>
+          <td>{esc(name)}</td>
+          <td>{esc(c["ticker"])}</td>
+          <td>{sig}</td>
+          <td>{latest_date}</td>
+          <td>{src}</td>
+        </tr>''')
+    table = f'''<div class="tbl-wrap"><table class="cmp">
+      <thead><tr>
+        <th>{t["metrics_company"]}</th><th>{t["metrics_ticker"]}</th>
+        <th>{t["metrics_signal"]}</th><th>{t["metrics_latest"]}</th><th>{t["metrics_src"]}</th>
+      </tr></thead>
+      <tbody>{''.join(rows)}</tbody>
+    </table></div>'''
+
+    crosslinks = (f'<p class="cap-note">{esc(t["metrics_note"])} '
+                  f'<a href="{lang_path(lang, "capacity.html")}">'
+                  f'{("产能口径见数据库页" if lang == "zh" else "Capacity figures follow the Data page")}</a> · '
+                  f'<a href="{lang_path(lang, "companies.html")}">'
+                  f'{("完整企业档案见企业名录" if lang == "zh" else "Full profiles on the Companies page")}</a></p>')
+
+    content = f'''
+<section class="page-head">
+  <div class="wrap">
+    <h1>{esc(t["metrics_h1"])} <span>{esc(t["metrics_h1_en"])}</span></h1>
+    <p>{esc(t["metrics_sub"])}</p>
+  </div>
+</section>
+<main class="wrap">
+  <section class="section">
+    <div class="section-head"><h2>{esc(t["metrics_band_title"])}<span>{esc(t["metrics_asof"])} {esc(asof)}</span></h2></div>
+    <div class="cap-summary">{band}</div>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>{esc(t["metrics_section"])}<span>{esc(t["metrics_section_en"])}</span></h2></div>
+    {table}
+    {crosslinks}
+  </section>
+  <section class="section">
+    <div class="cap-notes">
+      <h3>{esc(t["metrics_cite_title"])}</h3>
+      <p>{esc(t["metrics_cite"])}</p>
+    </div>
+  </section>
+</main>'''
+    title = t["metrics_h1"] + " — CXDMO"
+    desc = t["metrics_sub"]
+    return page(lang, title, desc, "metrics.html", content, "metrics.html",
+                extra_head=metrics_jsonld(lang))
+
+
 # ---------------- 文章页 ----------------
 def build_article(lang, a):
     t = T[lang]
@@ -1544,6 +1673,7 @@ def build():
         files[f"{pfx}companies.html"] = build_companies(lang)
         files[f"{pfx}capacity.html"] = build_capacity(lang)
         files[f"{pfx}topics.html"] = build_topics(lang)
+        files[f"{pfx}metrics.html"] = build_metrics(lang)
         files[f"{pfx}about.html"] = build_about(lang)
         for a in articles:
             files[f"{pfx}articles/{a['id']}.html"] = build_article(lang, a)
@@ -1577,7 +1707,7 @@ def build():
         return s
 
     # 静态页：双语各列一次（带全量 hreflang 交替）
-    for pname in ("", "news.html", "companies.html", "capacity.html", "topics.html", "about.html"):
+    for pname in ("", "news.html", "companies.html", "capacity.html", "topics.html", "metrics.html", "about.html"):
         en_loc, zh_loc = _alt_pair(pname)
         sm += _url(en_loc, None, en_loc, zh_loc)
         sm += _url(zh_loc, None, en_loc, zh_loc)
@@ -1606,6 +1736,7 @@ def build():
         f"- [News]({DOMAIN}/news.html): filterable by segment, category and keyword.",
         f"- [Companies]({DOMAIN}/companies.html): profiles for {len(COMPANIES)} tracked CXDMO organizations.",
         f"- [In-Depth Reports]({DOMAIN}/topics.html): the 2026 Q3 deep-dive series (6 reports) on CXDMO trends.",
+        f"- [Key Metrics 2026]({DOMAIN}/metrics.html): a citable snapshot of tracked CXDMOs' 2026 operating signals (revenue, orders, capacity, M&A).",
         f"- [About]({DOMAIN}/about.html): what is a CXDMO, sources and disclaimer.",
         "",
         "## Companies tracked",
