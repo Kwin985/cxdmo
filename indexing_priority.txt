@@ -15,6 +15,13 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 11/12 高价值分析文 3 篇（GLP-1/多肽 CDMO 淘金热、ADC CDMO 竞争图谱、2026复盘与2027前瞻，中英双语，优先提交）
+https://cxdmo.com/zh/articles/peptide-glp1-cdmo-2026.html
+https://cxdmo.com/articles/peptide-glp1-cdmo-2026.html
+https://cxdmo.com/zh/articles/adc-cdmo-landscape-2026.html
+https://cxdmo.com/articles/adc-cdmo-landscape-2026.html
+https://cxdmo.com/zh/articles/cdmo-2027-outlook-2026.html
+https://cxdmo.com/articles/cdmo-2027-outlook-2026.html
 # 11/07 常规更新 3 篇（药明康德开放日 / 康龙化成Q3订单 / Lonza收购Merck美国CDMO资产，中英双语，优先提交）
 https://cxdmo.com/zh/articles/wuxi-apptec-investor-day-2026.html
 https://cxdmo.com/articles/wuxi-apptec-investor-day-2026.html
@@ -91,4 +98,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 272 条：131 篇×2 语言 + 5 静态页×2）
+# （当前共 282 条：134 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
