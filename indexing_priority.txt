@@ -15,6 +15,11 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 11/16 多肽专题 2 篇（二线CDMO订单转化率、多肽原料药vs CDMO两门生意，中英双语，优先提交）
+https://cxdmo.com/zh/articles/peptide-conversion-q3-2026.html
+https://cxdmo.com/articles/peptide-conversion-q3-2026.html
+https://cxdmo.com/zh/articles/peptide-two-businesses-2026.html
+https://cxdmo.com/articles/peptide-two-businesses-2026.html
 # 11/12 高价值分析文 3 篇（GLP-1/多肽 CDMO 淘金热、ADC CDMO 竞争图谱、2026复盘与2027前瞻，中英双语，优先提交）
 https://cxdmo.com/zh/articles/peptide-glp1-cdmo-2026.html
 https://cxdmo.com/articles/peptide-glp1-cdmo-2026.html
@@ -98,4 +103,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 282 条：134 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 286 条：136 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
