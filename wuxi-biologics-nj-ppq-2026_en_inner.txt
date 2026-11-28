@@ -1,0 +1,85 @@
+"wuxi-biologics-nj-ppq-2026": {
+  "title": "WuXi Biologics' U.S. Site in New Jersey Completes Commercial PPQ Campaign",
+  "summary": "WuXi Biologics announced the successful completion of the commercial Process Performance Qualification (PPQ) campaign at MFG18, its drug substance facility in Cranbury, New Jersey, marking the site's entry into commercial manufacturing. MFG18 is expected to reach 13,300 liters by 2027, complementing the 36,000-liter planned capacity in Worcester, Massachusetts.",
+  "source": "WuXi Biologics official WeChat post (Nov 23, 2026), original English text",
+  "source_url": "https://mp.weixin.qq.com/s/iShc3XzVzNH1Pjx3FSaWig",
+  "body": [
+    {
+      "lead": "Cranbury, New Jersey, United States, November 23, 2026 - WuXi Biologics (2269.HK), a leading global CRDMO, today announced the successful completion of the commercial Process Performance Qualification (PPQ) campaign at MFG18, its drug substance facility in Cranbury, New Jersey, marking the site's entry into commercial manufacturing."
+    },
+    {
+      "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced the successful completion of the commercial Process Performance Qualification (PPQ) campaign at MFG18, its drug substance facility in Cranbury, New Jersey. This successful PPQ campaign marks the site's entry into commercial manufacturing and further strengthens the Company's capability to provide clients in the U.S. and globally with high-quality, reliable biomanufacturing services."
+    },
+    {
+      "p": "The drug substance PPQ campaign supported a bispecific antibody program transferred to the Cranbury site. In preparation for PPQ, the project team leveraged integrated technical expertise and resources across WuXi Biologics' global network to enhance process robustness. Building on this strong technical foundation, the team completed the first PPQ batch under an accelerated timeline."
+    },
+    {
+      "p": "With this milestone, the Cranbury site has demonstrated its capability to support the commercial manufacturing of complex biologics. This capability is underpinned by WuXi Biologics' best-in-class quality standards, operational excellence, and continuous technology innovation. Complex modalities now account for more than half of the integrated projects on the Company's CRDMO platform. As of June 30, 2026, WuXi Biologics had supported 221 integrated bispecific and multispecific antibody projects, including three at the commercial stage."
+    },
+    {
+      "p": "Dr. Chris Chen"
+    },
+    {
+      "p": "CEO"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-nj-ppq-2026/ceo-chen.png",
+      "caption": "Dr. Chris Chen, CEO of WuXi Biologics"
+    },
+    {
+      "p": "This is a major milestone for our U.S. operations and further strengthens the capabilities of our global manufacturing network. Through seamless collaboration between our U.S. sites and broader global network, we provide clients with end-to-end services spanning process development, clinical-to-commercial manufacturing, and testing. We remaincommitted to helping clients accelerate the delivery of high-quality,life-saving treatments to patients in the U.S. and around the world byenhancing our global capabilities and execution excellence."
+    },
+    {
+      "p": "WuXi Biologics continues to extend its U.S. presence by integrating its facilities in New Jersey and Massachusetts into a unified network. Following the completion of its commercial PPQ campaign, MFG18 is expected to reach a total capacity of 13,300 liters by 2027. The facility will support up to 4,000 liters per batch, with an annual capacity of up to 95 batches. The Company's DP12 drug product facility in Robbinsville, New Jersey, provides liquid filling for vials and prefilled syringes, with capacity for up to 20,000 doses per batch and 60 batches per year."
+    },
+    {
+      "p": "In Massachusetts, the Worcester site will further enhance WuXi Biologics' late-stage clinical and commercial manufacturing capacity. To meet rapidly growing demand in the U.S. market, the site’s planned manufacturing capacity has been increased to 36,000 liters. Built on a flexible, cost-efficient platform powered by digital automation and high-throughput processing, the MFG11 drug substance facility in Worcester will span more than 200,000 square feet with a maximum batch size of 12,000 liters."
+    },
+    {
+      "p": "WuXi Biologics' global manufacturing footprint spans the United States, Ireland, Germany, China, and Singapore, with a network of 26 drug substance facilities and 19 drug product facilities. The network provides integrated dual-sourcing solutions across drug substance and drug product, from clinical development through commercial-scale manufacturing. As of June 30, 2026, WuXi Biologics had successfully passed 49 regulatory inspections worldwide, including 23 conducted by the U.S. Food and Drug Administration (FDA) and the European Medicines Agency (EMA)."
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-nj-ppq-2026/logo.png",
+      "caption": "WuXi Biologics — Global Solution Provider"
+    },
+    {
+      "p": "About"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+    },
+    {
+      "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+    },
+    {
+      "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+    },
+    {
+      "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+    },
+    {
+      "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+    },
+    {
+      "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+    },
+    {
+      "p": "Business"
+    },
+    {
+      "p": "info@wuxibiologics.com"
+    },
+    {
+      "p": "Media"
+    },
+    {
+      "p": "PR@wuxibiologics.com"
+    }
+  ]
+}
