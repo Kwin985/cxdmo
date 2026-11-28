@@ -2743,6 +2743,180 @@ ARTICLES_EN = {
           "p": "PR@wuxibiologics.com"
         }
       ]
+    },
+
+    "wuxi-apptec-flow-chemistry-2026": {
+      "title": "From 100 kg/day to 600 kg/day: How WuXi AppTec Achieves the Scale-Up",
+      "summary": "Flow chemistry is evolving from an optional tool into core infrastructure for drug manufacturing. WuXi AppTec VP Dr. Hongwei Yang details how a single line's daily output rose from ~100 kg to over 600 kg, reaction types expanded from 20 to 60+, 134,000+ flow reactions were run, and over 8,000 tonnes of waste were avoided in 2025 - as safety, efficiency and green manufacturing rewrite the boundaries of small-molecule CDMO processing.",
+      "source": "WuXi AppTec official WeChat post (Nov 27, 2026, Bilingual), original English text",
+      "source_url": "https://mp.weixin.qq.com/s/iK-wnfAimbCrwfKYh2_mhw",
+      "body": [
+        {
+          "lead": "Drug discovery and development is growing more complex. Flow chemistry - enclosing reactive chemistries within a continuous, closed-loop process - is moving from an option to a foundational pillar of drug manufacturing."
+        },
+        {
+          "p": "From 100 kg/day to 600 kg/day: How Does WuXi AppTec Achieve the Scale-Up?"
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-flow-chemistry-2026/cover-en.jpg",
+          "caption": "WuXi AppTec flow chemistry technology platform"
+        },
+        {
+          "p": "Drug discovery and development is growing more complex. Drug candidates now feature exquisitely intricate structures, and the share of highly reactive, high-risk transformations within synthetic routes continues to climb. At the same time, new modalities such as antibody-drug conjugates, peptide-drug conjugates are placing unprecedented strain on scale-up processes."
+        },
+        {
+          "p": "Delivering complex molecules at scale with both efficiency and safety has become a persistent pain point across the global R&D ecosystem."
+        },
+        {
+          "p": "Flow chemistry offers a compelling answer. By enclosing reactive chemistries within a continuous, closed-loop system, it can render hazardous or capricious reactions both controllable and safe. In recent years, the technology has moved back into the spotlight, transitioning from a niche alternative to a cornerstone of pharmaceutical manufacturing."
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-flow-chemistry-2026/yang-hongwei.png",
+          "caption": "Dr. Hongwei Yang, VP of WuXi AppTec, head of small-molecule API process technology platform"
+        },
+        {
+          "p": "\"Flow chemistry does not alter the fundamental chemical transformation,\" explains Dr. Hongwei Yang, Vice President and Head of the Small Molecule API Process Technology Platform at WuXi AppTec. \"What it does is to engineer a safer, more stable, more efficient, and inherently greener environment in which that chemistry can take place. At a deeper level, it's about redefining the boundaries of what can be made, and how quickly. Our goal at WuXi AppTec is to keep broadening the repertoire of reaction types and enabling tools at our disposal, so we can offer clients solutions that are more flexible, more productive, and scalable to larger volumes—accelerating the journey of new medicines to the patients who need them most.\""
+        },
+        {
+          "h": "A Century-Old Idea Finds Its Moment"
+        },
+        {
+          "p": "Flow chemistry replaces the conventional stepwise, batch-wise execution of reactions with a continuous, enclosed processing stream. The underlying concept dates back well over a hundred years, yet its renaissance within the pharmaceutical sector—and the sharp acceleration in its adoption—is a story of the last two decades."
+        },
+        {
+          "p": "Several factors have propelled flow chemistry to center stage."
+        },
+        {
+          "p": "The first is a shift in the science itself. With drug molecules becoming more complex in structure, traditional batch-mode scale-up is hitting fundamental limits. Challenges such as heat and mass transfer constraints, batch-to-batch consistency, and the safety of high-risk reactions can no longer be resolved merely by optimizing process parameters."
+        },
+        {
+          "p": "WuXi STA, a subsidiary of WuXi AppTec, once encountered a small molecule project where the traditional batch production mode repeatedly failed during two core synthetic steps for a critical intermediate. The first of these steps involved an exothermic dehydration reaction in a highly viscous, strongly acidic medium. In traditional batch production, the critical time window was nearly impossible to control; either too short or too long a duration would lead to failure. The subsequent step was a highly exothermic, low-temperature addition reaction, where the reaction intermediate degraded rapidly as the temperature rose, resulting in a low yield under traditional batch processing."
+        },
+        {
+          "p": "WuXi STA team ultimately switched to flow chemistry. This allowed them to control the reaction time of the first step down to the second level. For the following step, they adopted a continuous stirred-tank reactor (CSTR) process, ensuring that the reaction intermediate was consumed online immediately after its formation, which significantly improved the yield and process robustness."
+        },
+        {
+          "p": "Furthermore, the flow chemistry platform incorporated a highly efficient and stable continuous extraction process. This extended the flow chemistry application into multiple downstream workup stages, further reducing the production cycle time by 50% and accelerating the drug’s progression from late-stage development to commercial launch."
+        },
+        {
+          "p": "The second driving force centers on the division of labor within the industry and economic viability. Large pharmaceutical companies were early explorers of flow chemistry, but they have long wrestled with a structural dilemma: the technology demands significant upfront investment, while any single company's pipeline is inherently finite. Bearing the full cost burden alone can be difficult to justify."
+        },
+        {
+          "p": "Contract development and manufacturing organizations (CDMOs), by aggregating demand and pooling resources, can deploy the technology faster, with greater agility, and at substantially lower cost."
+        },
+        {
+          "p": "Dr. Yang notes that WuXi AppTec, established in 2000, has cultivated trusted relationships with multinational pharma for over two decades—relationships that naturally positioned it for early entry into this area."
+        },
+        {
+          "p": "As early as 2014, the company began building its flow chemistry technology platform from scratch, hand in hand with a major pharma partner. In 2016, the platform completed its first plant-level GMP scale-up project. In 2019, it officially launched the commercial manufacturing of GMP Active Pharmaceutical Ingredients (APIs), thereby achieving a closed loop in the application of flow chemistry, from preclinical stages to large-scale commercial production."
+        },
+        {
+          "p": "\"As small molecules become increasingly complex, the adoption rate of flow chemistry will continue to rise. Recognizing this trend, we made numerous forward-looking strategic layouts. By efficiently advancing our capabilities and scale expansion, our flow chemistry platform has been able to consistently meet the growing demands of our clients,\" Yang said."
+        },
+        {
+          "p": "Today, WuXi AppTec has applied flow chemistry technology across drug process R&D and manufacturing, spanning from preclinical to commercial stages. The company now operates over 50 continuous production lines, with scales ranging from kilograms to metric tons."
+        },
+        {
+          "p": "Green sustainability serves as the third driving force behind the development of flow chemistry. Traditional chemical synthesis processes are often accompanied by high solvent consumption and byproduct generation. Green manufacturing is not only a regulatory mandate but also a pursuit of leading enterprises. Flow chemistry enables more precise control over reaction conditions, reducing the use of reagents, solvents, and catalysts. Even without a deliberate focus on environmental protection, the technology inherently represents massive resource savings, gaining widespread popularity."
+        },
+        {
+          "p": "According to WuXi AppTec's 2025 Sustainability Report, in 2025 alone, the company supported over 150 global clients in applying continuous manufacturing technologies across more than 600 process steps, cumulatively reducing waste emissions by over 8,000 metric tons by the end of the year. Green sustainability requires no forced pursuit; it has long been woven into every aspect of innovation."
+        },
+        {
+          "h": "Unlocking Greater Possibilities in Flow Chemistry"
+        },
+        {
+          "p": "When scientists string multiple reactions together for continuous processing, the ability to perform a wider variety of reaction types expands their options for solutions, thereby increasingly highlighting the platform’s value."
+        },
+        {
+          "p": "Over the past decade and more, the variety of reaction types supported by WuXi AppTec’s flow chemistry platform has expanded from 20 to over 60. Its capabilities have also evolved from traditional small molecules to encompass new modalities, including peptides, oligonucleotides, payload-linkers, and nucleoside monomers."
+        },
+        {
+          "p": "Among these are reactions that most in the industry have traditionally been reluctant to touch."
+        },
+        {
+          "p": "Ozonolysis and azidation are prime examples. Because they involve high-energy intermediates or unstable substances—which pose severe safety hazards during scale-up—these two reaction types were long considered \"no-fly zones\" in synthetic route design. While the industry typically took detours to avoid them, WuXi AppTec successfully tackled the process validation challenges of hazardous reactions like ozonolysis in 2022, turning the impossible into reality."
+        },
+        {
+          "p": "The following year, the company completed the full-process development—from scale-up to subsequent process validation—for an ozonolysis reaction on behalf of a European client, achieving safe, efficient, and large-scale delivery. By 2025, process validation was also accomplished for the even more explosive azidation reaction. This represents not just a technological breakthrough, but a redefinition of the safety boundaries in pharmaceutical manufacturing."
+        },
+        {
+          "p": "\"In a closed continuous flow system, the accumulation of hazardous intermediates is strictly restricted within a safe range, significantly mitigating reaction risks,\" said Dr. Yang. \"In the future, medicinal chemists will enjoy greater freedom and a wider range of choices when designing synthetic routes.\""
+        },
+        {
+          "p": "Beyond the chemical reactions themselves, WuXi AppTec is also breaking the engineering bottlenecks inherent to flow chemistry, such as solids handling and clogging. The industry consensus used to be that flow chemistry \"cannot accommodate solid reagents\" because the narrow reaction channels would inevitably clog. WuXi AppTec, however, challenged this conclusion through concrete action."
+        },
+        {
+          "p": "Dr. Yang recalled the extreme delivery pressure of an API manufacturing project: using a conventional batch reactor, they could only produce just over 100 kg a day, yet the client’s demand reached hundreds of tons per year. Without expanding the manufacturing plant, the only option was to boost delivery efficiency."
+        },
+        {
+          "p": "WuXi AppTec chose to adopt a flow chemistry process. By introducing continuous solid feeding, optimizing the structural design of the reaction equipment, and utilizing engineering simulations coupled with experimental validation to establish process parameter boundaries, they confronted and overcame the clogging challenge. Ultimately, they boosted the daily capacity of a single production line to over 600 kg, increasing production efficiency nearly fourfold. With the \"no solids\" restriction lifted, the application boundaries of flow chemistry will once again be vastly expanded."
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-flow-chemistry-2026/flow-lifecycle.jpg",
+          "caption": "Flow chemistry platform across the full R/D/M lifecycle: 134,000+ flow reactions, 2,700+ scale-up steps, 730+ MTCM products and 16 commercial drugs"
+        },
+        {
+          "h": "From an Optional Tool to Core Infrastructure"
+        },
+        {
+          "p": "After years of long-term development, flow chemistry is currently undergoing a deeper transformation—evolving from a mere manufacturing tool into the very infrastructure of pharmaceutical R&D and production."
+        },
+        {
+          "p": "This shift is first reflected in the dimension of efficiency. According to Hongwei Yang, through a \"standardized\" and \"modular\" automated equipment system, the time required to set up a system in plant has been slashed from at least two weeks down to just 2–5 days. Supported by the integration of lab automation, process optimization can run continuously 24 hours a day. Consequently, the flow chemistry process development cycle—which typically takes the industry about two months—has been compressed to around one week at WuXi AppTec."
+        },
+        {
+          "p": "This transformation is also evident in the dimension of space. On the technological front, flow chemistry seamlessly integrates with deep capabilities like biocatalysis, photochemistry, electrochemistry, and continuous crystallization, making it a \"universal interface\" in pharmaceutical manufacturing processes. Geographically, WuXi AppTec has embedded this capability across all its API manufacturing sites—stretching from Jinshan to Changzhou, Changshu, and Taixing sites in China. Flow chemistry has become the \"infrastructure\" spanning WuXi AppTec's entire manufacturing network, offering unified quality system and flexible options."
+        },
+        {
+          "p": "When a technology achieves both rapid responsiveness in time and widespread coverage in space, it ceases to be the exclusive expertise of a single team. Instead, it becomes the \"foundation\" capable of empowering the entire industry network."
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-flow-chemistry-2026/photo-flow-line.jpg",
+          "caption": "Commercial continuous photochemistry production line"
+        },
+        {
+          "p": "The rise of flow chemistry is an inevitable milestone in the industry's evolution, driven by innovators' relentless pursuit of delivering medicines to patients both effectively and efficiently. Meanwhile, the enablement by CRDMO platforms like WuXi AppTec reflects another unique value: anchoring to customers' needs and patients' expectations, and leveraging the collaborative accumulation of an integrated platform to transform individual technological breakthroughs into a reproducible, scalable, and reliable manufacturing system."
+        },
+        {
+          "p": "Every precise control of a reaction, every meticulous refinement of a production line, and every reliable layout of a manufacturing site ultimately points to the same goal: accelerating the journey of more innovative medicines from the laboratory to patients—faster, safer, and more reliable throughout the entire process. This is both the natural evolution of technological progress and the most fundamental purpose of this industry."
+        },
+        {
+          "h": "Key Takeaways:"
+        },
+        {
+          "p": "1. As drug molecular structures grow increasingly complex, traditional batch manufacturing is hitting its physical limits. Flow chemistry has transitioned into the mainstream driven by three forces: scientific superiority, economic viability, and inherent sustainability."
+        },
+        {
+          "p": "2. WuXi AppTec has expanded its flow chemistry capabilities from 20 to over 60 reaction types, supporting small molecules and new modalities through more than 50 continuous production lines ranging from milligrams to metric tons."
+        },
+        {
+          "p": "3. Flow chemistry has evolved from a niche problem-solving tool into foundational infrastructure for global pharmaceutical R&D and manufacturing, both in efficiency and geography. Through the integrated expertise, WuXi AppTec transforms individual technological breakthroughs into a reproducible, scalable, and reliable manufacturing system, ultimately bringing treatments to those who need them most, faster."
+        },
+        {
+          "h": "FAQ"
+        },
+        {
+          "faq": [
+            {
+              "q": "Why is flow chemistry resurging now?",
+              "a": "Three forces: (1) rising molecular complexity makes batch-scale heat/mass transfer, consistency and hazardous-reaction safety hard to solve by parameter tuning alone; (2) economic logic - the technology is capital-intensive while any single company's pipeline is limited, so CDMOs pooling resources deploy it faster, more flexibly and cheaper; (3) green manufacturing, as precise control cuts reagents, solvents and catalysts."
+            },
+            {
+              "q": "How did output go from 100 to over 600 kg/day?",
+              "a": "An API project could make only ~100 kg/day in batch reactors against annual demand of hundreds of tonnes. WuXi AppTec introduced continuous solid feeding, optimized reactor structure, and used process simulation plus experiments to set parameter boundaries - overcoming the industry belief that flow chemistry 'cannot handle solids.' Single-line daily output rose above 600 kg, nearly 4x the efficiency."
+            },
+            {
+              "q": "How large is WuXi AppTec's flow chemistry platform?",
+              "a": "Over 50 workshop-scale continuous production lines spanning kilogram to tonne scale; reaction types expanded from 20 to 60+, and molecules from small molecules to peptides, oligonucleotide payload-linkers and nucleoside monomers. In the past 12 months the R side ran 134,000+ flow reactions and the D side completed 2,700+ scale-up steps; in 2025 it supported 150+ clients across 600+ process steps."
+            },
+            {
+              "q": "What is the tangible green-manufacturing impact?",
+              "a": "Per WuXi AppTec's 2025 Sustainability Report, in 2025 alone the company supported 150+ global clients applying continuous manufacturing across 600+ process steps, cumulatively avoiding over 8,000 tonnes of waste by year-end. Precise control reduces reagents, solvents and catalysts, so sustainability is a byproduct of process optimization rather than a separate goal."
+            }
+          ]
+        }
+      ]
     }
 
 }
