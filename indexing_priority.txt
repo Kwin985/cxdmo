@@ -15,6 +15,9 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 11/24 药明生物蝉联弗若斯特沙利文全球客户价值领导力奖（官方中英双语，含奖项图，优先提交）
+https://cxdmo.com/zh/articles/wuxi-biologics-frost-sullivan-2026.html
+https://cxdmo.com/articles/wuxi-biologics-frost-sullivan-2026.html
 # 11/23 药明生物新泽西 MFG18 商业化 PPQ（官方中英双语，含图片，优先提交）
 https://cxdmo.com/zh/articles/wuxi-biologics-nj-ppq-2026.html
 https://cxdmo.com/articles/wuxi-biologics-nj-ppq-2026.html
@@ -106,4 +109,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 288 条：137 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 290 条：138 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
