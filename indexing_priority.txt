@@ -15,6 +15,9 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 11/21 明星RAS新药组合一线治疗胰腺癌最新结果（daraxonrasib+ERAS-0015，4图含ORR/PFS数据图，中英双语，优先提交）
+https://cxdmo.com/zh/articles/ras-inhibitor-pancreatic-2026.html
+https://cxdmo.com/articles/ras-inhibitor-pancreatic-2026.html
 # 11/27 药明康德流动化学从100到600公斤/天（官方中英双语，4图+R/D/M信息图+FAQ，优先提交）
 https://cxdmo.com/zh/articles/wuxi-apptec-flow-chemistry-2026.html
 https://cxdmo.com/articles/wuxi-apptec-flow-chemistry-2026.html
@@ -112,4 +115,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 292 条：139 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 294 条：140 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
