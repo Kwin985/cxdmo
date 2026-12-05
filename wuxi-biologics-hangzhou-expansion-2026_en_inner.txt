@@ -1,0 +1,120 @@
+"wuxi-biologics-hangzhou-expansion-2026": {
+  "title": "WuXi Biologics Expands Global Network with Hangzhou Site Acquisition: DS Capacity +20%, DP Sites to 21",
+  "summary": "WuXi Biologics announced the acquisition of an integrated DS/DP site in Xiaoshan, Hangzhou: nearly 70,000 sqm, ~90,000 liters planned DS capacity, lifting global planned DS capacity by ~20% to over 600,000 liters and DP facilities to 21; clinical DS capacity doubles with ~300 added batches per year supporting 400 new programs, plus the company's first commercial high-potency biologics facility and first cartridge-line.",
+  "source": "WuXi Biologics official WeChat post (Dec 2, 2026), original English text; prior coverage: acquisition intent reported Aug 2026",
+  "source_url": "https://mp.weixin.qq.com/s/3xX-S1uWwNE1Oio6IxF4_w",
+  "body": [
+    {
+      "lead": "Hangzhou, China, December 2, 2026 - WuXi Biologics (2269.HK) announced the planned acquisition of an integrated drug substance and drug product biologics site in Xiaoshan, Hangzhou, to serve growing market demand from clinical supply through commercial manufacturing."
+    },
+    {
+      "p": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21"
+    },
+    {
+      "p": "WuXi Biologics' planned global drug substance manufacturing capacity to exceed 600,000 liters, with drug product manufacturing capabilities spanning all presentation formats"
+    },
+    {
+      "p": "Clinical drug substance manufacturing capacity to double, adding 300 batches of annual capacity and bringing the Company's capacity to 400 new projects annually"
+    },
+    {
+      "p": "Expansion to include WuXi Biologics' first commercial manufacturing facility dedicated to high-potency biologics and its first cartridge filling line globally"
+    },
+    {
+      "p": "Hangzhou, China,"
+    },
+    {
+      "p": "December 2, 2026"
+    },
+    {
+      "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced plans to acquire an integrated drug substance (DS) and drug product (DP) manufacturing site in Xiaoshan, Hangzhou, expanding its global manufacturing network to meet rapidly growing market demand. The site will provide global clients with end-to-end manufacturing services spanning clinical supply, process scale-up, and commercial-scale manufacturing. The transaction is expected to close by the end of this month, with the site's first clinical DS manufacturing facility and two sterile DP manufacturing lines scheduled to commence operations in 2027."
+    },
+    {
+      "p": "The Xiaoshan site spans nearly 70,000 square meters in Hangzhou Biotech Valley, within the Hangzhou Airport Economic Demonstration Zone. The site is planned to house three biologics DS manufacturing facilities with a combined capacity of approximately 90,000 liters, along with three state-of-the-art sterile DP manufacturing lines supporting multiple presentation formats, including cartridges, prefilled syringes (PFS), and vials for both liquid and lyophilized products. Once fully operational, the site is expected to increase WuXi Biologics’ planned global DS manufacturing capacity by approximately 20%, bringing its total planned capacity to more than 600,000 liters, and expand its global DP manufacturing network to 21 facilities. With the added capacity, the Company can better support clients worldwide as their manufacturing needs grow."
+    },
+    {
+      "p": "The site currently houses two clinical DS manufacturing facilities. Once operational, these facilities are expected to add annual capacity for approximately 300 clinical DS batches, doubling WuXi Biologics' clinical DS manufacturing capacity and bringing the Company's capacity to 400 new biologics projects each year. The site will also provide commercial-scale DS manufacturing, including WuXi Biologics' first commercial manufacturing facility dedicated to high-potency biologics, extending the Company's integrated capabilities in this area. In addition, the site will feature the Company's first cartridge filling line, further expanding its DP manufacturing capabilities."
+    },
+    {
+      "p": "Dr. Chris Chen"
+    },
+    {
+      "p": "CEO"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-hangzhou-expansion-2026/ceo-chen.png",
+      "caption": "Dr. Chris Chen, CEO of WuXi Biologics"
+    },
+    {
+      "p": "Faster-than-expected growth in new projects and rising demand for commercial manufacturing as our clients' programs advance have made accelerating our manufacturing capacity expansion a near-term strategic priority. Adding the Xiaoshan site is an important step in strengthening our global manufacturing network and integrated service capabilities. We will continue to expand and optimize our global manufacturing footprint to meet clients' evolving needs. Backed by flexible capacity allocation, unified global quality standards, industry-leading technology platforms, and operational excellence, we will better serve our clients and help accelerate the development and commercialization of innovative biologics for patients worldwide."
+    },
+    {
+      "p": "The Xiaoshan site will operate in synergy with WuXi Biologics' existing sites across the United States, Ireland, Singapore, Germany, and China, further strengthening the Company's global manufacturing network. This network provides integrated dual-sourcing solutions across DS and DP, from clinical development through commercial-scale manufacturing. As of June 30, 2026, WuXi Biologics had passed 49 regulatory inspections worldwide, achieving a 100% success rate, including 23 conducted by the U.S. Food and Drug Administration (FDA) and the European Medicines Agency (EMA)."
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-hangzhou-expansion-2026/logo.jpg",
+      "caption": "WuXi Biologics — Global Solution Provider"
+    },
+    {
+      "p": "About"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+    },
+    {
+      "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+    },
+    {
+      "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+    },
+    {
+      "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+    },
+    {
+      "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+    },
+    {
+      "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+    },
+    {
+      "p": "Business"
+    },
+    {
+      "p": "info@wuxibiologics.com"
+    },
+    {
+      "p": "Media"
+    },
+    {
+      "p": "PR@wuxibiologics.com"
+    },
+    {
+      "h": "FAQ"
+    },
+    {
+      "faq": [
+        {
+          "q": "What are the Xiaoshan site's scale and capacity figures?",
+          "a": "Located in Hangzhou Biotech Valley, nearly 70,000 sqm; three planned DS facilities totaling ~90,000 liters plus three sterile DP lines (cartridge, prefilled syringe, liquid and lyophilized vials). Once operational, global planned DS capacity rises ~20% to over 600,000 liters and DP facilities from 19 to 21."
+        },
+        {
+          "q": "How much does clinical capacity increase?",
+          "a": "Two existing clinical DS facilities will add ~300 clinical batches per year, doubling clinical DS capacity and supporting 400 new biologics programs annually; a commercial DS facility will also be built, including the company's first commercial high-potency biologics facility and first cartridge DP line."
+        },
+        {
+          "q": "How does this relate to the August announcement?",
+          "a": "In August the company disclosed its intent to acquire the site (the former Transcenta Hangzhou base, ~RMB 190m); this announcement confirms the deal and reveals full capacity data - the same asset at its closing stage, shifting focus from the transaction to the capacity."
+        },
+        {
+          "q": "What signal does this expansion send?",
+          "a": "CEO Dr. Chris Chen cited faster-than-expected new project growth and rising commercial demand, making capacity expansion a near-term strategic priority. With 169 integrated projects added in H1, large-scale domestic expansion indicates demand-driven growth rather than shift; capacity positioning and the dual-sourcing strategy advance in parallel."
+        }
+      ]
+    }
+  ]
+}

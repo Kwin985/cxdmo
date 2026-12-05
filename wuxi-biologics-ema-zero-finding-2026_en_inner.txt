@@ -1,0 +1,100 @@
+"wuxi-biologics-ema-zero-finding-2026": {
+  "title": "WuXi Biologics Achieves Zero Critical and Major Findings in Another EMA GMP Inspection",
+  "summary": "Six facilities at WuXi Biologics' Mashan, Wuxi site (3 DS and 3 DP) passed another EMA GMP inspection with zero critical and zero major findings: the five-day inspection covered 10 products spanning mAbs, bispecifics, fusion proteins and enzymes. As of June 2026 the company has passed 49 regulatory inspections (23 by FDA/EMA) and hosted 2,000+ client GMP audits - quality records are becoming the hardest moat in biologics CDMO.",
+  "source": "WuXi Biologics official WeChat post (Dec 3, 2026), original English text",
+  "source_url": "https://mp.weixin.qq.com/s/G9dp8uZ0ltkiU1XCvjE5Ng",
+  "body": [
+    {
+      "lead": "Wuxi, China, December 3, 2026 - WuXi Biologics (2269.HK), a leading global CRDMO, announced that six facilities at its Mashan site in Wuxi (three drug substance and three drug product plants) passed another EMA GMP inspection with zero critical and zero major findings."
+    },
+    {
+      "p": "WuXi Biologics Achieves Zero Critical and Major Findings in Another EMA GMP Inspection"
+    },
+    {
+      "p": "Wuxi, China,"
+    },
+    {
+      "p": "December 3, 2026"
+    },
+    {
+      "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced that six manufacturing facilities at its Wuxi Mashan site, including three drug substance (DS) facilities and three drug product (DP) facilities, have again passed a European Medicines Agency (EMA) GMP inspection with zero critical and major findings."
+    },
+    {
+      "p": "The five-day inspection covered 10 products from multiple clients, spanning monoclonal antibodies, bispecific antibodies, fusion proteins, and enzymes. All six DS and DP facilities achieved zero critical and major findings in the same inspection, demonstrating robust execution of the company's unified quality system across product types and client programs. The outcome reaffirms WuXi Biologics' strict adherence to EU GMP requirements and further strengthens its excellent quality and regulatory compliance record. It also underscores WuXi Biologics' mature and well-established GMP management and its ability to support continuous production and reliable supply of commercial products worldwide."
+    },
+    {
+      "p": "Dr. Chris Chen"
+    },
+    {
+      "p": "CEO"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-ema-zero-finding-2026/ceo-chen.png",
+      "caption": "Dr. Chris Chen, CEO of WuXi Biologics"
+    },
+    {
+      "p": "Passing this EMA GMP inspection once again reflects our commitment to the highest international quality standards andoperational excellence. Quality is one of our core strengths, which underpinsthe long-term trust our global clients place in us. Through our unified globalquality system and dependable supply capabilities, we will continue to provideour partners with high-quality, efficient commercial manufacturing services,helping our partners bring innovative biologics to more patients worldwide,faster and more reliably."
+    },
+    {
+      "p": "As of the end of June 2026, WuXi Biologics has successfully passed 49 regulatory inspections, including 23 by the U.S. FDA and EMA, and has obtained 166 facility licenses and approvals. The company has also passed more than 2,000 GMP quality audits by global clients, including over 280 audits by EU Qualified Persons. Today, WuXi Biologics operates 26 DS facilities and 19 DP facilities worldwide, and its unified global quality system underpins compliant and reliable operations across all sites."
+    },
+    {
+      "p": "About"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+    },
+    {
+      "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+    },
+    {
+      "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+    },
+    {
+      "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+    },
+    {
+      "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+    },
+    {
+      "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+    },
+    {
+      "p": "Business"
+    },
+    {
+      "p": "info@wuxibiologics.com"
+    },
+    {
+      "p": "Media"
+    },
+    {
+      "p": "PR@wuxibiologics.com"
+    },
+    {
+      "h": "FAQ"
+    },
+    {
+      "faq": [
+        {
+          "q": "What makes this EMA inspection notable?",
+          "a": "The five-day inspection covered 10 products from multiple clients (mAbs, bispecifics, fusion proteins, enzymes), and all six facilities passed in one inspection with zero critical and zero major findings - a full DS-to-DP pass demonstrating the reproducibility of the company's global unified quality system across sites and modalities."
+        },
+        {
+          "q": "What is WuXi Biologics' overall quality track record?",
+          "a": "As of June 2026: 49 regulatory inspections passed (23 by FDA/EMA), 166 facility licenses granted, and over 2,000 client GMP audits hosted. It passed an FDA for-cause inspection with zero critical findings in September and now EMA in December - covering both major agencies."
+        },
+        {
+          "q": "What does a quality record mean for a CDMO?",
+          "a": "For clients, inspection records determine whether commercial orders can be placed without supplemental audits; for CDMOs, zero-finding records underpin pricing power and renewal rates. Such assets cannot be replicated with capex alone - widely seen as the hardest moat in the industry."
+        }
+      ]
+    }
+  ]
+}

@@ -3064,6 +3064,256 @@ ARTICLES_EN = {
     {"q": "What does it mean for customers choosing capacity?", "a": "European large-scale conjugation gives customers an origin option beyond the US for dual sourcing and Section 232 tariff planning; the 500L standardized single-use platform shortens onboarding and changeovers, suiting rapid pre-commercial scale-up and multi-program parallel operation."}
     ]}
     ]
+    },
+
+    "porton-mc-vc-pab-mmae-dmf-2026": {
+    "title": "Porton's Self-Initiated MC-VC-PAB-MMAE Completes US FDA DMF Filing: 'One High-Potency Step' Cuts ADC Payload Costs",
+    "summary": "Porton Pharmaceutical's self-initiated Linker-Payload program MC-VC-PAB-MMAE has completed US FDA DMF filing (No. 045208). A proprietary route built on solid-phase peptide synthesis - already patent-filed - compresses the conventional multi-step high-potency synthesis into 'only one high-potency step,' uses a single inexpensive amino acid as starting material, and runs at 1-2 kg/batch, offering compliant, lower-cost supply of the classic linker-payload used in Adcetris, Polivy, Padcev and disitamab vedotin.",
+    "source": "Porton Pharmaceutical official WeChat post (Dec 2, 2026)",
+    "source_url": "https://mp.weixin.qq.com/s/CcTWjJJLFnP4EIy3CbyZhg",
+    "body": [
+    {"lead": "Porton Pharmaceutical's self-initiated Linker-Payload program - MC-VC-PAB-MMAE - has successfully completed US FDA Drug Master File (DMF) filing (No. 045208). The filing demonstrates Porton's process development strength and quality systems in ADC linker-payloads, providing global partners with a compliant supply-chain option and technical support for ADC development and commercial filings."},
+    {"img": "/assets/img/porton-mc-vc-pab-mmae-dmf-2026/dmf-ack.png", "caption": "FDA DMF acknowledgement letter (No. 045208, Porton Pharma (Shanghai) Co., Ltd.)"},
+    {"h": "An innovative route balancing cost and process safety"},
+    {"p": "MC-VC-PAB-MMAE is a widely used Linker-Payload combining excellent circulating stability, efficient intracellular enzymatic cleavage and good process compatibility, playing a key role in multiple marketed and clinical-stage ADCs including Adcetris, Polivy, Padcev and disitamab vedotin. However, its complex structure and highly potent toxin (MMAE) mean conventional routes face multiple high-potency steps and long process chains, imposing heavy safety-control and cost burdens."},
+    {"p": "In developing the filed product's process, Porton's R&D team drew on deep solid-phase peptide synthesis experience and its track record applying SPPS to short-peptide linkers to design a proprietary new route, with related patents already filed."},
+    {"p": "The innovative route shows significant advantages in scale-up and cost control. Process safety and efficiency: the core active skeleton is generated only in the final step - 'only one high-potency step' - sharply reducing safety-control risk and production cost of high-potency operations. Lower total cost: key intermediates are obtained via SPPS using a single inexpensive amino acid as raw material, reducing dependence on specific commercial reagents; SPPS counts as one process step, further streamlining the workflow. The fragment is currently produced at 1-2 kg per batch, meeting supply needs from preclinical through commercial ADC programs."},
+    {"h": "Core technology platforms empowering new-modality development"},
+    {"p": "The program's efficient execution builds on years of accumulated capability in Linker-Payloads. Porton operates multiple R&D centers and GMP production bases in Shanghai and Chongqing, with core capabilities in linker-payloads, SPPS and high-potency drug R&D and manufacturing across its small-molecule, peptide/oligonucleotide, and protein/conjugate CDMO platforms."},
+    {"p": "By integrating these capabilities, Porton offers custom Linker-Payload design and conjugation process development, efficient gram-to-commercial scale-up and cost optimization of short-peptide linkers via SPPS, and safe, well-controlled manufacturing of toxin-class complex molecules on its high-potency platform - combined with formulation development, analytical validation and ICH-compliant stability studies for one-stop CMC solutions from preclinical development to commercial launch."},
+    {"p": "Going forward, the DMF filing will help partners improve filing efficiency and accelerate time-to-market. Porton will continue deepening its Linker-Payload and peptide technology stack, empowering the full lifecycle of global clients' innovative drugs with reliable, efficient service."},
+    {"img": "/assets/img/porton-mc-vc-pab-mmae-dmf-2026/platforms.jpg", "caption": "Porton's four CDMO service platforms: small molecules, peptides & oligonucleotides, proteins & conjugates, and cell & gene therapy"},
+    {"quote": "'Only one high-potency step,' a single amino acid starting material, and SPPS counted as one process step - Porton has turned MC-VC-PAB-MMAE, the ADC industry's 'public linker-payload,' into a dual moat of cost and safety, with the DMF filing converting process advantage into direct filing convenience for clients.", "by": "cxdmo.com industry desk"},
+    {"h": "FAQ"},
+    {"faq": [
+    {"q": "What is MC-VC-PAB-MMAE and why does it matter?", "a": "It is one of the most widely used ADC linker-payloads (a cathepsin-B cleavable valine-citrulline linker plus the microtubule inhibitor MMAE), combining circulating stability with efficient intracellular release, and is used in marketed ADCs such as Adcetris, Polivy, Padcev and disitamab vedotin. Whoever supplies it compliantly at low cost is positioned to capture extensive ADC payload-linker outsourcing."},
+    {"q": "What is the advantage of the 'only one high-potency step' route?", "a": "Conventional routes involve multiple high-potency steps and long chains, with heavy OEB isolation, cleaning-validation and cost burdens. Porton's proprietary route generates the active skeleton only in the final step; key intermediates come from SPPS starting from a single inexpensive amino acid, and SPPS counts as one step. Production runs at 1-2 kg/batch, covering preclinical to commercial needs."},
+    {"q": "What practical value does the DMF filing bring to clients?", "a": "Once a DMF is on file, clients can reference it (No. 045208) in ANDA/NDA submissions instead of resubmitting payload-linker process and quality data, shortening filing timelines and lowering costs - a ready-made compliant supply option for ADC programs using this classic linker-payload."},
+    {"q": "How broad is Porton's overall ADC/conjugate positioning?", "a": "Porton spans small-molecule, peptide/oligonucleotide and protein/conjugate platforms with custom linker-payload design, SPPS scale-up, high-potency manufacturing and conjugation development; its Chongqing ADC project is planned for 46 tonnes of conjugate DS and 2.2 million vials of DP per year (Q3 2026 reporting), and it has supported Acepodia's dual-payload ADC with IND approvals in both China and the US."}
+    ]}
+    ]
+    },
+
+    "wuxi-biologics-ema-zero-finding-2026": {
+      "title": "WuXi Biologics Achieves Zero Critical and Major Findings in Another EMA GMP Inspection",
+      "summary": "Six facilities at WuXi Biologics' Mashan, Wuxi site (3 DS and 3 DP) passed another EMA GMP inspection with zero critical and zero major findings: the five-day inspection covered 10 products spanning mAbs, bispecifics, fusion proteins and enzymes. As of June 2026 the company has passed 49 regulatory inspections (23 by FDA/EMA) and hosted 2,000+ client GMP audits - quality records are becoming the hardest moat in biologics CDMO.",
+      "source": "WuXi Biologics official WeChat post (Dec 3, 2026), original English text",
+      "source_url": "https://mp.weixin.qq.com/s/G9dp8uZ0ltkiU1XCvjE5Ng",
+      "body": [
+        {
+          "lead": "Wuxi, China, December 3, 2026 - WuXi Biologics (2269.HK), a leading global CRDMO, announced that six facilities at its Mashan site in Wuxi (three drug substance and three drug product plants) passed another EMA GMP inspection with zero critical and zero major findings."
+        },
+        {
+          "p": "WuXi Biologics Achieves Zero Critical and Major Findings in Another EMA GMP Inspection"
+        },
+        {
+          "p": "Wuxi, China,"
+        },
+        {
+          "p": "December 3, 2026"
+        },
+        {
+          "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced that six manufacturing facilities at its Wuxi Mashan site, including three drug substance (DS) facilities and three drug product (DP) facilities, have again passed a European Medicines Agency (EMA) GMP inspection with zero critical and major findings."
+        },
+        {
+          "p": "The five-day inspection covered 10 products from multiple clients, spanning monoclonal antibodies, bispecific antibodies, fusion proteins, and enzymes. All six DS and DP facilities achieved zero critical and major findings in the same inspection, demonstrating robust execution of the company's unified quality system across product types and client programs. The outcome reaffirms WuXi Biologics' strict adherence to EU GMP requirements and further strengthens its excellent quality and regulatory compliance record. It also underscores WuXi Biologics' mature and well-established GMP management and its ability to support continuous production and reliable supply of commercial products worldwide."
+        },
+        {
+          "p": "Dr. Chris Chen"
+        },
+        {
+          "p": "CEO"
+        },
+        {
+          "p": "WuXi Biologics"
+        },
+        {
+          "img": "/assets/img/wuxi-biologics-ema-zero-finding-2026/ceo-chen.png",
+          "caption": "Dr. Chris Chen, CEO of WuXi Biologics"
+        },
+        {
+          "p": "Passing this EMA GMP inspection once again reflects our commitment to the highest international quality standards andoperational excellence. Quality is one of our core strengths, which underpinsthe long-term trust our global clients place in us. Through our unified globalquality system and dependable supply capabilities, we will continue to provideour partners with high-quality, efficient commercial manufacturing services,helping our partners bring innovative biologics to more patients worldwide,faster and more reliably."
+        },
+        {
+          "p": "As of the end of June 2026, WuXi Biologics has successfully passed 49 regulatory inspections, including 23 by the U.S. FDA and EMA, and has obtained 166 facility licenses and approvals. The company has also passed more than 2,000 GMP quality audits by global clients, including over 280 audits by EU Qualified Persons. Today, WuXi Biologics operates 26 DS facilities and 19 DP facilities worldwide, and its unified global quality system underpins compliant and reliable operations across all sites."
+        },
+        {
+          "p": "About"
+        },
+        {
+          "p": "WuXi Biologics"
+        },
+        {
+          "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+        },
+        {
+          "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+        },
+        {
+          "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+        },
+        {
+          "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+        },
+        {
+          "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+        },
+        {
+          "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+        },
+        {
+          "p": "Business"
+        },
+        {
+          "p": "info@wuxibiologics.com"
+        },
+        {
+          "p": "Media"
+        },
+        {
+          "p": "PR@wuxibiologics.com"
+        },
+        {
+          "h": "FAQ"
+        },
+        {
+          "faq": [
+            {
+              "q": "What makes this EMA inspection notable?",
+              "a": "The five-day inspection covered 10 products from multiple clients (mAbs, bispecifics, fusion proteins, enzymes), and all six facilities passed in one inspection with zero critical and zero major findings - a full DS-to-DP pass demonstrating the reproducibility of the company's global unified quality system across sites and modalities."
+            },
+            {
+              "q": "What is WuXi Biologics' overall quality track record?",
+              "a": "As of June 2026: 49 regulatory inspections passed (23 by FDA/EMA), 166 facility licenses granted, and over 2,000 client GMP audits hosted. It passed an FDA for-cause inspection with zero critical findings in September and now EMA in December - covering both major agencies."
+            },
+            {
+              "q": "What does a quality record mean for a CDMO?",
+              "a": "For clients, inspection records determine whether commercial orders can be placed without supplemental audits; for CDMOs, zero-finding records underpin pricing power and renewal rates. Such assets cannot be replicated with capex alone - widely seen as the hardest moat in the industry."
+            }
+          ]
+        }
+      ]
+    },
+
+    "wuxi-biologics-hangzhou-expansion-2026": {
+      "title": "WuXi Biologics Expands Global Network with Hangzhou Site Acquisition: DS Capacity +20%, DP Sites to 21",
+      "summary": "WuXi Biologics announced the acquisition of an integrated DS/DP site in Xiaoshan, Hangzhou: nearly 70,000 sqm, ~90,000 liters planned DS capacity, lifting global planned DS capacity by ~20% to over 600,000 liters and DP facilities to 21; clinical DS capacity doubles with ~300 added batches per year supporting 400 new programs, plus the company's first commercial high-potency biologics facility and first cartridge-line.",
+      "source": "WuXi Biologics official WeChat post (Dec 2, 2026), original English text; prior coverage: acquisition intent reported Aug 2026",
+      "source_url": "https://mp.weixin.qq.com/s/3xX-S1uWwNE1Oio6IxF4_w",
+      "body": [
+        {
+          "lead": "Hangzhou, China, December 2, 2026 - WuXi Biologics (2269.HK) announced the planned acquisition of an integrated drug substance and drug product biologics site in Xiaoshan, Hangzhou, to serve growing market demand from clinical supply through commercial manufacturing."
+        },
+        {
+          "p": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21"
+        },
+        {
+          "p": "WuXi Biologics' planned global drug substance manufacturing capacity to exceed 600,000 liters, with drug product manufacturing capabilities spanning all presentation formats"
+        },
+        {
+          "p": "Clinical drug substance manufacturing capacity to double, adding 300 batches of annual capacity and bringing the Company's capacity to 400 new projects annually"
+        },
+        {
+          "p": "Expansion to include WuXi Biologics' first commercial manufacturing facility dedicated to high-potency biologics and its first cartridge filling line globally"
+        },
+        {
+          "p": "Hangzhou, China,"
+        },
+        {
+          "p": "December 2, 2026"
+        },
+        {
+          "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced plans to acquire an integrated drug substance (DS) and drug product (DP) manufacturing site in Xiaoshan, Hangzhou, expanding its global manufacturing network to meet rapidly growing market demand. The site will provide global clients with end-to-end manufacturing services spanning clinical supply, process scale-up, and commercial-scale manufacturing. The transaction is expected to close by the end of this month, with the site's first clinical DS manufacturing facility and two sterile DP manufacturing lines scheduled to commence operations in 2027."
+        },
+        {
+          "p": "The Xiaoshan site spans nearly 70,000 square meters in Hangzhou Biotech Valley, within the Hangzhou Airport Economic Demonstration Zone. The site is planned to house three biologics DS manufacturing facilities with a combined capacity of approximately 90,000 liters, along with three state-of-the-art sterile DP manufacturing lines supporting multiple presentation formats, including cartridges, prefilled syringes (PFS), and vials for both liquid and lyophilized products. Once fully operational, the site is expected to increase WuXi Biologics’ planned global DS manufacturing capacity by approximately 20%, bringing its total planned capacity to more than 600,000 liters, and expand its global DP manufacturing network to 21 facilities. With the added capacity, the Company can better support clients worldwide as their manufacturing needs grow."
+        },
+        {
+          "p": "The site currently houses two clinical DS manufacturing facilities. Once operational, these facilities are expected to add annual capacity for approximately 300 clinical DS batches, doubling WuXi Biologics' clinical DS manufacturing capacity and bringing the Company's capacity to 400 new biologics projects each year. The site will also provide commercial-scale DS manufacturing, including WuXi Biologics' first commercial manufacturing facility dedicated to high-potency biologics, extending the Company's integrated capabilities in this area. In addition, the site will feature the Company's first cartridge filling line, further expanding its DP manufacturing capabilities."
+        },
+        {
+          "p": "Dr. Chris Chen"
+        },
+        {
+          "p": "CEO"
+        },
+        {
+          "p": "WuXi Biologics"
+        },
+        {
+          "img": "/assets/img/wuxi-biologics-hangzhou-expansion-2026/ceo-chen.png",
+          "caption": "Dr. Chris Chen, CEO of WuXi Biologics"
+        },
+        {
+          "p": "Faster-than-expected growth in new projects and rising demand for commercial manufacturing as our clients' programs advance have made accelerating our manufacturing capacity expansion a near-term strategic priority. Adding the Xiaoshan site is an important step in strengthening our global manufacturing network and integrated service capabilities. We will continue to expand and optimize our global manufacturing footprint to meet clients' evolving needs. Backed by flexible capacity allocation, unified global quality standards, industry-leading technology platforms, and operational excellence, we will better serve our clients and help accelerate the development and commercialization of innovative biologics for patients worldwide."
+        },
+        {
+          "p": "The Xiaoshan site will operate in synergy with WuXi Biologics' existing sites across the United States, Ireland, Singapore, Germany, and China, further strengthening the Company's global manufacturing network. This network provides integrated dual-sourcing solutions across DS and DP, from clinical development through commercial-scale manufacturing. As of June 30, 2026, WuXi Biologics had passed 49 regulatory inspections worldwide, achieving a 100% success rate, including 23 conducted by the U.S. Food and Drug Administration (FDA) and the European Medicines Agency (EMA)."
+        },
+        {
+          "img": "/assets/img/wuxi-biologics-hangzhou-expansion-2026/logo.jpg",
+          "caption": "WuXi Biologics — Global Solution Provider"
+        },
+        {
+          "p": "About"
+        },
+        {
+          "p": "WuXi Biologics"
+        },
+        {
+          "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+        },
+        {
+          "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+        },
+        {
+          "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+        },
+        {
+          "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+        },
+        {
+          "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+        },
+        {
+          "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+        },
+        {
+          "p": "Business"
+        },
+        {
+          "p": "info@wuxibiologics.com"
+        },
+        {
+          "p": "Media"
+        },
+        {
+          "p": "PR@wuxibiologics.com"
+        },
+        {
+          "h": "FAQ"
+        },
+        {
+          "faq": [
+            {
+              "q": "What are the Xiaoshan site's scale and capacity figures?",
+              "a": "Located in Hangzhou Biotech Valley, nearly 70,000 sqm; three planned DS facilities totaling ~90,000 liters plus three sterile DP lines (cartridge, prefilled syringe, liquid and lyophilized vials). Once operational, global planned DS capacity rises ~20% to over 600,000 liters and DP facilities from 19 to 21."
+            },
+            {
+              "q": "How much does clinical capacity increase?",
+              "a": "Two existing clinical DS facilities will add ~300 clinical batches per year, doubling clinical DS capacity and supporting 400 new biologics programs annually; a commercial DS facility will also be built, including the company's first commercial high-potency biologics facility and first cartridge DP line."
+            },
+            {
+              "q": "How does this relate to the August announcement?",
+              "a": "In August the company disclosed its intent to acquire the site (the former Transcenta Hangzhou base, ~RMB 190m); this announcement confirms the deal and reveals full capacity data - the same asset at its closing stage, shifting focus from the transaction to the capacity."
+            },
+            {
+              "q": "What signal does this expansion send?",
+              "a": "CEO Dr. Chris Chen cited faster-than-expected new project growth and rising commercial demand, making capacity expansion a near-term strategic priority. With 169 integrated projects added in H1, large-scale domestic expansion indicates demand-driven growth rather than shift; capacity positioning and the dual-sourcing strategy advance in parallel."
+            }
+          ]
+        }
+      ]
     }
 
 }
