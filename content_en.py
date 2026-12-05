@@ -3314,6 +3314,99 @@ ARTICLES_EN = {
           ]
         }
       ]
+    },
+
+    "wuxi-apptec-middletown-2026": {
+      "title": "WuXi AppTec's Largest U.S. Site Begins Operations: USD 500M, 1.74M Sq Ft, Finished-Dose Capacity Closer to Clients",
+      "summary": "WuXi AppTec's new facility in Middletown, Delaware began operations on November 30: USD 500 million invested, 1.74 million square feet, ~500 jobs - the company's largest U.S. site. Oral solids are online; sterile fill-finish starts Q4 2027 - bringing its unified global CRDMO capabilities closer to U.S. clients.",
+      "source": "WuXi AppTec official WeChat Bilingual News (Nov 30, 2026) and company press release, original English text",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzAwMDA5NTIxNQ==&mid=2650129861&idx=1&sn=9111f1bb34af54b6f787276c3152ea05",
+      "body": [
+        {
+          "lead": "MIDDLETOWN, Delaware, November 30, 2026 - WuXi AppTec today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware: USD 500 million invested, 1.74 million square feet, and approximately 500 full-time jobs once fully operational - the company's largest site in the United States."
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-middletown-2026/cover-middletown.jpg",
+          "caption": "Aerial view of WuXi AppTec's Middletown, Delaware site - the company's largest U.S. facility"
+        },
+        {
+          "p": "MIDDLETOWN, Delaware, November 30, 2026 — WuXi AppTec, a leading global pharmaceutical CRDMO (Contract Research, Development, and Manufacturing Organization), today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware. Representing $500 million invested and approximately 500 full time jobs once fully operational, the 1.74 million-square-foot facility is the company’s largest in the United States and marks a significant milestone in its long-term commitment to the U.S. pharmaceutical industry."
+        },
+        {
+          "img": "/assets/img/wuxi-apptec-middletown-2026/site-aerial.jpg",
+          "caption": "The Middletown site: clinical and commercial finished-dose manufacturing (oral solids + sterile fill-finish)"
+        },
+        {
+          "p": "The new facility will manufacture finished drug products, for clinical and commercial supply, including oral solid dosage forms and sterile fill-finish products, as well as packaging and labeling services. These capabilities are essential to preparing medicines for clinical trials and, ultimately, for patients. Laboratory work and oral solid manufacturing operations have commenced, with related packaging and labeling services available Q3 2027; sterile fill-finish manufacturing lines are expected to begin operations in Q4 2027, with packaging and labeling services available Q2 2028."
+        },
+        {
+          "p": "\"Developing a promising medicine is only part of the journey. It must also be made into a finished product, with the quality, consistency and capacity needed to reach patients,\" said Dr. Minzhang Chen, co-CEO, WuXi AppTec. \"Our customers increasingly need manufacturing options that they can rely on, close to where they operate and supported by our global network. This investment in Delaware brings closer to our U.S. customers the capabilities, expertise, and operating standards we have built over more than 25 years, while creating opportunities to train and develop local talent with the same commitment to quality and operational excellence that underpins our work around the world.\""
+        },
+        {
+          "p": "The Middletown facility builds on WuXi AppTec's established U.S. operations, including its pharmaceutical development and manufacturing activities in San Diego, California, which began in 2016. It is also part of the company’s broader manufacturing network spanning the United States, Europe, and Asia, with expanded operations in Switzerland in 2026 and additional capacity under development in Singapore."
+        },
+        {
+          "p": "\"I am excited about what this launch means for the future of Middletown,\" said Kenneth Branner, Mayor of Middletown. \"With WuXi AppTec now manufacturing medicines in our community, Middletown is establishing itself as a home for pharmaceutical production, supporting Delaware’s goal of building a strong life sciences economy.\""
+        },
+        {
+          "p": "\"We are grateful for the support and partnership of the State of Delaware, the Town of Middletown, and the many partners who have helped bring this facility to life,\" said Dr. Richard Connell, WuXi AppTec's US/EU President. \"Our work in the United States has grown over many years, and Delaware is an important next step. We are bringing experienced colleagues and established practices together with local talent, investing in training, and building a team that can grow with this facility. We look forward to becoming a lasting part of the Middletown community.\""
+        },
+        {
+          "p": "As operations expand, the Middletown site will draw on WuXi AppTec’s integrated CRDMO platform, established quality systems, and operating standards. The facility adds a U.S. manufacturing option to the company’s global network, allowing customers greater flexibility and efficiency in planning and supplying their medicines for patients."
+        },
+        {
+          "p": "About WuXi AppTec"
+        },
+        {
+          "p": "WuXi AppTec is a trusted partner and contributor to the pharmaceutical and life sciences industries, providing R&D and manufacturing services that help advance healthcare innovation. With operations across Asia, Europe, and North America, we offer integrated, end-to-end services through our unique CRDMO (Contract Research, Development, and Manufacturing Organization) platform. We are privileged to work alongside partners across 30+ countries, supporting their efforts to bring breakthrough treatments to patients. Guided by our vision that every drug can be made and every disease can be treated, we are committed to advancing breakthroughs for patients—one collaboration at a time. Learn more at www.wuxiapptec.com."
+        },
+        {
+          "h": "FAQ"
+        },
+        {
+          "faq": [
+            {
+              "q": "What is the scale and start-up timeline of the Middletown site?",
+              "a": "USD 500 million invested, 1.74 million square feet, the company's largest U.S. facility, with ~500 full-time jobs at full operation. Labs and oral solid dosage lines are operational; packaging/labeling follows in Q3 2027; sterile fill-finish starts Q4 2027 with its packaging/labeling in Q2 2028."
+            },
+            {
+              "q": "What capabilities does it provide?",
+              "a": "Finished drug product manufacturing for clinical and commercial supply - oral solid dosage forms and sterile fill-finish - plus packaging and labeling: turning candidates into medicines ready for trials and ultimately patients."
+            },
+            {
+              "q": "How does it relate to the San Diego site?",
+              "a": "Middletown builds on WuXi AppTec's U.S. operations in San Diego since 2016 and joins a global network across the U.S., Europe and Asia; Swiss operations expanded in 2026 and Singapore capacity is under development."
+            },
+            {
+              "q": "What does it mean for clients?",
+              "a": "A new U.S.-based manufacturing option: closer to where clients operate, backed by the global network, giving greater flexibility and efficiency in planning medicine supply under one global quality system."
+            }
+          ]
+        }
+      ]
+    },
+
+    "wuxi-xdc-singapore-first-gmp-2026": {
+    "title": "WuXi XDC's Singapore Site Delivers First GMP Manufacturing of Drug Substance and Drug Product",
+    "summary": "WuXi XDC announced that its Singapore site has successfully completed the first GMP manufacturing of bioconjugate drug substance (DS) and drug products (DP): DS at the dual-function BCM3 line as a clinical resupply batch (200-2,000L antibody intermediates, up to 2,000L conjugated DS) and DP at DP4 (one 10 m2 and two 30 m2 lyophilizers, up to 8 million vials/year). The milestone moves the first overseas site from GMP release to substantial supply and delivery.",
+    "source": "WuXi XDC official press release (Nov 2, 2026), original English text",
+    "source_url": "https://wuxixdc.com/wuxi-xdcs-singapore-site-successfully-delivered-first-gmp-manufacturing-of-drug-substance-and-drug-product",
+    "body": [
+    {"lead": "Singapore, November 2, 2026 - WuXi XDC Cayman Inc. (2268.HK), a leading global CRDMO focused on the bioconjugate industry, today announced that its Singapore site has successfully completed the first GMP manufacturing of bioconjugate drug substance (DS) and drug products (DP). This milestone marks the site's official entry into substantial supply and delivery following GMP release, and validates the executability, consistent quality and delivery reliability of its end-to-end integrated manufacturing services in Singapore."},
+    {"img": "/assets/img/wuxi-xdc-singapore-first-gmp-2026/bcm3-dp4.jpg", "caption": "WuXi XDC's Singapore site: BCM3 conjugation DS line and DP4 sterile drug product facility (facility photo)"},
+    {"p": "The first GMP batch of DS was manufactured in the BCM3 facility's DS line as a clinical resupply batch. BCM3 features an efficient and flexible 'dual-function' design, offering integrated end-to-end commercial manufacturing services from antibody intermediates to conjugated drug substances. The production line supports batch sizes from 200 L to 2,000 L for antibody intermediates and up to 2,000 L for conjugated drug substances."},
+    {"p": "The first GMP batch of DP was manufactured in the DP4 facility with a clinical batch size. Equipped with one 10 m2 and two 30 m2 lyophilizers, DP4 has an annual capacity of up to 8 million vials of liquid or lyophilized bioconjugates. The facility offers comprehensive end-to-end sterile drug product manufacturing and packaging services, covering tools washing and sterilization, compounding, vial washing, depyrogenation, filling, lyophilization, capping, external washing, manual visual inspection, automated visual inspection, labeling, and packaging."},
+    {"p": "Dr. Jimmy Li, CEO of WuXi XDC, stated: 'The ADC industry faces rising demands for speed and agility in GMP supply. WuXi XDC's Global Dual-Sourcing strategy will provide clients with more agile and adaptable supply chain services. The successful completion of this first GMP manufacturing of DS and DP at our Singapore site proves that we have not only built manufacturing facilities aligned with international standards, but also established the capability to run consistent GMP operations and deliver reliably on client timelines. It validates the full closed loop of WuXi XDC's overseas capacity - from GMP release to commercial supply. Clients' trust in placing their GMP manufacturing at our Singapore site strongly endorses our integrated quality system and operational excellence.'"},
+    {"p": "The company said it will continue to foster seamless collaboration between the Singapore site and its sites in Wuxi, Shanghai, Hefei and Suzhou, delivering resilient, end-to-end CRDMO solutions for bioconjugate therapies to clients worldwide."},
+    {"quote": "From GMP release to first DS and DP deliveries, the Singapore site has crossed from 'built and qualified' to 'running reliably' - turning the Global Dual-Sourcing strategy into verifiable batch records.", "by": "cxdmo.com industry desk"},
+    {"h": "FAQ"},
+    {"faq": [
+    {"q": "How does this differ from the earlier GMP release?", "a": "GMP release meant the facility and quality systems were qualified; first GMP manufacturing and delivery means actual batches were produced and supplied - moving from 'built and inspected' to 'running stably and delivering on time.' The company says this validates the full loop from GMP release to commercial supply."},
+    {"q": "What do BCM3 and DP4 each do?", "a": "BCM3 is the dual-function conjugation DS line (200-2,000L antibody intermediates, up to 2,000L conjugated DS) and ran the first clinical resupply batch; DP4 is the sterile DP facility with one 10 m2 and two 30 m2 lyophilizers, up to 8 million vials/year, covering compounding, filling, lyophilization, inspection, labeling and packaging."},
+    {"q": "What does 'Global Dual-Sourcing' mean here?", "a": "The Singapore site works in concert with Wuxi, Shanghai, Hefei and Suzhou to give clients switchable manufacturing origins - increasingly a practical need for ADC buyers amid Section 232 tariffs and supply-chain resilience requirements. First GMP delivery gives the strategy a verifiable execution record."},
+    {"q": "What does this mean for WuXi XDC's growth cadence?", "a": "The company previously disclosed unfinished service orders of ~USD 2bn (+50.4%), total orders including milestones of ~USD 2.2bn (+62.2%), and a 2025-2030 revenue CAGR target of 30%-35%. First GMP delivery underpins capacity ramp and overseas order intake, though the company has noted the site's revenue contribution stays limited before 2027."}
+    ]}
+    ]
     }
 
 }

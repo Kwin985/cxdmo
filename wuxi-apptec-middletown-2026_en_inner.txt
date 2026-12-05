@@ -1,0 +1,69 @@
+"wuxi-apptec-middletown-2026": {
+  "title": "WuXi AppTec's Largest U.S. Site Begins Operations: USD 500M, 1.74M Sq Ft, Finished-Dose Capacity Closer to Clients",
+  "summary": "WuXi AppTec's new facility in Middletown, Delaware began operations on November 30: USD 500 million invested, 1.74 million square feet, ~500 jobs - the company's largest U.S. site. Oral solids are online; sterile fill-finish starts Q4 2027 - bringing its unified global CRDMO capabilities closer to U.S. clients.",
+  "source": "WuXi AppTec official WeChat Bilingual News (Nov 30, 2026) and company press release, original English text",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzAwMDA5NTIxNQ==&mid=2650129861&idx=1&sn=9111f1bb34af54b6f787276c3152ea05",
+  "body": [
+    {
+      "lead": "MIDDLETOWN, Delaware, November 30, 2026 - WuXi AppTec today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware: USD 500 million invested, 1.74 million square feet, and approximately 500 full-time jobs once fully operational - the company's largest site in the United States."
+    },
+    {
+      "img": "/assets/img/wuxi-apptec-middletown-2026/cover-middletown.jpg",
+      "caption": "Aerial view of WuXi AppTec's Middletown, Delaware site - the company's largest U.S. facility"
+    },
+    {
+      "p": "MIDDLETOWN, Delaware, November 30, 2026 — WuXi AppTec, a leading global pharmaceutical CRDMO (Contract Research, Development, and Manufacturing Organization), today announced the start of operations at its new pharmaceutical manufacturing facility in Middletown, Delaware. Representing $500 million invested and approximately 500 full time jobs once fully operational, the 1.74 million-square-foot facility is the company’s largest in the United States and marks a significant milestone in its long-term commitment to the U.S. pharmaceutical industry."
+    },
+    {
+      "img": "/assets/img/wuxi-apptec-middletown-2026/site-aerial.jpg",
+      "caption": "The Middletown site: clinical and commercial finished-dose manufacturing (oral solids + sterile fill-finish)"
+    },
+    {
+      "p": "The new facility will manufacture finished drug products, for clinical and commercial supply, including oral solid dosage forms and sterile fill-finish products, as well as packaging and labeling services. These capabilities are essential to preparing medicines for clinical trials and, ultimately, for patients. Laboratory work and oral solid manufacturing operations have commenced, with related packaging and labeling services available Q3 2027; sterile fill-finish manufacturing lines are expected to begin operations in Q4 2027, with packaging and labeling services available Q2 2028."
+    },
+    {
+      "p": "\"Developing a promising medicine is only part of the journey. It must also be made into a finished product, with the quality, consistency and capacity needed to reach patients,\" said Dr. Minzhang Chen, co-CEO, WuXi AppTec. \"Our customers increasingly need manufacturing options that they can rely on, close to where they operate and supported by our global network. This investment in Delaware brings closer to our U.S. customers the capabilities, expertise, and operating standards we have built over more than 25 years, while creating opportunities to train and develop local talent with the same commitment to quality and operational excellence that underpins our work around the world.\""
+    },
+    {
+      "p": "The Middletown facility builds on WuXi AppTec's established U.S. operations, including its pharmaceutical development and manufacturing activities in San Diego, California, which began in 2016. It is also part of the company’s broader manufacturing network spanning the United States, Europe, and Asia, with expanded operations in Switzerland in 2026 and additional capacity under development in Singapore."
+    },
+    {
+      "p": "\"I am excited about what this launch means for the future of Middletown,\" said Kenneth Branner, Mayor of Middletown. \"With WuXi AppTec now manufacturing medicines in our community, Middletown is establishing itself as a home for pharmaceutical production, supporting Delaware’s goal of building a strong life sciences economy.\""
+    },
+    {
+      "p": "\"We are grateful for the support and partnership of the State of Delaware, the Town of Middletown, and the many partners who have helped bring this facility to life,\" said Dr. Richard Connell, WuXi AppTec's US/EU President. \"Our work in the United States has grown over many years, and Delaware is an important next step. We are bringing experienced colleagues and established practices together with local talent, investing in training, and building a team that can grow with this facility. We look forward to becoming a lasting part of the Middletown community.\""
+    },
+    {
+      "p": "As operations expand, the Middletown site will draw on WuXi AppTec’s integrated CRDMO platform, established quality systems, and operating standards. The facility adds a U.S. manufacturing option to the company’s global network, allowing customers greater flexibility and efficiency in planning and supplying their medicines for patients."
+    },
+    {
+      "p": "About WuXi AppTec"
+    },
+    {
+      "p": "WuXi AppTec is a trusted partner and contributor to the pharmaceutical and life sciences industries, providing R&D and manufacturing services that help advance healthcare innovation. With operations across Asia, Europe, and North America, we offer integrated, end-to-end services through our unique CRDMO (Contract Research, Development, and Manufacturing Organization) platform. We are privileged to work alongside partners across 30+ countries, supporting their efforts to bring breakthrough treatments to patients. Guided by our vision that every drug can be made and every disease can be treated, we are committed to advancing breakthroughs for patients—one collaboration at a time. Learn more at www.wuxiapptec.com."
+    },
+    {
+      "h": "FAQ"
+    },
+    {
+      "faq": [
+        {
+          "q": "What is the scale and start-up timeline of the Middletown site?",
+          "a": "USD 500 million invested, 1.74 million square feet, the company's largest U.S. facility, with ~500 full-time jobs at full operation. Labs and oral solid dosage lines are operational; packaging/labeling follows in Q3 2027; sterile fill-finish starts Q4 2027 with its packaging/labeling in Q2 2028."
+        },
+        {
+          "q": "What capabilities does it provide?",
+          "a": "Finished drug product manufacturing for clinical and commercial supply - oral solid dosage forms and sterile fill-finish - plus packaging and labeling: turning candidates into medicines ready for trials and ultimately patients."
+        },
+        {
+          "q": "How does it relate to the San Diego site?",
+          "a": "Middletown builds on WuXi AppTec's U.S. operations in San Diego since 2016 and joins a global network across the U.S., Europe and Asia; Swiss operations expanded in 2026 and Singapore capacity is under development."
+        },
+        {
+          "q": "What does it mean for clients?",
+          "a": "A new U.S.-based manufacturing option: closer to where clients operate, backed by the global network, giving greater flexibility and efficiency in planning medicine supply under one global quality system."
+        }
+      ]
+    }
+  ]
+}
