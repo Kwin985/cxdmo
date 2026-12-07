@@ -15,6 +15,9 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 12/07 药明生物爱尔兰基地再获 EMA 批准（54000L 产能/商业化项目扩容，官方中英双语+基地实拍图，优先提交）
+https://cxdmo.com/zh/articles/wuxi-biologics-ireland-ema-2026.html
+https://cxdmo.com/articles/wuxi-biologics-ireland-ema-2026.html
 # 12/05 头部企业图文稿 2 篇（药明康德米德尔顿基地投产/药明合联新加坡首批GMP交付，实拍图+FAQ，优先提交）
 https://cxdmo.com/zh/articles/wuxi-apptec-middletown-2026.html
 https://cxdmo.com/articles/wuxi-apptec-middletown-2026.html
@@ -137,4 +140,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 312 条：149 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 314 条：150 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）

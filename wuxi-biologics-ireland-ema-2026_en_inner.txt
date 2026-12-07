@@ -1,0 +1,114 @@
+"wuxi-biologics-ireland-ema-2026": {
+  "title": "WuXi Biologics' Ireland Site Receives Another EMA Approval, Expanding Commercial Portfolio at 54,000 L DS Capacity",
+  "summary": "WuXi Biologics' Dundalk, Ireland site received another EMA approval on December 7 for commercial manufacture of an innovative biologic for a global pharma client. The site has 54,000 L DS capacity (48,000 L fed-batch + 6,000 L perfusion), up to 16,000 L batch size, and multiple completed large-scale PPQ campaigns - its second EU regulatory endorsement in December.",
+  "source": "WuXi Biologics official WeChat post (Dec 7, 2026), original English text",
+  "source_url": "https://mp.weixin.qq.com/s/RenWjk4j9KrcYQ07FCfH2Q",
+  "body": [
+    {
+      "lead": "DUNDALK, Ireland, December 7, 2026 - WuXi Biologics (2269.HK), a leading global CRDMO, today announced that its Ireland site has received another approval from the European Medicines Agency (EMA) for commercial manufacture of an innovative biologic for a global pharmaceutical client."
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-ireland-ema-2026/ireland-site.jpg",
+      "caption": "Aerial view of WuXi Biologics' Dundalk, Ireland site: key European commercial hub with 54,000 L DS capacity"
+    },
+    {
+      "p": "WuXi Biologics Ireland Site Receives Another EMA Approval, Further Expanding Its Commercial Project Portfolio"
+    },
+    {
+      "p": "DUNDALK, Ireland"
+    },
+    {
+      "p": "December 7, 2026"
+    },
+    {
+      "p": "WuXi Biologics (2269.HK), a leading global Contract Research, Development, and Manufacturing Organization (CRDMO), today announced that its Ireland facility has received another approval from the European Medicines Agency (EMA) for the commercial manufacturing of an innovative biologic for a global pharmaceutical client."
+    },
+    {
+      "p": "The approval adds another commercial product to the Ireland site's growing manufacturing portfolio. The site now serves multiple global clients, further establishing its track record in large-scale commercial biologics manufacturing."
+    },
+    {
+      "p": "Dr. Chris Chen"
+    },
+    {
+      "p": "CEO"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "p": "The latest EMA approval is another important milestone for our Ireland site, which demonstrates our commitment to qualityand reliable commercial manufacturing. With a growing number of global clientprograms, the Ireland team continues to deliver the technical expertise andoperational excellence required to support innovative biologics throughcommercialization. We are proud to support our partners in bringinghigh-quality biologics to patients worldwide."
+    },
+    {
+      "p": "The Ireland site is one of WuXi Biologics' key commercial manufacturing hubs in Europe, with 54,000 L of drug substance manufacturing capacity, comprising 48,000 L fed-batch and 6,000 L perfusion capacity, and batch scale up to 16,000 L. The site has successfully executed multiple large-scale Process Performance Qualification (PPQ) campaigns, supporting the progression of client programs into commercial manufacturing."
+    },
+    {
+      "p": "The latest approval also builds on WuXi Biologics' strong global quality and regulatory track record. As of June 2026, the company has successfully passed 49 regulatory inspections, including 23 conducted by the U.S. Food and Drug Administration (FDA) and EMA. This global quality system provides a consistent foundation for regulatory readiness and commercial manufacturing across the company's worldwide network."
+    },
+    {
+      "p": "The Ireland site has also received major industry recognition in each of the past four years, including the ISPE Facility of the Year Award in 2023, the Overall Business of the Year Award at the 2024 Louth Business Awards, and the Operational Excellence in Life Sciences Award at the 2025 Operational Excellence Awards. In 2026, it was named the Overall Excellence in Life Sciences winner at the Life Sciences Industry Awards."
+    },
+    {
+      "img": "/assets/img/wuxi-biologics-ireland-ema-2026/logo.jpg",
+      "caption": "WuXi Biologics — Global Solution Provider"
+    },
+    {
+      "p": "About"
+    },
+    {
+      "p": "WuXi Biologics"
+    },
+    {
+      "p": "WuXi Biologics (stock code: 2269.HK) is a leading global Contract Research, Development and Manufacturing Organization (CRDMO) offering end-to-end solutions that enable partners to discover, develop and manufacture biologics – from concept to commercialization – for the benefit of patients worldwide*."
+    },
+    {
+      "p": "With over 14,000 employees in China, the United States, Ireland, Germany, and Singapore, including experts and scientists in biologics R&D and manufacturing, technology innovation, and operational excellence, WuXi Biologics leverages its technologies and expertise to deliver efficient, cost-effective, and scalable biologics solutions tailored to meet clients' needs. By embedding digital capability and infrastructure across the full biopharmaceutical value chain, the company turns data, computation, and prediction into transparent client experience, faster development, intelligent operations, and more efficient manufacturing. As of June 30, 2026, WuXi Biologics is supporting 1064 integrated client projects, including 78 in Phase III and 28 in commercial manufacturing, with complex modalities representing more than half of the entire project portfolio."
+    },
+    {
+      "p": "WuXi Biologics regards sustainability as the cornerstone of long-term business growth. The company continuously drives technology innovations to offer advanced end-to-end Green CRDMO solutions for its global partners while demonstrating exemplary Environmental, Social and Governance (ESG) practices. Committed to creating shared value, it collaborates with all stakeholders to foster positive social and environmental impacts, and promote responsible practices that empower the entire value chain."
+    },
+    {
+      "p": "For more information about WuXi Biologics, please visit: www.wuxibiologics.com."
+    },
+    {
+      "p": "*The winner of the \"2026 Biologics CDMO of the Year\" (Large CDMOs) (Life Science Connect / Outsourced Pharma)"
+    },
+    {
+      "p": "*The winner of the \"2026 Best Contract Development & Manufacturing Organization Award\" (ABEA)"
+    },
+    {
+      "p": "Business"
+    },
+    {
+      "p": "info@wuxibiologics.com"
+    },
+    {
+      "p": "Media"
+    },
+    {
+      "p": "PR@wuxibiologics.com"
+    },
+    {
+      "h": "FAQ"
+    },
+    {
+      "faq": [
+        {
+          "q": "What is the significance of this EMA approval?",
+          "a": "It expands the Ireland site's commercial project portfolio with commercial manufacture of an innovative biologic for a global pharma client. Following the zero-finding EMA inspection of six Wuxi Mashan facilities on Dec 3, it is another EU regulatory endorsement of WuXi Biologics' commercial delivery capability."
+        },
+        {
+          "q": "What are the Ireland site's capacity and capabilities?",
+          "a": "54,000 L of drug substance capacity (48,000 L fed-batch + 6,000 L perfusion), with maximum batch size up to 16,000 L - one of the company's key European commercial hubs, having completed multiple large-scale PPQ campaigns."
+        },
+        {
+          "q": "What is the company's quality and compliance record?",
+          "a": "As of June 2026, 49 regulatory inspections passed, including 23 by FDA and EMA; its unified global quality system underpins commercial supply worldwide. December brought two EMA positives: zero findings at Wuxi Mashan and this new Ireland approval."
+        },
+        {
+          "q": "What other recognition has the Ireland site received?",
+          "a": "Major industry awards in each of the past four years, including the 2023 ISPE Facility of the Year Award and the 2024 Louth Business Awards 'Company of the Year' - recognition spanning facility design and operational excellence."
+        }
+      ]
+    }
+  ]
+}
