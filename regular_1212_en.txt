@@ -1,0 +1,85 @@
+    "asymchem-tides-tianjin-35b-2026": {
+        "title": "Two Bets, 5.5 Billion Yuan, Eight Months: Asymchem Adds 3.5 Billion-Yuan New-Molecule Project in Tianjin",
+        "summary": "On 8 December, Asymchem signed a cooperation memorandum with the Tianjin Economic-Technological Development Area to invest 3.5 billion yuan in a peptide, oligonucleotide and bioconjugate drug industrialisation project plus a production-platform expansion — the second bet in the same park within eight months (a 2-billion-yuan deal was signed in April), bringing the total to 5.5 billion. Backing the expansion: first-nine-month emerging-business revenue of 1.923 billion yuan (+50.20%), a 163.47% rise in chemical macromolecule backlog, and peptide solid-phase capacity heading to about 69,000 litres by year-end.",
+        "body": [
+            {
+                "lead": "On 8 December, Asymchem's peptide, oligonucleotide and bioconjugate drug industrialisation project formally landed: the company signed a cooperation memorandum with the Tianjin Economic-Technological Development Area (TEDA) for a series of projects with an estimated total investment of 3.5 billion yuan."
+            },
+            {
+                "img": "/assets/img/asymchem-tides-tianjin-35b-2026/signing-ceremony.jpg",
+                "caption": "Signing ceremony: the cooperation memorandum for Asymchem's peptide, oligonucleotide and bioconjugate industrialisation project (image: Asymchem Pharmaceutical Group official website)"
+            },
+            {
+                "p": "This is another milestone after April 2026, when Asymchem's integrated chemical macromolecule CDMO R&D and manufacturing project (estimated investment 2 billion yuan) landed in TEDA and broke ground in June. The two investments sit in the same park and total about 5.5 billion yuan in planned investment over eight months, all pointing at one new-molecule CDMO line — peptides, oligonucleotides (TIDES) and bioconjugates."
+            },
+            {
+                "h": "A bet not yet broken ground: a memorandum is not a line"
+            },
+            {
+                "p": "The scope needs to be stated precisely. The 3.5 billion yuan is an estimated total investment; what was signed is a memorandum of understanding. The project will be designed in full, built in phases and brought online in batches, and is currently at the preparation stage. Land procedures, project filing, environmental review, planning and construction permits are all still pending. The memorandum is valid until 31 December 2036. Per the company's announcement, the project will not have a material impact on financial position or operating results in the near term. In short, this is a production schedule, not a line already in operation."
+            },
+            {
+                "p": "But read together with April's deal, the direction is unambiguous. The 2-billion-yuan chemical macromolecule project obtained its construction permit on 9 June — less than two months from signing to groundbreaking. The new 3.5-billion-yuan project, once built, will form a coordinated whole with it and link existing site capacity, covering full-cycle supply from preclinical through commercialisation. At the same board meeting, the company also approved a foreign-exchange derivatives hedging proposal (margin and premium cap of US$24 million; maximum contract value of US$600 million on any trading day) to hedge currency volatility."
+            },
+            {
+                "img": "/assets/img/asymchem-tides-tianjin-35b-2026/signing-group.jpg",
+                "caption": "Group photo of both parties: Asymchem and TEDA sign the cooperation memorandum for the new-molecule industrialisation project (image: Asymchem Pharmaceutical Group official website)"
+            },
+            {
+                "h": "The confidence to expand: emerging business now a third of revenue"
+            },
+            {
+                "p": "The sustained build-out rests on orders already booked. Asymchem's Q3 2026 report shows first-nine-month revenue of 5.395 billion yuan (+16.52%), of which emerging-business revenue was 1.923 billion yuan (+50.20%) — about a third (35.6%) of total revenue by the announcement's figures. Q3 attributable net profit was 332 million yuan (+81.49%). On the half-year basis, chemical macromolecule CDMO revenue was 736 million yuan in H1 (+94.14%), and backlog at the report date was up 163.47% year on year, with overseas orders accounting for 68.30%."
+            },
+            {
+                "table": {
+                    "caption": "Asymchem's Tianjin new-molecule projects: two investments and the capacity ledger",
+                    "head": ["Timing", "Investment / capacity", "Content", "Status"],
+                    "rows": [
+                        ["Apr 2026", "2.0 bn yuan", "Integrated chemical macromolecule CDMO R&D and manufacturing project", "Groundbroken 9 Jun"],
+                        ["Dec 2026", "3.5 bn yuan", "Peptide, oligonucleotide, bioconjugate industrialisation + platform expansion", "Preparation stage"],
+                        ["End-2026 target", "~69,000 L", "Total peptide solid-phase reactor volume (currently >45,000 L)", "Ramping"],
+                        ["Formulation", "6,000 m2 / 50 mn", "Formulation workshop area / prefilled-syringe annual capacity", "Under construction"],
+                        ["Order signal", "+163.47%", "Chemical macromolecule backlog YoY (H1 report basis)", "Disclosed"]
+                    ],
+                    "notes": "Source: Asymchem announcements, official website, H1 and Q3 2026 reports; the 3.5 billion yuan is an estimated total and the project is at the preparation stage."
+                }
+            },
+            {
+                "h": "The scarcity in TIDES is not reactors — it is the full chain"
+            },
+            {
+                "p": "Asymchem stresses in its official article that the TIDES capacity gap is a structural bottleneck in key process steps: peptides hinge on late-stage scale-up and formulation hand-off, while oligonucleotides depend more on integrated late-stage complex processes and delivery systems. Its technology stack spans upstream Tag-LPPS/Tag-LPOS liquid-phase synthesis platforms and AI-driven chemo-enzymatic synthesis, and downstream multi-column countercurrent solvent gradient purification (MCSGP), AI-assisted process analytical technology (PAT) and continuous cleavage-precipitation. The capacity system is summarised as the '5S' framework — Scale, Speed, Supply Security, Sustainability and Strategic Readiness."
+            },
+            {
+                "p": "Demand-side numbers provide the context for the expansion: the company's website cites analyses putting the global peptide drug market at US$224.3 billion by 2030 and the oligonucleotide drug market at US$29 billion over the same period. As previously mapped on this site, WuXi AppTec's TIDES revenue reached 11.52 billion yuan in the first nine months (+46.9%) with peptide solid-phase reactors above 100,000 litres, and Hybio added 10 tonnes/year of peptide capacity in Wuhan — leading players are adding reactors in the same window. ST Nuotai's 'revenue up, profit down' serves as the counterpoint: peptide CDMO services and peptide API are two different businesses, and whether capacity converts into stable commercial-batch delivery is the dividing line."
+            },
+            {
+                "quote": "A memorandum is not a production line. But two bets in the same park in eight months — 2 billion in April and 3.5 billion in December — leave little doubt where Asymchem is placing its chips. What to watch next: whether the 69,000 litres becomes commercial batches that pass release consistently.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What does the 3.5-billion-yuan project invest in, and where does it stand?",
+                        "a": "It invests 3.5 billion yuan in Tianjin's nucleic-acid pharma park to build peptide, oligonucleotide and bioconjugate industrialisation facilities plus an expanded drug production service platform. What was signed is a memorandum with TEDA; the project is designed in full, built and launched in phases and is at the preparation stage. Land, filing, environmental review, planning and construction permits are pending, and the memorandum is valid through end-2036. No material near-term financial impact is expected."
+                    },
+                    {
+                        "q": "How does it relate to the 2-billion-yuan April deal?",
+                        "a": "Two bets in the same park on the same track: April's 2-billion-yuan integrated chemical macromolecule CDMO project broke ground on 9 June; the new 3.5-billion-yuan project will coordinate with it and link existing site capacity, covering preclinical-to-commercial supply. Together they total about 5.5 billion yuan."
+                    },
+                    {
+                        "q": "How far is Asymchem expanding TIDES capacity?",
+                        "a": "Peptide solid-phase synthesis capacity is expected to reach about 69,000 litres by end-2026 (currently above 45,000 litres). Oligonucleotide capacity keeps expanding, alongside a 6,000-square-metre formulation workshop with 50 million prefilled syringes per year; upstream non-natural amino acids, enzymes and nucleoside monomers are secured through both in-house production and external sourcing."
+                    },
+                    {
+                        "q": "Is there order support for the expansion?",
+                        "a": "Yes. First-nine-month emerging-business revenue was 1.923 billion yuan (+50.20%), about a third of total revenue; chemical macromolecule CDMO H1 revenue was 736 million yuan (+94.14%), with backlog up 163.47% and overseas orders at 68.30% as of the H1 report. Note the Q3 report did not update the backlog breakdown — the US$1.673-billion figure (+53.77%) is from the H1 report."
+                    }
+                ]
+            }
+        ]
+    },
