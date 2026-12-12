@@ -3766,6 +3766,90 @@ ARTICLES_EN = {
             }
         ]
     },
+    "asymchem-kadasha-first-shipment-2026": {
+        "title": "99 Days from Approval to Dispatch: Asymchem Delivers First Commercial Shipment of Kadasha, a CDMO Delivery Case Study",
+        "summary": "On 2 December 2026, the first commercial shipment of Kadasha (mesylated deuterated osimertinib analogue, TY-9591), a Class 1 innovative drug from Chinese biotech TYK Medicines, departed from Asymchem's Tianjin site — just 99 days after NMPA conditional approval on 25 August. Asymchem provided API and formulation process optimization, clinical supply and regulatory filing support, moving a domestic targeted therapy for EGFR-mutant NSCLC with brain metastases from approval into a nationwide distribution network. A measurable example of CDMO 'delivery in action'.",
+        "body": [
+            {
+                "lead": "On the morning of 2 December, the first commercial shipment launch ceremony for mesylated deuterenib tablets (brand name: Kadasha) themed 'Riding the Momentum, Embarking on a New Journey' was held at the Tianjin manufacturing site of Asymchem, production partner to TYK Medicines. Having completed quality release, the first batch of Kadasha departed Tianjin and began distribution through commercial channels to regions across China."
+            },
+            {
+                "img": "/assets/img/asymchem-kadasha-launch-2026/launch-group-photo.jpg",
+                "caption": "Launch ceremony group photo: teams from TYK Medicines, Qilu Pharmaceutical and Asymchem witness the first commercial dispatch of Kadasha (Image source: TYK Medicines WeChat / Asymchem website)"
+            },
+            {
+                "p": "This is not a capacity signing — it is a delivery realized. Just 99 days separate the conditional NMPA approval on 25 August from the first truck leaving on 2 December. Quality release, supply chain build-out, listing, channel setup and commercial distribution — the steps usually compressed into the phrase 'commercialization capability' — were completed in a single quarter. For a CDMO, such an event is worth more than another reactor: it proves not only the ability to manufacture, but to connect registration batches, validation batches and commercial batches under GMP, and to ship product in step with the client's commercialization clock after approval."
+            },
+            {
+                "h": "A three-party division of labor"
+            },
+            {
+                "p": "Kadasha's rollout maps to a clear three-way split: TYK Medicines (02410.HK) discovered the molecule and holds the marketing authorization; in July 2026 it signed a strategic partnership with Qilu Pharmaceutical, which handles commercial promotion in mainland China; and Asymchem (002821.SZ/6821.HK) provides development and manufacturing services. Asymchem's own account specifies its scope: API and formulation process optimization, clinical product supply, and support for regulatory filings — helping the program move from approval to commercial manufacturing."
+            },
+            {
+                "img": "/assets/img/asymchem-kadasha-launch-2026/shipping-truck.jpg",
+                "caption": "The first Kadasha dispatch truck, bearing the 'Riding the Momentum, Embarking on a New Journey' launch livery, departs from Asymchem's Tianjin site (Image source: TYK Medicines WeChat / Asymchem website)"
+            },
+            {
+                "p": "The attendance list confirms the depth of that collaboration: TYK Medicines' senior VP of clinical development Chen Xiugui, senior VP of medicinal chemistry Chen Shaoqing, medicinal chemistry director Niu Chengshan, Qilu Pharmaceutical's head of marketing Yu Hailing, and Asymchem's assistant VP Song Heng and executive deputy general manager Yang Tao, together with core project teams. Three parties standing together at a Tianjin site turns the CDMO from 'a role on a contract' into 'a party at the dispatch line.'"
+            },
+            {
+                "h": "The 99 days and a differentiated clinical story"
+            },
+            {
+                "table": {
+                    "caption": "Kadasha (mesylated deuterenib tablets): key milestones and data",
+                    "head": ["Dimension", "Fact", "Implication for CDMOs"],
+                    "rows": [
+                        ["Molecule", "Class 1 innovative drug, differentiated deuterated osimertinib analogue (TY-9591)", "Highly selective, irreversible oral EGFR-TKI; high process and polymorph barriers"],
+                        ["Approval", "Conditional NMPA approval, 25 Aug 2026", "Approval starts the commercialization countdown"],
+                        ["First dispatch", "2 Dec 2026, 99 days after approval", "Release + listing + channel + distribution chain connected"],
+                        ["Indication", "First-line treatment for EGFR 19DEL / L858R NSCLC with CNS metastases", "Differentiated positioning in brain-metastatic disease"],
+                        ["Key trial", "ESAONA head-to-head Phase II, 224 patients, 2026 ASCO LBA oral presentation", "Osimertinib comparator supports commercial ramp"],
+                        ["Channel reach", "Beijing News: 50+ retail pharmacy chains, multiple cities nationwide", "From approval to pharmacy shelf in under 100 days"],
+                        ["Manufacturing partner", "Asymchem: API + formulation process optimization, clinical supply, regulatory support", "One-stop CRDMO capability converted into released batches"]
+                    ],
+                    "notes": "Sources: TYK Medicines WeChat, Asymchem website, Beijing News, 10jqka. '99 days' counted as calendar days from 25 August to 2 December."
+                }
+            },
+            {
+                "p": "Clinically, Kadasha is a next-generation highly selective, irreversible oral EGFR-TKI and a differentiated deuterated version of osimertinib. Structural optimization reduces toxic metabolite formation and improves pharmacokinetics, with demonstrated efficacy and safety in brain-metastatic lung cancer and EGFR L858R-sensitive mutations. The ESAONA pivotal Phase II study compared head-to-head against osimertinib in 224 EGFR-mutant NSCLC patients with brain metastases, presented as a late-breaking abstract (LBA) oral report at ASCO 2026 — clinical evidence underpinning the commercial ramp."
+            },
+            {
+                "h": "Why this dispatch is worth noting"
+            },
+            {
+                "p": "Earlier in-depth reports on this site argued that the competitive coordinate for CDMOs has shifted from 'reactor volume' to 'platform + compliance + delivery.' Kadasha's first shipment is a miniature of that thesis: the reactor is a prerequisite, but the hard part is taking a Class 1 new drug approved conditionally and, within three months, connecting registration to commercial batches, passing quality release, and plugging into a national distribution network. TYK Medicines chairman Wu Yusheng called the first commercial shipment a milestone 'from R&D to approval to first supply,' explicitly crediting partners including Qilu Pharmaceutical and Asymchem."
+            },
+            {
+                "quote": "One dispatch puts three CDMO capabilities on display at once: can you stabilize the process, can you release the batch, and can you keep pace with the client's commercialization clock? Kadasha's 99 days offer a verifiable answer.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What is Kadasha and what does this shipment mean?",
+                        "a": "Kadasha is the brand name for mesylated deuterenib tablets (TY-9591), a Class 1 innovative drug discovered by TYK Medicines and a differentiated deuterated analogue of osimertinib. It is indicated for first-line treatment of adult patients with locally advanced or metastatic NSCLC harboring EGFR 19DEL or L858R mutations with CNS metastases. It received conditional NMPA approval on 25 August 2026, and the first commercial shipment departed Tianjin on 2 December, marking its entry into commercial supply."
+                    },
+                    {
+                        "q": "What was Asymchem's role in this supply?",
+                        "a": "Asymchem is TYK Medicines' manufacturing partner, providing development and production services spanning API and formulation process optimization, clinical product supply and regulatory filing support. The first batch was manufactured, packaged and quality-released at Asymchem's Tianjin site before dispatch."
+                    },
+                    {
+                        "q": "Why does the approval-to-dispatch interval matter?",
+                        "a": "Approval came on 25 August and the first truck left on 2 December — a 99-day gap. In between, quality release, supply chain build-out, product listing, channel setup and commercial distribution all had to be completed. For a new drug, approval is only the starting point; how quickly it converts into accessible commercial supply is a real-world test of a CDMO's one-stop delivery capability."
+                    },
+                    {
+                        "q": "How was work divided among the three parties?",
+                        "a": "TYK Medicines discovered and owns the product and drove the overall program; Qilu Pharmaceutical is the commercialization partner for mainland China (strategic agreement signed July 2026); and Asymchem provides development and manufacturing services and supply. All three teams attended the 2 December dispatch ceremony."
+                    }
+                ]
+            }
+        ]
+    },
 }
 
 COMPANIES_EN = {
