@@ -15,6 +15,11 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 12/12 第二批 2 篇（Lonza Visp 小分子扩产+实拍图 / 宜明生物×美天旎 RNA-LNP iPSC 全球分销+官方技术图，中英双语，优先提交）
+https://cxdmo.com/zh/articles/lonza-visp-small-molecule-2026.html
+https://cxdmo.com/articles/lonza-visp-small-molecule-2026.html
+https://cxdmo.com/zh/articles/ubrigene-miltenyi-ipsc-2026.html
+https://cxdmo.com/articles/ubrigene-miltenyi-ipsc-2026.html
 # 12/12 凯莱英 35 亿 TIDES 产业化项目落地天津（八个月两笔共 55 亿，签约实拍图+对比表+FAQ，中英双语，优先提交）
 https://cxdmo.com/zh/articles/asymchem-tides-tianjin-35b-2026.html
 https://cxdmo.com/articles/asymchem-tides-tianjin-35b-2026.html
@@ -143,4 +148,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 316 条：151 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 320 条：153 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）

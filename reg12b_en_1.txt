@@ -1,0 +1,75 @@
+    "lonza-visp-small-molecule-2026": {
+        "title": "Lonza Expands Large-Scale Small-Molecule Capacity in Visp: New cGMP Line and Drying Centre, Online Mid-2028",
+        "summary": "On 11 December, Lonza announced an additional large-scale small-molecule cGMP production line and a new drying-and-dispensing centre at its Visp, Switzerland site, expected online by mid-2028. The driver: sustained demand for quality small-molecule manufacturing, with the pipeline projected to grow at a 5% CAGR from 2026 to 2031 and more than 1,200 innovative small molecules expected within five years. It is a clear bet that the mature modality remains the cash-flow backbone after Lonza completed its CHI divestment and became a pure-play CDMO.",
+        "body": [
+            {
+                "lead": "On 11 December, Lonza announced an expansion of large-scale small-molecule manufacturing at its Visp, Switzerland site: an additional cGMP production line and a brand-new drying-and-dispensing centre, expected to be operational by mid-2028."
+            },
+            {
+                "img": "/assets/img/lonza-visp-small-molecule-2026/production-floor.jpg",
+                "caption": "Lonza Visp large-scale production floor (image: Lonza official website; archive photo of general site facilities)"
+            },
+            {
+                "p": "The positioning is clear. The new cGMP line adds Swiss-based capacity for commercial manufacturing, new product introductions (NPI), late-stage clinical development and long-term commercial supply. The drying-and-dispensing centre serves multiple production lines as a central hub for processing and preparing APIs for downstream operations, using modern drying technologies and advanced material handling to increase throughput and operational flexibility. Lonza says the configuration gives customers greater flexibility in technology transfer, scale-up and production planning."
+            },
+            {
+                "h": "Why double down on small molecules amid the new-modality boom"
+            },
+            {
+                "p": "Amid the noise around TIDES, ADCs and CGT, Lonza's small-molecule bet is grounded in its own numbers: the small-molecule pipeline is projected to grow at a 5% compound annual rate from 2026 to 2031, with more than 1,200 innovative small molecules entering the system within five years. For a CDMO this is a large, stable, mature market — and, after the pure-play transformation, the most reliable cash-flow backbone. At its October Capital Markets Day Lonza had already upgraded its organic growth model and mid-term financial ambitions; this expansion puts that 'focused, profitable' narrative into concrete capacity."
+            },
+            {
+                "p": "Locating the capacity in Visp — one of Lonza's largest and most advanced sites and a strategic hub for API and commercial drug-substance production — also echoes its dual-track footprint of 'high-value Swiss capacity + localised US network'. While expanding small-molecule and HPAPI payload-linker capacity in Visp, Lonza is more than doubling its US sites from four to nine through the acquisition of five Merck KGaA CDMO sites."
+            },
+            {
+                "img": "/assets/img/lonza-visp-small-molecule-2026/control-room.jpg",
+                "caption": "Control room at the Visp production area: operators monitor lines from outside the cleanroom (image: Lonza official website; archive photo of general site facilities)"
+            },
+            {
+                "table": {
+                    "caption": "Lonza's recent capacity and network moves (September–December 2026)",
+                    "head": ["Date", "Move", "Location", "Focus"],
+                    "rows": [
+                        ["2026-09-10", "New commercial spray-drying facility PSD-4", "Bend, Oregon, US", "Spray drying / formulation"],
+                        ["2026-11-03", "Acquire 5 Merck CDMO sites + ~1,100 staff", "Multiple US sites", "US sites 4→9"],
+                        ["2026-12-02", "Complete CHI capsules divestment (CHF 2.3bn)", "—", "Pure-play CDMO"],
+                        ["2026-12-11", "Add small-molecule cGMP line + drying centre", "Visp, Switzerland", "Online mid-2028"]
+                    ],
+                    "notes": "Source: Lonza official press releases. CHI divestment retains a 40% minority stake; the Merck acquisition is expected to close mid-2027."
+                }
+            },
+            {
+                "h": "Two implications for the CDMO landscape"
+            },
+            {
+                "p": "First, mature modalities have not been squeezed out by new ones. While Chinese CDMOs centre their narrative on TIDES/ADC/CGT, the global leader is simultaneously using stable small-molecule cash flow to fund new-modality expansion — walking on two legs is the complete playbook of a top player. Second, the capacity race has entered a 'refinement' phase: what Lonza is adding is not just reactors but downstream steps — drying, dispensing, material flow — that determine delivery efficiency, consistent with this site's earlier observation that the competitive coordinate is shifting from reactor volume to platform, compliance and delivery."
+            },
+            {
+                "quote": "While everyone watches GLP-1 and ADCs, Lonza adds a cGMP line for small molecules. The mature modality is not an old story — it is the credit card paying for the new one.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What exactly is Lonza expanding in Visp?",
+                        "a": "An additional large-scale small-molecule cGMP line (covering NPI, late-stage clinical, launch and long-term commercial supply) and a new drying-and-dispensing centre serving multiple lines for centralised API drying and dispensing, expected operational by mid-2028."
+                    },
+                    {
+                        "q": "What is the market basis for the expansion?",
+                        "a": "Lonza cites forecasts that the small-molecule pipeline will grow at a 5% CAGR from 2026 to 2031, with more than 1,200 innovative small molecules emerging within five years, and sustained demand for high-quality small-molecule manufacturing."
+                    },
+                    {
+                        "q": "What role does Visp play in Lonza's footprint?",
+                        "a": "Visp is one of Lonza's largest and most advanced sites, a strategic hub for API and commercial drug-substance production, also hosting high-value capacity for bioconjugation and HPAPI payload-linkers."
+                    },
+                    {
+                        "q": "How does this relate to the recent US expansion?",
+                        "a": "Dual track: Visp strengthens high-value Swiss capacity while the US network doubles from four to nine sites and more than 6,000 employees through the acquisition of five Merck CDMO sites, plus a new spray-drying facility in Bend. Together they form Lonza's post-pure-play global network."
+                    }
+                ]
+            }
+        ]
+    },

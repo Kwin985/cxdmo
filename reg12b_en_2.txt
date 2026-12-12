@@ -1,0 +1,75 @@
+    "ubrigene-miltenyi-ipsc-2026": {
+        "title": "uBriGene Teams with Miltenyi Biotec: Non-Viral RNA-LNP iPSC Reprogramming Licensed for Global Distribution",
+        "summary": "On 11 December, CGT CDMO uBriGene Biosciences announced a strategic partnership with Germany's Miltenyi Biotec: Miltenyi obtains a non-exclusive licence to uBriGene's RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. The two will also combine Miltenyi's cell separation, automated closed-system processing and iPSC culture systems to develop standardised, scalable iPSC manufacturing workflows. It marks the first time a Chinese CGT upstream technology platform reaches commercialisation via a global channel.",
+        "body": [
+            {
+                "lead": "On 11 December, CGT CDMO uBriGene Biosciences announced a strategic partnership with cell-separation and culture leader Miltenyi Biotec to advance the development and global availability of its RNA-LNP-based iPSC reprogramming technology."
+            },
+            {
+                "img": "/assets/img/ubrigene-miltenyi-ipsc-2026/reprogramming-workflow.jpg",
+                "caption": "uBriGene RNA-LNP iPSC reprogramming workflow: RNA-LNP added every other day (days 0–6), media change from day 8, colonies picked on days 16–20; up to 0.31% reprogramming from PBMC, 4–6% from fibroblasts (image: uBriGene official press release)"
+            },
+            {
+                "p": "The collaboration has two layers. First, licensing and channels: Miltenyi receives a non-exclusive licence to the RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. Second, co-development of the process: the partners will combine uBriGene's reprogramming technology with Miltenyi's cell separation technologies, automated closed-system cell processing platforms and iPSC culture systems to build new integrated iPSC manufacturing workflows — standardised, scalable workflows that generate iPSCs from patient-derived blood samples for the R&D and manufacture of autologous iPSC-based cell therapies."
+            },
+            {
+                "h": "Why 'non-viral' is the technical core of the deal"
+            },
+            {
+                "p": "uBriGene's RNA-LNP iPSC Reprogramming Kit targets three pain points of viral reprogramming. It is non-viral and non-integrating — RNA-LNP delivery avoids viral vectors and genomic integration, eliminating the permanent genetic modification risk of integrating methods. It is optimised for PBMCs — iPSCs can be generated directly from readily accessible patient blood, supporting patient-specific (autologous) workflows. And it is fast — iPSCs in about one month with no additional clearance required. The official infographic gives reprogramming efficiency of up to 0.31% from PBMCs and 4–6% from fibroblasts."
+            },
+            {
+                "p": "Plugging this technology into Miltenyi's global channel and automated closed-system platform is essentially an industrial answer to the most expensive, hardest-to-standardise step in autologous iPSC therapies: starting-cell preparation. It aligns with this site's T6 modality analysis: the CDMO competitive coordinate is shifting from reactor volume toward platform, compliance and delivery. Whoever standardises iPSC starting preparation controls the upstream bottleneck of autologous cell-therapy scale-up."
+            },
+            {
+                "table": {
+                    "caption": "uBriGene RNA-LNP iPSC reprogramming: technical points and deal structure",
+                    "head": ["Dimension", "Point", "Significance"],
+                    "rows": [
+                        ["Delivery", "RNA-LNP, non-viral and non-integrating", "Avoids permanent genetic modification"],
+                        ["Starting cells", "PBMCs and other hard-to-transfect cells", "Patient blood; supports autologous route"],
+                        ["Efficiency", "PBMC up to 0.31%; fibroblasts 4–6%", "Official infographic figures"],
+                        ["Turnaround", "~1 month, no extra clearance", "Compresses starting-prep time"],
+                        ["Deal structure", "Non-exclusive licence + global distribution + co-development", "Platform monetised via global channel"]
+                    ],
+                    "notes": "Source: uBriGene official press release and technical infographic (11 December 2026)."
+                }
+            },
+            {
+                "h": "From 'selling capacity' to 'selling platform': a Chinese CGT CDMO upgrade"
+            },
+            {
+                "p": "Founded in 2015, uBriGene is a globally deployed CGT CDMO: nearly 17,000 m² of GMP facilities in Boston, Suzhou and Jinan with around 50 GMP production lines, plus CMC R&D centres in Maryland, Vancouver and Nanjing. It has handled/delivered more than 100 IND and IIT batches, and its North American site has produced nearly 100 batches of clinical-grade product. Its own figures: 6 centres of excellence, over 150 GMP batches, and 20+ INDs accepted by the FDA, EMA and CDE. In July it also launched the uVivo lentiviral-vector platform for in-vivo CAR-T."
+            },
+            {
+                "p": "Licensing a proprietary reprogramming technology to a global leader for distribution marks a shift in its business model from contract capacity to technology-platform licensing — consistent with the evolution of global CDMO competition: the room to compete on reactors and price alone is narrowing, and owning a core process platform that can be monetised through global channels is the higher-value position. For the industry, once a standardised, non-viral workflow that generates iPSCs directly from blood is proven at scale, it will materially lower the cost and timeline barriers to autologous iPSC therapies."
+            },
+            {
+                "quote": "Turning iPSC starting preparation into a standard kit you can buy, scale and produce without a virus is the missing piece in taking autologous cell therapies from lab to commercialisation. What uBriGene is selling here is not capacity — it is a process endorsed by a global channel.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What is the core of this partnership?",
+                        "a": "Miltenyi obtains a non-exclusive licence to uBriGene's RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. The two will also combine Miltenyi's cell separation, automated closed-system processing and iPSC culture systems to develop standardised, scalable integrated iPSC manufacturing workflows."
+                    },
+                    {
+                        "q": "How does RNA-LNP reprogramming beat traditional methods?",
+                        "a": "Three ways: non-viral and non-integrating, avoiding permanent genetic modification; optimised for PBMCs so iPSCs can be made directly from patient blood for autologous use; and fast — iPSCs in about one month with no extra clearance. Official figures: PBMC reprogramming up to 0.31%, fibroblasts 4–6%."
+                    },
+                    {
+                        "q": "What is uBriGene's background?",
+                        "a": "Founded in 2015, a global CGT CDMO with nearly 17,000 m² of GMP facilities and around 50 production lines in Boston, Suzhou and Jinan, plus CMC R&D centres in Maryland, Vancouver and Nanjing. It has delivered 100+ IND/IIT batches; its own figures cite over 150 GMP batches and 20+ INDs accepted by three regulators."
+                    },
+                    {
+                        "q": "What does it mean for the CGT industry?",
+                        "a": "Turning the hardest-to-standardise iPSC starting-preparation step into a non-viral, scalable standard process — and rolling it out via a global channel — could lower the cost and timeline barriers to autologous iPSC therapies, a signal of the CGT upstream shift from 'selling capacity' to 'selling platform'."
+                    }
+                ]
+            }
+        ]
+    },

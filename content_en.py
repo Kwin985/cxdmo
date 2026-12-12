@@ -3616,6 +3616,156 @@ ARTICLES_EN = {
             }
         ]
     },
+    "lonza-visp-small-molecule-2026": {
+        "title": "Lonza Expands Large-Scale Small-Molecule Capacity in Visp: New cGMP Line and Drying Centre, Online Mid-2028",
+        "summary": "On 11 December, Lonza announced an additional large-scale small-molecule cGMP production line and a new drying-and-dispensing centre at its Visp, Switzerland site, expected online by mid-2028. The driver: sustained demand for quality small-molecule manufacturing, with the pipeline projected to grow at a 5% CAGR from 2026 to 2031 and more than 1,200 innovative small molecules expected within five years. It is a clear bet that the mature modality remains the cash-flow backbone after Lonza completed its CHI divestment and became a pure-play CDMO.",
+        "body": [
+            {
+                "lead": "On 11 December, Lonza announced an expansion of large-scale small-molecule manufacturing at its Visp, Switzerland site: an additional cGMP production line and a brand-new drying-and-dispensing centre, expected to be operational by mid-2028."
+            },
+            {
+                "img": "/assets/img/lonza-visp-small-molecule-2026/production-floor.jpg",
+                "caption": "Lonza Visp large-scale production floor (image: Lonza official website; archive photo of general site facilities)"
+            },
+            {
+                "p": "The positioning is clear. The new cGMP line adds Swiss-based capacity for commercial manufacturing, new product introductions (NPI), late-stage clinical development and long-term commercial supply. The drying-and-dispensing centre serves multiple production lines as a central hub for processing and preparing APIs for downstream operations, using modern drying technologies and advanced material handling to increase throughput and operational flexibility. Lonza says the configuration gives customers greater flexibility in technology transfer, scale-up and production planning."
+            },
+            {
+                "h": "Why double down on small molecules amid the new-modality boom"
+            },
+            {
+                "p": "Amid the noise around TIDES, ADCs and CGT, Lonza's small-molecule bet is grounded in its own numbers: the small-molecule pipeline is projected to grow at a 5% compound annual rate from 2026 to 2031, with more than 1,200 innovative small molecules entering the system within five years. For a CDMO this is a large, stable, mature market — and, after the pure-play transformation, the most reliable cash-flow backbone. At its October Capital Markets Day Lonza had already upgraded its organic growth model and mid-term financial ambitions; this expansion puts that 'focused, profitable' narrative into concrete capacity."
+            },
+            {
+                "p": "Locating the capacity in Visp — one of Lonza's largest and most advanced sites and a strategic hub for API and commercial drug-substance production — also echoes its dual-track footprint of 'high-value Swiss capacity + localised US network'. While expanding small-molecule and HPAPI payload-linker capacity in Visp, Lonza is more than doubling its US sites from four to nine through the acquisition of five Merck KGaA CDMO sites."
+            },
+            {
+                "img": "/assets/img/lonza-visp-small-molecule-2026/control-room.jpg",
+                "caption": "Control room at the Visp production area: operators monitor lines from outside the cleanroom (image: Lonza official website; archive photo of general site facilities)"
+            },
+            {
+                "table": {
+                    "caption": "Lonza's recent capacity and network moves (September–December 2026)",
+                    "head": ["Date", "Move", "Location", "Focus"],
+                    "rows": [
+                        ["2026-09-10", "New commercial spray-drying facility PSD-4", "Bend, Oregon, US", "Spray drying / formulation"],
+                        ["2026-11-03", "Acquire 5 Merck CDMO sites + ~1,100 staff", "Multiple US sites", "US sites 4→9"],
+                        ["2026-12-02", "Complete CHI capsules divestment (CHF 2.3bn)", "—", "Pure-play CDMO"],
+                        ["2026-12-11", "Add small-molecule cGMP line + drying centre", "Visp, Switzerland", "Online mid-2028"]
+                    ],
+                    "notes": "Source: Lonza official press releases. CHI divestment retains a 40% minority stake; the Merck acquisition is expected to close mid-2027."
+                }
+            },
+            {
+                "h": "Two implications for the CDMO landscape"
+            },
+            {
+                "p": "First, mature modalities have not been squeezed out by new ones. While Chinese CDMOs centre their narrative on TIDES/ADC/CGT, the global leader is simultaneously using stable small-molecule cash flow to fund new-modality expansion — walking on two legs is the complete playbook of a top player. Second, the capacity race has entered a 'refinement' phase: what Lonza is adding is not just reactors but downstream steps — drying, dispensing, material flow — that determine delivery efficiency, consistent with this site's earlier observation that the competitive coordinate is shifting from reactor volume to platform, compliance and delivery."
+            },
+            {
+                "quote": "While everyone watches GLP-1 and ADCs, Lonza adds a cGMP line for small molecules. The mature modality is not an old story — it is the credit card paying for the new one.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What exactly is Lonza expanding in Visp?",
+                        "a": "An additional large-scale small-molecule cGMP line (covering NPI, late-stage clinical, launch and long-term commercial supply) and a new drying-and-dispensing centre serving multiple lines for centralised API drying and dispensing, expected operational by mid-2028."
+                    },
+                    {
+                        "q": "What is the market basis for the expansion?",
+                        "a": "Lonza cites forecasts that the small-molecule pipeline will grow at a 5% CAGR from 2026 to 2031, with more than 1,200 innovative small molecules emerging within five years, and sustained demand for high-quality small-molecule manufacturing."
+                    },
+                    {
+                        "q": "What role does Visp play in Lonza's footprint?",
+                        "a": "Visp is one of Lonza's largest and most advanced sites, a strategic hub for API and commercial drug-substance production, also hosting high-value capacity for bioconjugation and HPAPI payload-linkers."
+                    },
+                    {
+                        "q": "How does this relate to the recent US expansion?",
+                        "a": "Dual track: Visp strengthens high-value Swiss capacity while the US network doubles from four to nine sites and more than 6,000 employees through the acquisition of five Merck CDMO sites, plus a new spray-drying facility in Bend. Together they form Lonza's post-pure-play global network."
+                    }
+                ]
+            }
+        ]
+    },
+    "ubrigene-miltenyi-ipsc-2026": {
+        "title": "uBriGene Teams with Miltenyi Biotec: Non-Viral RNA-LNP iPSC Reprogramming Licensed for Global Distribution",
+        "summary": "On 11 December, CGT CDMO uBriGene Biosciences announced a strategic partnership with Germany's Miltenyi Biotec: Miltenyi obtains a non-exclusive licence to uBriGene's RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. The two will also combine Miltenyi's cell separation, automated closed-system processing and iPSC culture systems to develop standardised, scalable iPSC manufacturing workflows. It marks the first time a Chinese CGT upstream technology platform reaches commercialisation via a global channel.",
+        "body": [
+            {
+                "lead": "On 11 December, CGT CDMO uBriGene Biosciences announced a strategic partnership with cell-separation and culture leader Miltenyi Biotec to advance the development and global availability of its RNA-LNP-based iPSC reprogramming technology."
+            },
+            {
+                "img": "/assets/img/ubrigene-miltenyi-ipsc-2026/reprogramming-workflow.jpg",
+                "caption": "uBriGene RNA-LNP iPSC reprogramming workflow: RNA-LNP added every other day (days 0–6), media change from day 8, colonies picked on days 16–20; up to 0.31% reprogramming from PBMC, 4–6% from fibroblasts (image: uBriGene official press release)"
+            },
+            {
+                "p": "The collaboration has two layers. First, licensing and channels: Miltenyi receives a non-exclusive licence to the RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. Second, co-development of the process: the partners will combine uBriGene's reprogramming technology with Miltenyi's cell separation technologies, automated closed-system cell processing platforms and iPSC culture systems to build new integrated iPSC manufacturing workflows — standardised, scalable workflows that generate iPSCs from patient-derived blood samples for the R&D and manufacture of autologous iPSC-based cell therapies."
+            },
+            {
+                "h": "Why 'non-viral' is the technical core of the deal"
+            },
+            {
+                "p": "uBriGene's RNA-LNP iPSC Reprogramming Kit targets three pain points of viral reprogramming. It is non-viral and non-integrating — RNA-LNP delivery avoids viral vectors and genomic integration, eliminating the permanent genetic modification risk of integrating methods. It is optimised for PBMCs — iPSCs can be generated directly from readily accessible patient blood, supporting patient-specific (autologous) workflows. And it is fast — iPSCs in about one month with no additional clearance required. The official infographic gives reprogramming efficiency of up to 0.31% from PBMCs and 4–6% from fibroblasts."
+            },
+            {
+                "p": "Plugging this technology into Miltenyi's global channel and automated closed-system platform is essentially an industrial answer to the most expensive, hardest-to-standardise step in autologous iPSC therapies: starting-cell preparation. It aligns with this site's T6 modality analysis: the CDMO competitive coordinate is shifting from reactor volume toward platform, compliance and delivery. Whoever standardises iPSC starting preparation controls the upstream bottleneck of autologous cell-therapy scale-up."
+            },
+            {
+                "table": {
+                    "caption": "uBriGene RNA-LNP iPSC reprogramming: technical points and deal structure",
+                    "head": ["Dimension", "Point", "Significance"],
+                    "rows": [
+                        ["Delivery", "RNA-LNP, non-viral and non-integrating", "Avoids permanent genetic modification"],
+                        ["Starting cells", "PBMCs and other hard-to-transfect cells", "Patient blood; supports autologous route"],
+                        ["Efficiency", "PBMC up to 0.31%; fibroblasts 4–6%", "Official infographic figures"],
+                        ["Turnaround", "~1 month, no extra clearance", "Compresses starting-prep time"],
+                        ["Deal structure", "Non-exclusive licence + global distribution + co-development", "Platform monetised via global channel"]
+                    ],
+                    "notes": "Source: uBriGene official press release and technical infographic (11 December 2026)."
+                }
+            },
+            {
+                "h": "From 'selling capacity' to 'selling platform': a Chinese CGT CDMO upgrade"
+            },
+            {
+                "p": "Founded in 2015, uBriGene is a globally deployed CGT CDMO: nearly 17,000 m² of GMP facilities in Boston, Suzhou and Jinan with around 50 GMP production lines, plus CMC R&D centres in Maryland, Vancouver and Nanjing. It has handled/delivered more than 100 IND and IIT batches, and its North American site has produced nearly 100 batches of clinical-grade product. Its own figures: 6 centres of excellence, over 150 GMP batches, and 20+ INDs accepted by the FDA, EMA and CDE. In July it also launched the uVivo lentiviral-vector platform for in-vivo CAR-T."
+            },
+            {
+                "p": "Licensing a proprietary reprogramming technology to a global leader for distribution marks a shift in its business model from contract capacity to technology-platform licensing — consistent with the evolution of global CDMO competition: the room to compete on reactors and price alone is narrowing, and owning a core process platform that can be monetised through global channels is the higher-value position. For the industry, once a standardised, non-viral workflow that generates iPSCs directly from blood is proven at scale, it will materially lower the cost and timeline barriers to autologous iPSC therapies."
+            },
+            {
+                "quote": "Turning iPSC starting preparation into a standard kit you can buy, scale and produce without a virus is the missing piece in taking autologous cell therapies from lab to commercialisation. What uBriGene is selling here is not capacity — it is a process endorsed by a global channel.",
+                "by": "cxdmo.com industry observation"
+            },
+            {
+                "h": "FAQ"
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What is the core of this partnership?",
+                        "a": "Miltenyi obtains a non-exclusive licence to uBriGene's RNA-LNP iPSC reprogramming technology and will distribute the kit through its global commercial network. The two will also combine Miltenyi's cell separation, automated closed-system processing and iPSC culture systems to develop standardised, scalable integrated iPSC manufacturing workflows."
+                    },
+                    {
+                        "q": "How does RNA-LNP reprogramming beat traditional methods?",
+                        "a": "Three ways: non-viral and non-integrating, avoiding permanent genetic modification; optimised for PBMCs so iPSCs can be made directly from patient blood for autologous use; and fast — iPSCs in about one month with no extra clearance. Official figures: PBMC reprogramming up to 0.31%, fibroblasts 4–6%."
+                    },
+                    {
+                        "q": "What is uBriGene's background?",
+                        "a": "Founded in 2015, a global CGT CDMO with nearly 17,000 m² of GMP facilities and around 50 production lines in Boston, Suzhou and Jinan, plus CMC R&D centres in Maryland, Vancouver and Nanjing. It has delivered 100+ IND/IIT batches; its own figures cite over 150 GMP batches and 20+ INDs accepted by three regulators."
+                    },
+                    {
+                        "q": "What does it mean for the CGT industry?",
+                        "a": "Turning the hardest-to-standardise iPSC starting-preparation step into a non-viral, scalable standard process — and rolling it out via a global channel — could lower the cost and timeline barriers to autologous iPSC therapies, a signal of the CGT upstream shift from 'selling capacity' to 'selling platform'."
+                    }
+                ]
+            }
+        ]
+    },
 }
 
 COMPANIES_EN = {
