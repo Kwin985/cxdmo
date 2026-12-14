@@ -1,0 +1,85 @@
+    "<id>": {
+        "title": "USD 11.3 Billion Closed: Merck Swallows Bio-Techne as Life-Science Tools and CDMO Capacity Go Their Separate Ways",
+        "summary": "On 2 December 2026, Merck KGaA completed its acquisition of life-science tools provider Bio-Techne for an enterprise value of about USD 11.3 billion (EUR 9.9 billion), the second-largest deal in the group's history. The transaction folds spatial biology, multi-omics, proteomics and GMP-grade raw materials for cell and gene therapy into Merck's Life Science sector. Just two months earlier, in November, Merck sold its North American CDMO network to Lonza. One purchase, one divestment: a clear division of labour across the global life-science value chain, with upstream tools consolidating and asset-heavy contract manufacturing moving to specialist CDMOs. For Chinese suppliers working through import substitution, it is both pressure and a reference point.",
+        "body": [
+            {
+                "lead": "Darmstadt, Germany, 2 December 2026 - Merck announced the completion of its acquisition of Bio-Techne Corporation for an enterprise value of approximately USD 11.3 billion (EUR 9.9 billion). The second-largest acquisition in the group's 358-year history is also one of 2026's biggest life-science tools consolidations. Bio-Techne common shares ceased trading on Nasdaq the same day."
+            },
+            {
+                "img": "/assets/img/merck-biotechne-acquisition-2026/acquisition-announcement.jpg",
+                "caption": "Bio-Techne's official announcement: Merck acquired the company for USD 73 per share in cash, at an enterprise value of about USD 11.3 billion (image source: Bio-Techne / Merck official news release)"
+            },
+            {
+                "p": "The deal was signed on 25 June, approved by shareholders on 23 September and closed on 2 December, roughly five months later, at USD 73 per share in all cash. Merck expects the transaction to be immediately accretive to sales growth and EBITDA pre margin for both Life Science and the group, EPS pre accretive by year three, with approximately EUR 140 million in annual cost synergies fully realised at that point. Group CEO Kai Beckmann called it a disciplined investment in the future of Life Science."
+            },
+            {
+                "h": "What Merck bought is not one company, but an entire upstream toolchain"
+            },
+            {
+                "p": "Founded roughly 50 years ago, Bio-Techne has more than 3,000 employees worldwide and a portfolio of over 500,000 products. Merck's official release lists the assets it targeted: recombinant proteins and biological reagents (cytokines, growth factors, antibodies, immunoassay kits), RNAscope in-situ RNA detection, the COMET high-plex spatial biology and multi-omics platform, automated proteomics instruments, and key reagents supporting organoid research. These capabilities are being folded into Merck's three Life Science business units - Discovery Solutions, Advanced Solutions and Process Solutions."
+            },
+            {
+                "img": "/assets/img/merck-biotechne-acquisition-2026/comet-platform.jpg",
+                "caption": "Bio-Techne's COMET automated single-cell spatial multi-omics platform, one of the core technology assets added in the acquisition (image source: Bio-Techne official product image)"
+            },
+            {
+                "p": "The piece most relevant to the CDMO world is Bio-Techne's GMP-grade offering for advanced therapies: proteins, cytokines, small molecules, media and analytical technologies spanning cell and gene therapy development and manufacturing. The deal also brings Bio-Techne's 19.9% stake in Wilson Wolf, whose G-Rex bioreactor is a leading system for ex-vivo immune cell expansion and is used in the manufacture of six commercially approved cell therapies. Under an existing forward contract, Merck expects to acquire the remaining stake no later than the end of calendar 2027, potentially earlier if specified milestones are met. In effect, Merck has not just bought current reagent revenue - it has secured a foothold in CGT upstream expansion equipment."
+            },
+            {
+                "h": "Buy and sell: Merck's 2026 portfolio is a directional choice"
+            },
+            {
+                "p": "Set against Merck's full-year asset moves, the direction is unmistakable: add tools, consumables and technology platforms; shed capital-intensive contract manufacturing. In March it completed the acquisition of JSR's chromatography business, including Amsphere protein A resins. In June it bought Saturnus Bio and announced the Bio-Techne deal. In October it signed an approximately USD 1.1 billion deal for siRNA company Silence Therapeutics and acquired Rapid Micro Biosystems for automated pharmaceutical microbiology QC. In November it sold its North American CDMO network to Lonza."
+            },
+            {
+                "table": {
+                    "caption": "Merck's main 2026 asset moves: upstream build-up, CDMO divestment",
+                    "head": ["Date", "Action", "Target / value", "Strategic direction"],
+                    "rows": [
+                        ["2026-03", "Completed acquisition", "JSR chromatography (Amsphere protein A resin)", "Strengthen Process Solutions downstream purification"],
+                        ["2026-06", "Acquisition + announcement", "Saturnus Bio / Bio-Techne (agreement)", "Rare-disease gene regulation + biggest deal of the year"],
+                        ["2026-10", "Signed acquisition", "Silence Therapeutics (~USD 1.1 bn)", "siRNA pipeline (divesiran, Phase III-ready)"],
+                        ["2026-10", "Acquisition", "Rapid Micro Biosystems", "Automated microbiology QC"],
+                        ["2026-11", "Divestment", "North American CDMO network to Lonza (high hundreds of millions of EUR)", "Contract manufacturing handed to specialist CDMOs"],
+                        ["2026-12", "Completed acquisition", "Bio-Techne (USD 11.3 bn)", "Full-value-chain integration of upstream tools"]
+                    ],
+                    "notes": "Sources: Merck official press releases and CPHI Pharma online. The November CDMO sale and this site's November article on Lonza acquiring Merck's US CDMO network describe the same transaction."
+                }
+            },
+            {
+                "p": "That buy-and-sell line is the mirror image of a deal this site covered in November: Lonza's acquisition of five Merck US CDMO sites, doubling its US footprint from four to nine with more than 6,000 employees. Merck handed complex development and manufacturing work to Lonza while keeping biosafety testing, concentrating resources on consumables, platforms and research tools. Two transactions drew the industry's boundary line at once."
+            },
+            {
+                "h": "What it means for Chinese upstream suppliers"
+            },
+            {
+                "p": "This site's earlier In-Depth report on the upstream supply chain described China's import substitution as layered: equipment (Tofflon, Chutian) is recovering margins, consumables (Nanmicro, OPM) are growing fastest, and reagents (ACROBiosystems, Sino Biological) carry the highest gross margins. Merck's USD 11.3 billion invoice sets an international coordinate for that progress bar: leading players are using M&A to turn the discover-develop-manufacture workflow into a single integrated offering, and the unit of competition has shifted from individual products to entire workflows."
+            },
+            {
+                "p": "The pressure is that one-stop giants can squeeze niche players' pricing through cross-selling and global channels. The opening is that Bio-Techne's 500,000 products and five decades of know-how cannot be replicated quickly, leaving room for local differentiation, delivery speed and cost. The most telling segment is CGT upstream: a platform like G-Rex, used in six approved cell therapies, being absorbed by a giant signals that cell expansion and culture tools have graduated from research consumables to strategic assets for commercial manufacturing - exactly where Chinese media, vector and bioreactor companies will compete next."
+            },
+            {
+                "faq": [
+                    {
+                        "q": "What are the value and timeline of Merck's Bio-Techne acquisition?",
+                        "a": "Enterprise value is about USD 11.3 billion (EUR 9.9 billion), at USD 73 per share in cash. Signed 25 June 2026, approved by shareholders 23 September, completed 2 December, with Bio-Techne delisted from Nasdaq the same day. It is Merck's second-largest acquisition ever."
+                    },
+                    {
+                        "q": "Why would Merck pay USD 11.3 billion for a life-science tools company?",
+                        "a": "Bio-Techne fills gaps from biological discovery and assay development through translational research, process development and manufacturing, bringing spatial biology, multi-omics, proteomics, precision diagnostics and GMP-grade CGT raw materials that complement Merck's three Life Science units. Merck expects immediate sales and EBITDA pre margin accretion, EPS accretion by year three and about EUR 140 million in annual cost synergies."
+                    },
+                    {
+                        "q": "Why does the 19.9% stake in Wilson Wolf matter?",
+                        "a": "Wilson Wolf's G-Rex bioreactor is a leading ex-vivo immune cell expansion system used in six commercially approved cell therapies. The stake came with the deal, and Merck expects to buy the remaining 80.1% no later than end of calendar 2027, possibly earlier if milestones are met - an early position in critical CGT manufacturing equipment."
+                    },
+                    {
+                        "q": "How does this relate to Lonza's purchase of Merck's CDMO business?",
+                        "a": "They are two sides of the same value-chain split. Merck sold its North American CDMO network (five sites) to Lonza in November and closed the Bio-Techne acquisition in December. One side sheds asset-heavy contract manufacturing; the other adds tools, consumables and platforms - reflecting a consensus that upstream tools and innovative pipelines command higher premiums while manufacturing suits specialist players."
+                    }
+                ]
+            },
+            {
+                "p": "Bottom line: this is not an ordinary M&A headline. The USD 11.3 billion price tag is a judgment - in an era when drug development depends increasingly on complex modalities, those who control the tools and the workflow sit closer to pricing power than those who own the reactors."
+            }
+        ]
+    }

@@ -15,6 +15,9 @@ https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 12/14 默克 113 亿美元完成收购 Bio-Techne（史上第二大并购+上游工具整合/CDMO剥离镜像，2张官方图+对比表+FAQ，中英双语，优先提交）
+https://cxdmo.com/zh/articles/merck-biotechne-acquisition-2026.html
+https://cxdmo.com/articles/merck-biotechne-acquisition-2026.html
 # 12/12 第三批 凯莱英卡达沙首批商业化供货（获批后99天发车，2张官方发车仪式实拍图+对比表+FAQ，中英双语，优先提交）
 https://cxdmo.com/zh/articles/asymchem-kadasha-first-shipment-2026.html
 https://cxdmo.com/articles/asymchem-kadasha-first-shipment-2026.html
@@ -151,4 +154,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 322 条：154 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 324 条：155 篇×2 语言 + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
