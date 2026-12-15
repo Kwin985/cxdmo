@@ -12,6 +12,8 @@ import json
 import re
 import shutil
 import difflib
+from collections import Counter
+from datetime import date as _date
 from content import ARTICLES, COMPANIES
 from content_en import ARTICLES_EN, COMPANIES_EN
 from capacity import CAPACITY
@@ -72,6 +74,91 @@ CAT_EN = {
 }
 
 articles = sorted(ARTICLES, key=lambda a: a["date"], reverse=True)
+
+# 2026 Q3 六篇深度专题的叙事顺序（T1→T6），用于系列互链与相关文章加权。
+SERIES_IDS = [
+    "cxdmo-q3-2026-overview",
+    "cxdmo-upstream-equipment-2026",
+    "cxdmo-newmol-q3-2026",
+    "cxdmo-global-vs-china-2026",
+    "cxdmo-capex-cycle-2026",
+    "cxdmo-modality-landscape-2026",
+]
+SERIES_LABELS = {
+    "zh": ["Q3 全景", "上游设备", "新分子", "全球与中国", "资本开支", "模态盘点"],
+    "en": ["Q3 overview", "Upstream", "New modalities", "Global vs China", "Capex cycle", "Modality map"],
+}
+
+
+def _date_num(s):
+    try:
+        d = _date.fromisoformat(s)
+        return d.year * 372 + d.month * 31 + d.day
+    except Exception:
+        return 0
+
+
+def _jitter(a, b):
+    """稳定的伪随机扰动（不依赖 Python hash 随机种子），用于打散同分候选。"""
+    return (sum(ord(c) for c in (a + b)) % 11) / 10.0
+
+
+def _build_related_map():
+    """按同公司/同赛道/专题相邻/时间邻近打分，并抑制过度集中，保证每篇有 3 条相关。"""
+    by_id = {a["id"]: a for a in articles}
+    result = {}
+    inbound = Counter()
+    for a in articles:
+        ai = SERIES_IDS.index(a["id"]) if a["id"] in SERIES_IDS else -1
+
+        def score(x):
+            s = 0.0
+            if x["company"] == a["company"]:
+                s += 5
+            if x["category"] == a["category"]:
+                s += 6
+            xi = SERIES_IDS.index(x["id"]) if x["id"] in SERIES_IDS else -1
+            if ai >= 0 and xi >= 0:
+                s += 5 if abs(ai - xi) == 1 else 3
+            gap = abs(_date_num(a["date"]) - _date_num(x["date"]))
+            if gap <= 14:
+                s += 3
+            elif gap <= 45:
+                s += 2
+            elif gap <= 120:
+                s += 1
+            s -= min(inbound[x["id"]], 10) * 0.7
+            s += _jitter(a["id"], x["id"])
+            return s
+
+        picks = sorted((x for x in articles if x["id"] != a["id"]), key=score, reverse=True)[:3]
+        result[a["id"]] = [x["id"] for x in picks]
+        for x in picks:
+            inbound[x["id"]] += 1
+
+    # 兜底：若仍有文章从未被任何 related 指向，替换某篇 donor 的最后一条。
+    linked = set(inbound)
+    for m in articles:
+        if m["id"] in linked:
+            continue
+        donors = sorted(
+            (a for a in articles if a["id"] != m["id"]),
+            key=lambda a: (0 if a["company"] == m["company"] or a["category"] == m["category"] else 1,
+                           inbound[a["id"]]),
+        )
+        for d in donors:
+            ids = result[d["id"]]
+            old = ids[-1]
+            if inbound[old] > 1:
+                inbound[old] -= 1
+                ids[-1] = m["id"]
+                inbound[m["id"]] += 1
+                linked.add(m["id"])
+                break
+    return result
+
+
+RELATED_BY_ID = _build_related_map()
 
 
 def _norm_title(t):
@@ -156,6 +243,52 @@ def validate_articles():
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+# ---------------- SEO 摘要截断 ----------------
+# 仅作用于 <title>/meta description/og:title 等搜索与社交展示位，不改正文。
+# 英文目标 66 字符（含品牌后缀）、中文目标 42 字符；描述英文 158、中文 100。
+TITLE_SUFFIX = " — CXDMO"
+
+
+def _clean_snippet(s):
+    return re.sub(r"\s+", " ", (s or "")).strip()
+
+
+def _clip_at_boundary(text, limit, lang):
+    """按句子/短语边界截断，避免 SERP 里被硬切。"""
+    text = _clean_snippet(text)
+    if len(text) <= limit:
+        return text
+    if lang == "en":
+        marks = (". ", "; ", "! ", "? ")
+    else:
+        marks = ("。", "！", "？", "；", "，", "、")
+    pos = max((text.rfind(mark, 0, limit) for mark in marks), default=-1)
+    if pos >= limit * 0.55:
+        cut = text[:pos + 1].rstrip()
+        if not cut.endswith((".", "!", "?", "。", "！", "？")):
+            cut = cut.rstrip(" ,;:，、；：") + "…"
+        return cut
+    if lang == "en":
+        sp = text.rfind(" ", 0, limit)
+        if sp >= limit * 0.55:
+            return text[:sp].rstrip(" ,;:，、；：") + "…"
+    return text[:limit - 1].rstrip(" ,;:，、；：") + "…"
+
+
+def seo_title(title, lang):
+    """保留品牌后缀，截断过长标题；实体词尽量留在前半段。"""
+    title = _clean_snippet(title)
+    has_suffix = title.endswith(TITLE_SUFFIX)
+    core = title[:-len(TITLE_SUFFIX)].strip() if has_suffix else title
+    limit = (34 if lang == "zh" else 58) if has_suffix else (42 if lang == "zh" else 66)
+    core = _clip_at_boundary(core, limit, lang)
+    return core + TITLE_SUFFIX if has_suffix else core
+
+
+def seo_desc(desc, lang):
+    return _clip_at_boundary(desc, 100 if lang == "zh" else 158, lang)
 
 
 def _render_body(body):
@@ -344,6 +477,19 @@ def co_matches(company, co_name):
     return company in co_name or co_name in company
 
 
+def company_hub_id(company_raw):
+    """把文章里的 company 字段映射到追踪企业档案 id（用于静态公司 hub 内链）。"""
+    for c in COMPANIES:
+        if co_matches(company_raw, c["name"]):
+            return c["id"]
+    return None
+
+
+def company_hub_path(lang, company_raw):
+    cid = company_hub_id(company_raw)
+    return lang_path(lang, f"companies/{cid}.html") if cid else None
+
+
 # ---- 语言上下文 ----
 T = {
     "zh": {
@@ -364,7 +510,7 @@ T = {
         "groups": ["全部", "药明系", "国内 CXDMO", "海外前沿", "行业观察", "新药动态"],
         "cat_all": "全部",
         "co_h1": "企业名录", "co_h1_en": "Companies",
-        "co_sub": "追踪 8 家全球代表性 CXDMO 企业：药明系三驾马车、国内 CXDMO 三强、海外前沿双巨头。",
+        "co_sub": "追踪 10 家全球代表性 CXDMO 企业：药明系三驾马车、国内 CXDMO 主力、海外前沿巨头与 AI 制药新势力。",
         "co_news": "资讯 {n} 篇 →", "related": "相关资讯", "related_en": "Related",
         "ticker": "股票代码", "hq": "总部", "visit": "访问官网 ↗",
         "about_h1": "关于本站", "about_h1_en": "About",
@@ -411,7 +557,7 @@ T = {
         "hero_kicker": "CXDMO INDUSTRY NEWS",
         "hero_h1": "Tracking the Global CXDMO Pulse",
         "hero_sub": 'Covering WuXi AppTec, WuXi Biologics, WuXi XDC, Pharmaron, Asymchem and Porton — China\u2019s CXDMO leaders —<br class="br">plus Samsung Biologics, Lonza and the global CDMO frontier: results, capacity, M&A and partnerships.',
-        "stats": [("8", "Companies Tracked"), ("{n}", "Stories"), ("5", "Segments · WuXi / Domestic / Global / Insight / New Drugs")],
+        "stats": [("10", "Companies Tracked"), ("{n}", "Stories"), ("5", "Segments · WuXi / Domestic / Global / Insight / New Drugs")],
         "top": "Top Story", "top_en": "", "latest": "Latest", "latest_en": "",
         "insight": "Insight", "insight_en": "", "newdrug": "New Drugs", "newdrug_en": "", "all_news": "All News →",
         "news_h1": "All News", "news_h1_en": "",
@@ -422,7 +568,7 @@ T = {
         "groups": ["All", "WuXi Group", "Domestic", "Global", "Insight", "New Drugs"],
         "cat_all": "All",
         "co_h1": "Companies", "co_h1_en": "",
-        "co_sub": "Tracking 8 representative global CXDMOs: the WuXi trio, China\u2019s domestic leaders, and the global frontier giants.",
+        "co_sub": "Tracking 10 representative global CXDMOs: the WuXi trio, China\u2019s domestic leaders, global frontier giants and an AI-native drug discoverer.",
         "co_news": "{n} stories →", "related": "Related", "related_en": "",
         "ticker": "Ticker", "hq": "HQ", "visit": "Official Website ↗",
         "about_h1": "About", "about_h1_en": "",
@@ -489,7 +635,7 @@ ABOUT_EN = '''
     <p>Content is compiled from company press releases, listed-company announcements and reporting by mainstream financial and industry media, with the original source cited on every story. Content from closed channels such as WeChat official accounts is captured via equivalent public press releases and authoritative republications.</p>
     <p>The site is static by architecture, generated by a local build script, and suited to static hosting platforms such as Cloudflare Pages.</p>
     <h2>Disclaimer</h2>
-    <p>All content is for industry reference only and does not constitute investment advice. Data and facts are subject to official company disclosures. For copyright concerns, please reach out via the site pages.</p>
+    <p>All content is for industry reference only and does not constitute investment advice. Data and facts are subject to official company disclosures. For copyright concerns, contact <a href="mailto:mdvrinsider@gmail.com">mdvrinsider@gmail.com</a>.</p>
   </div>
 </main>'''
 
@@ -557,30 +703,65 @@ def org_website_jsonld(lang):
     return _jsonld(data)
 
 
+def breadcrumb_jsonld(lang, trail):
+    """通用面包屑 JSON-LD。trail: [(显示名, 页面路径), ...]，含首页。"""
+    items = [
+        {"@type": "ListItem", "position": i,
+         "name": name, "item": canonical_path(lang, path)}
+        for i, (name, path) in enumerate(trail, 1)
+    ]
+    return _jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList",
+                    "itemListElement": items})
+
+
 def article_jsonld(lang, a):
-    """文章页 NewsArticle + BreadcrumbList JSON-LD。"""
+    """文章页 NewsArticle + BreadcrumbList JSON-LD（含出处/实体信号，供 GEO 引用）。"""
     url = f"{DOMAIN}{lang_path(lang, 'articles/' + a['id'] + '.html')}"
     in_lang = "en" if lang == "en" else "zh-CN"
+    src_url = a_source_url(a, lang)
+    src_name = a_source(a, lang)
+    article_img = f"{DOMAIN}/assets/img/{a['id']}{'-en' if lang == 'en' else ''}.png"
+
+    entity = None
+    cid = company_hub_id(a["company"])
+    if cid:
+        c = next((x for x in COMPANIES if x["id"] == cid), None)
+        if c:
+            entity = {"@type": "Organization",
+                      "name": c["name_en"] if lang == "en" else c["name"],
+                      "url": c["site"], "sameAs": c["site"]}
+
+    article = {
+        "@type": "NewsArticle",
+        "@id": url + "#article",
+        "headline": a_title(a, lang),
+        "description": a_summary(a, lang),
+        "datePublished": date_iso(a["date"]),
+        "dateModified": date_iso(a["date"]),
+        "inLanguage": in_lang,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "image": [article_img, OG_IMG],
+        "author": {"@type": "Organization", "name": "CXDMO Editorial",
+                   "url": f"{DOMAIN}{lang_path(lang, 'about.html')}"},
+        "publisher": {"@type": "Organization", "name": "CXDMO", "url": DOMAIN,
+                      "logo": {"@type": "ImageObject", "url": OG_IMG}},
+        "articleSection": a_cat(a, lang),
+        "keywords": f"{a_company(a, lang)}, {a_cat(a, lang)}, CXDMO",
+        "isAccessibleForFree": True,
+    }
+    if src_url:
+        article["citation"] = [src_url]
+        article["isBasedOn"] = {"@type": "CreativeWork", "name": src_name, "url": src_url}
+    if entity:
+        article["about"] = [entity]
+        article["mentions"] = [entity]
+
+    crumb_third_path = company_hub_path(lang, a["company"]) or lang_path(lang, "news.html")
+    crumb_third_name = a_company(a, lang) if cid else T[lang]["news_crumb"]
     data = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "NewsArticle",
-                "@id": url + "#article",
-                "headline": a_title(a, lang),
-                "description": a_summary(a, lang),
-                "datePublished": date_iso(a["date"]),
-                "dateModified": date_iso(a["date"]),
-                "inLanguage": in_lang,
-                "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-                "image": [OG_IMG],
-                "author": {"@type": "Organization", "name": "CXDMO Editorial"},
-                "publisher": {"@type": "Organization", "name": "CXDMO",
-                              "logo": {"@type": "ImageObject", "url": OG_IMG}},
-                "articleSection": a_cat(a, lang),
-                "keywords": f"{a_company(a, lang)}, {a_cat(a, lang)}, CXDMO",
-                "isAccessibleForFree": True,
-            },
+            article,
             {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
@@ -588,8 +769,8 @@ def article_jsonld(lang, a):
                      "item": f"{DOMAIN}{lang_path(lang, 'index.html')}"},
                     {"@type": "ListItem", "position": 2, "name": T[lang]["news_crumb"],
                      "item": f"{DOMAIN}{lang_path(lang, 'news.html')}"},
-                    {"@type": "ListItem", "position": 3, "name": a_company(a, lang),
-                     "item": f"{DOMAIN}{lang_path(lang, 'news.html')}?company={esc(a_company(a, lang))}"},
+                    {"@type": "ListItem", "position": 3, "name": crumb_third_name,
+                     "item": f"{DOMAIN}{crumb_third_path}"},
                 ],
             },
         ],
@@ -598,15 +779,17 @@ def article_jsonld(lang, a):
 
 
 def companies_jsonld(lang):
-    """企业名录页 ItemList JSON-LD（8 家追踪企业）。"""
+    """企业名录页 ItemList JSON-LD（10 家追踪企业，指向静态 hub 页）。"""
     items = []
     for i, c in enumerate(COMPANIES, 1):
         name = c["name_en"] if lang == "en" else c["name"]
+        hub = f"{DOMAIN}{lang_path(lang, 'companies/' + c['id'] + '.html')}"
         items.append({
             "@type": "ListItem",
             "position": i,
             "name": name,
-            "url": f"{DOMAIN}{lang_path(lang, 'news.html')}?company={esc(name)}",
+            "url": hub,
+            "item": {"@type": "Organization", "name": name, "url": hub, "sameAs": c["site"]},
         })
     data = {
         "@context": "https://schema.org",
@@ -616,6 +799,64 @@ def companies_jsonld(lang):
         "itemListElement": items,
     }
     return _jsonld(data)
+
+
+def news_jsonld(lang):
+    """资讯列表页 CollectionPage + ItemList：让爬虫/LLM 看到完整文章清单。"""
+    elements = [
+        {"@type": "ListItem", "position": i,
+         "name": a_title(a, lang),
+         "url": f"{DOMAIN}{lang_path(lang, 'articles/' + a['id'] + '.html')}"}
+        for i, a in enumerate(articles, 1)
+    ]
+    url = f"{DOMAIN}{lang_path(lang, 'news.html')}"
+    return _jsonld({
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": url + "#collection",
+        "url": url,
+        "name": T[lang]["news_h1"],
+        "inLanguage": "en" if lang == "en" else "zh-CN",
+        "mainEntity": {"@type": "ItemList", "numberOfItems": len(elements),
+                       "itemListElement": elements},
+    })
+
+
+def about_jsonld(lang):
+    url = f"{DOMAIN}{lang_path(lang, 'about.html')}"
+    return _jsonld({
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": url + "#about",
+        "url": url,
+        "name": T[lang]["about_title"],
+        "inLanguage": "en" if lang == "en" else "zh-CN",
+        "description": T[lang]["about_desc"],
+        "publisher": {"@id": f"{DOMAIN}/#organization"},
+    })
+
+
+def company_hub_jsonld(lang, c):
+    """公司 hub 页：Organization + ItemList（该公司全部报道）。"""
+    name = c["name_en"] if lang == "en" else c["name"]
+    url = f"{DOMAIN}{lang_path(lang, 'companies/' + c['id'] + '.html')}"
+    own = [a for a in articles if co_matches(a["company"], c["name"])]
+    elements = [
+        {"@type": "ListItem", "position": i, "name": a_title(a, lang),
+         "url": f"{DOMAIN}{lang_path(lang, 'articles/' + a['id'] + '.html')}"}
+        for i, a in enumerate(own, 1)
+    ]
+    return _jsonld({
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "ProfilePage", "@id": url + "#profile", "url": url,
+             "name": name, "inLanguage": "en" if lang == "en" else "zh-CN",
+             "mainEntity": {"@type": "Organization", "name": name,
+                            "identifier": c["ticker"], "url": c["site"], "sameAs": c["site"]}},
+            {"@type": "ItemList", "name": f"{name} — {T[lang]['related']}",
+             "numberOfItems": len(elements), "itemListElement": elements},
+        ],
+    })
 
 
 # Google Analytics 4（GA）跟踪代码挂钩；GA_MEASUREMENT_ID 留空时不加载
@@ -631,6 +872,8 @@ def ga_head():
 
 def page(lang, title, desc, active, content, p="index.html", extra_head=""):
     t = T[lang]
+    # 搜索/社交展示位统一截断；正文与 JSON-LD 仍使用完整原始标题与摘要。
+    title, desc = seo_title(title, lang), seo_desc(desc, lang)
     nav = "".join(
         f'<a href="{lang_path(lang, h)}"{" class=\"active\"" if h == active else ""}>{label}{f"<span>{en}</span>" if en else ""}</a>'
         for h, label, en in t["nav"])
@@ -645,6 +888,14 @@ def page(lang, title, desc, active, content, p="index.html", extra_head=""):
     else:
         og_img = OG_IMG
         og_image_alt = "CXDMO — Tracking the Global CXDMO Pulse"
+    # 静态页自动补面包屑；文章页与公司 hub 已在各自 extra_head 中提供完整三级链路。
+    if (p not in ("index.html", "404.html") and not p.startswith("articles/")
+            and "BreadcrumbList" not in extra_head):
+        crumb_label = next((label for h, label, _ in t["nav"] if h == p), "")
+        if not crumb_label and p.startswith("companies/"):
+            crumb_label = t["nav"][2][1]
+        if crumb_label:
+            extra_head += breadcrumb_jsonld(lang, [(t["home"], "index.html"), (crumb_label, p)])
     return f'''<!DOCTYPE html>
 <html lang="{'en' if lang == 'en' else 'zh-CN'}">
 <head>
@@ -909,7 +1160,8 @@ def build_news(lang):
   apply();
 }})();
 </script>'''
-    return page(lang, t["news_title"], t["news_desc"], "news.html", content, "news.html")
+    return page(lang, t["news_title"], t["news_desc"], "news.html", content, "news.html",
+                extra_head=news_jsonld(lang))
 
 
 # ---------------- 企业页 ----------------
@@ -932,15 +1184,16 @@ def build_companies(lang):
                 f'<li><a href="{lang_path(lang, "articles/" + a["id"] + ".html")}">{esc(a_title(a, lang))}</a>'
                 f'<span class="mini-date">{date_of(a["date"], lang)}</span></li>' for a in related)
             rel_html = f'<div class="co-news"><h4>{t["related"]}</h4><ul>{lis}</ul></div>'
+        hub = lang_path(lang, "companies/" + c["id"] + ".html")
         blocks.append(f'''
-  <section class="co-card" style="--co:{color}">
+  <section class="co-card" id="{c["id"]}" style="--co:{color}">
     <div class="co-head">
       <div class="co-avatar">{esc(c["name_en"][:2])}</div>
       <div class="co-title">
-        <h3>{esc(name_disp)} <span class="co-en">{esc(name_sub)}</span></h3>
+        <h3><a href="{hub}">{esc(name_disp)}</a> <span class="co-en">{esc(name_sub)}</span></h3>
         <p class="co-tagline">{esc(tagline)}</p>
       </div>
-      <a class="co-link" href="{lang_path(lang, "news.html")}?company={esc(a_company({"company": c["name"]}, lang))}">{t["co_news"].replace("{n}", str(n))}</a>
+      <a class="co-link" href="{hub}">{t["co_news"].replace("{n}", str(n))}</a>
     </div>
     <div class="co-meta">
       <span>{t["ticker"]} {esc(c["ticker"])}</span><span>{t["hq"]} {esc(c["hq"] if lang == "zh" else _hq_en(c["hq"]))}</span><span>{esc(group_disp)}</span>
@@ -962,6 +1215,67 @@ def build_companies(lang):
     return page(lang, t["co_title"], t["co_desc"], "companies.html", content, "companies.html", extra_head=companies_jsonld(lang))
 
 
+def build_company_hub(lang, c):
+    """静态公司 hub：服务端渲染该企业全部报道，替代仅靠 JS 的 ?company= 深链。"""
+    t = T[lang]
+    ce = COMPANIES_EN.get(c["id"], {})
+    name = c["name_en"] if lang == "en" else c["name"]
+    sub = c["name"] if lang == "en" else c["name_en"]
+    tagline = ce.get("tagline", c["tagline"]) if lang == "en" else c["tagline"]
+    desc = ce.get("desc", c["desc"]) if lang == "en" else c["desc"]
+    group = GROUP_EN.get(g_of(c["name"]), "") if lang == "en" else c["group"]
+    hq = _hq_en(c["hq"]) if lang == "en" else c["hq"]
+    own = [a for a in articles if co_matches(a["company"], c["name"])]
+    coverage_label = "全部报道" if lang == "zh" else "All coverage"
+    meta_label = "企业档案" if lang == "zh" else "Company profile"
+    ticker_label = t["ticker"]
+    hq_label = t["hq"]
+    group_label = "所属板块" if lang == "zh" else "Segment"
+    official_label = t["visit"]
+    list_html = "".join(f'''
+      <article class="list-item">
+        <div class="card-top"><span class="cat">{esc(a_cat(a, lang))}</span></div>
+        <h3 class="card-title"><a href="{lang_path(lang, "articles/" + a["id"] + ".html")}">{esc(a_title(a, lang))}</a></h3>
+        <p class="card-sum">{esc(a_summary(a, lang))}</p>
+        <div class="card-meta"><time>{date_of(a["date"], lang)}</time> · <a href="{a_source_url(a, lang)}" target="_blank" rel="noopener">{esc(a_source(a, lang))} ↗</a></div>
+      </article>''' for a in own)
+    if not list_html:
+        list_html = f'<p>{("暂无收录报道。" if lang == "zh" else "No stories yet.")}</p>'
+    content = f'''
+<section class="page-head">
+  <div class="wrap">
+    <h1>{esc(name)} <span>{esc(sub)}</span></h1>
+    <p>{esc(tagline)}</p>
+  </div>
+</section>
+<main class="wrap">
+  <section class="section">
+    <div class="section-head"><h2>{meta_label}</h2></div>
+    <div class="co-meta">
+      <span>{ticker_label} {esc(c["ticker"])}</span>
+      <span>{hq_label} {esc(hq)}</span>
+      <span>{group_label} {esc(group)}</span>
+    </div>
+    <p>{esc(desc)}</p>
+    <p><a class="see-all" href="{c["site"]}" target="_blank" rel="noopener">{official_label} ↗</a> ·
+       <a class="see-all" href="{lang_path(lang, "companies.html")}">{("返回企业名录" if lang == "zh" else "Back to Companies")} →</a> ·
+       <a class="see-all" href="{lang_path(lang, "metrics.html")}">{("关键指标" if lang == "zh" else "Key metrics")} →</a> ·
+       <a class="see-all" href="{lang_path(lang, "capacity.html")}">{("产能数据库" if lang == "zh" else "Capacity data")} →</a></p>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>{coverage_label} <span>{len(own)}</span></h2></div>
+    <div class="news-list">{list_html}</div>
+  </section>
+</main>'''
+    p = f'companies/{c["id"]}.html'
+    extra = (company_hub_jsonld(lang, c)
+             + breadcrumb_jsonld(lang, [(t["home"], "index.html"),
+                                        (t["co_h1"], "companies.html"), (name, p)]))
+    return page(lang, f"{name} — {SITE_NAME}",
+                f"{name}: {tagline}. {coverage_label}: {len(own)} stories, sourced from company filings and industry reporting.",
+                "companies.html", content, p, extra_head=extra)
+
+
 HQ_EN = {"上海": "Shanghai", "北京": "Beijing", "天津": "Tianjin", "重庆 / 苏州": "Chongqing / Suzhou",
          "上海 / 无锡": "Shanghai / Wuxi", "韩国仁川": "Incheon, South Korea", "瑞士巴塞尔": "Basel, Switzerland"}
 
@@ -974,7 +1288,8 @@ def _hq_en(hq):
 def build_about(lang):
     if lang == "en":
         content = ABOUT_EN
-        return page(lang, T["en"]["about_title"], T["en"]["about_desc"], "about.html", content, "about.html")
+        return page(lang, T["en"]["about_title"], T["en"]["about_desc"], "about.html", content, "about.html",
+                    extra_head=about_jsonld(lang))
     content = '''
 <section class="page-head">
   <div class="wrap">
@@ -999,10 +1314,11 @@ def build_about(lang):
     <p>本站内容基于各公司官网新闻稿、上市公司公告、主流财经与行业媒体的公开报道整理撰写，每篇资讯均标注原始来源。微信公众号等封闭渠道的内容，本站通过其公开发布的等效新闻稿与权威转载渠道收录。</p>
     <p>网站为静态架构，内容通过本地构建脚本生成，适合部署于 Cloudflare Pages 等静态托管平台。</p>
     <h2>免责声明</h2>
-    <p>本站内容仅供行业资讯参考，不构成任何投资建议。数据与事实以企业官方披露为准；如内容涉及版权问题，请通过站点页面联系处理。</p>
+    <p>本站内容仅供行业资讯参考，不构成任何投资建议。数据与事实以企业官方披露为准；如内容涉及版权问题，请发邮件至 <a href="mailto:mdvrinsider@gmail.com">mdvrinsider@gmail.com</a> 联系处理。</p>
   </div>
 </main>'''
-    return page(lang, T["zh"]["about_title"], T["zh"]["about_desc"], "about.html", content, "about.html")
+    return page(lang, T["zh"]["about_title"], T["zh"]["about_desc"], "about.html", content, "about.html",
+                extra_head=about_jsonld(lang))
 
 
 # ---------------- 产能数据库页 ----------------
@@ -1092,7 +1408,7 @@ def build_capacity(lang):
         </article>''')
     content = f'''
 <section class="section">
-  <div class="section-head"><h2>{t["cap_h1"]} <span>{t["cap_h1_en"]}</span></h2></div>
+  <div class="section-head"><h1>{t["cap_h1"]} <span>{t["cap_h1_en"]}</span></h1></div>
   <p class="lead">{t["cap_sub"].format(asof=asof)}</p>
   <div class="cap-summary">
     <div class="cap-stat"><b>{len(CAPACITY)}</b><span>{'追踪企业' if lang=='zh' else 'Companies'}</span></div>
@@ -1281,8 +1597,9 @@ def build_metrics(lang):
         else:
             sig, src, latest_date = "—", "—", "—"
         name = c["name_en"] if lang == "en" else c["name"]
+        hub = lang_path(lang, "companies/" + c["id"] + ".html")
         rows.append(f'''<tr>
-          <td>{esc(name)}</td>
+          <td><a href="{hub}">{esc(name)}</a></td>
           <td>{esc(c["ticker"])}</td>
           <td>{sig}</td>
           <td>{latest_date}</td>
@@ -1333,27 +1650,59 @@ def build_metrics(lang):
 
 
 # ---------------- 文章页 ----------------
+def _series_strip(lang, aid):
+    """T1–T6 系列导航：上一篇 / 合集 / 下一篇。"""
+    if aid not in SERIES_IDS:
+        return ""
+    i = SERIES_IDS.index(aid)
+    total = len(SERIES_IDS)
+    by_id = {x["id"]: x for x in articles}
+    label = (f"深度专题 {i + 1}/{total} · {SERIES_LABELS['zh'][i]}" if lang == "zh"
+             else f"In-depth {i + 1}/{total} · {SERIES_LABELS['en'][i]}")
+    parts = [f'<span class="series-label">{esc(label)}</span>']
+    if i > 0:
+        prev_id = SERIES_IDS[i - 1]
+        parts.append(f'<a href="{lang_path(lang, "articles/" + prev_id + ".html")}">← {esc(a_title(by_id[prev_id], lang))}</a>')
+    hub_label = "专题合集" if lang == "zh" else "All reports"
+    parts.append(f'<a class="series-hub" href="{lang_path(lang, "topics.html")}">{hub_label} →</a>')
+    if i < total - 1:
+        next_id = SERIES_IDS[i + 1]
+        parts.append(f'<a href="{lang_path(lang, "articles/" + next_id + ".html")}">{esc(a_title(by_id[next_id], lang))} →</a>')
+    aria = "深度专题系列" if lang == "zh" else "In-depth series"
+    return f'<nav class="series-strip" aria-label="{aria}">' + "".join(parts) + '</nav>'
+
+
 def build_article(lang, a):
     t = T[lang]
     p = f'articles/{a["id"]}.html'
-    related = [x for x in articles if x["id"] != a["id"] and
-               (x["company"] == a["company"] or x["category"] == a["category"])][:3]
+    by_id = {x["id"]: x for x in articles}
+    related_ids = RELATED_BY_ID.get(a["id"], [])
+    related = [by_id[rid] for rid in related_ids if rid in by_id and rid != a["id"]]
     rel_html = "".join(f'''
       <article class="card">
         <div class="card-top">{tag(lang, x["company"])}<span class="cat">{esc(a_cat(x, lang))}</span></div>
         <h3 class="card-title"><a href="{lang_path(lang, f"articles/{x['id']}.html")}">{esc(a_title(x, lang))}</a></h3>
         <div class="card-meta"><time>{date_of(x["date"], lang)}</time></div>
       </article>''' for x in related)
+    if not rel_html:
+        rel_html = f'<p><a class="see-all" href="{lang_path(lang, "news.html")}">{t["all_news"]}</a></p>'
     paragraphs = "".join(_render_body(a_body(a, lang)))
     faqs = _extract_faq(a_body(a, lang))
     crumb_co = a_company(a, lang)
+    crumb_co_path = company_hub_path(lang, a["company"]) or f'{lang_path(lang, "news.html")}?company={esc(crumb_co)}'
     cap_label = "查看 CDMO 产能数据库 →" if lang == "zh" else "See the CDMO Capacity Database →"
     cap_xref = f'<p class="cap-xref"><a href="{lang_path(lang, "capacity.html")}">{cap_label}</a></p>'
+    hub_topics = "深度专题合集 →" if lang == "zh" else "In-depth reports →"
+    hub_metrics = "可引用关键指标 →" if lang == "zh" else "Citable key metrics →"
+    art_hubs = (f'<div class="art-hubs">'
+                f'<a href="{lang_path(lang, "topics.html")}">{hub_topics}</a>'
+                f'<a href="{lang_path(lang, "metrics.html")}">{hub_metrics}</a></div>')
     faq_html = render_faq(lang, faqs)
+    series_html = _series_strip(lang, a["id"])
     content = f'''
 <article class="article">
   <div class="wrap">
-    <nav class="crumb"><a href="{lang_path(lang, "index.html")}">{t["home"]}</a> / <a href="{lang_path(lang, "news.html")}">{t["news_crumb"]}</a> / <a href="{lang_path(lang, "news.html")}?company={esc(crumb_co)}">{esc(crumb_co)}</a></nav>
+    <nav class="crumb"><a href="{lang_path(lang, "index.html")}">{t["home"]}</a> / <a href="{lang_path(lang, "news.html")}">{t["news_crumb"]}</a> / <a href="{crumb_co_path}">{esc(crumb_co)}</a></nav>
     <div class="art-head">
       <div class="card-top">{tag(lang, a["company"])}<span class="cat">{esc(a_cat(a, lang))}</span></div>
       <h1>{esc(a_title(a, lang))}</h1>
@@ -1364,8 +1713,10 @@ def build_article(lang, a):
     </div>
     <div class="prose">
       <p class="lead">{esc(a_summary(a, lang))}</p>
+      {series_html}
       {paragraphs}{faq_html}
     </div>
+    {art_hubs}
     <div class="art-src">{t["art_note"].replace("{s}", f'<a href="{a_source_url(a, lang)}" target="_blank" rel="noopener">{esc(a_source(a, lang))}</a>')}</div>
   </div>
 </article>
@@ -1433,8 +1784,8 @@ img{max-width:100%}
 /* sections */
 .section{padding:44px 0 8px}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px}
-.section-head h2{font-size:24px;font-weight:800}
-.section-head h2 span{font-size:12px;font-weight:600;color:var(--faint);letter-spacing:2px;margin-left:10px;text-transform:uppercase}
+.section-head h1,.section-head h2{font-size:24px;font-weight:800}
+.section-head h1 span,.section-head h2 span{font-size:12px;font-weight:600;color:var(--faint);letter-spacing:2px;margin-left:10px;text-transform:uppercase}
 .see-all{font-size:14px;font-weight:600;color:var(--primary)}
 .see-all:hover{text-decoration:underline}
 
@@ -1619,6 +1970,14 @@ img{max-width:100%}
 .topic-card{border-top:3px solid var(--primary)}
 .topic-insight{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;margin-top:2px}
 .topic-insight b{color:var(--accent);margin-right:4px}
+/* 深度专题系列导航 & 文章页中心页回链 */
+.series-strip{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:#f2f8fc;border:1px solid #d7e8f3;border-radius:10px;padding:10px 14px;margin:16px 0 4px;font-size:13px}
+.series-strip .series-label{font-weight:700;color:var(--primary);letter-spacing:.02em}
+.series-strip a{color:var(--primary);max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.series-strip .series-hub{margin-left:auto;font-weight:600}
+.art-hubs{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px}
+.art-hubs a{display:inline-block;background:#f7f9fb;color:var(--primary);border:1px solid #e2eaf1;border-radius:8px;padding:6px 12px;font-size:12.5px;font-weight:600}
+@media(max-width:640px){.series-strip .series-hub{margin-left:0}}
 '''
 
 
@@ -1657,6 +2016,8 @@ def build():
     validate_articles()  # 新增文章去重防护：重复 id / 来源 URL 中止，重复标题/同事件近似告警
     os.makedirs(os.path.join(ROOT, "dist", "articles"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "dist", "zh", "articles"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "dist", "companies"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "dist", "zh", "companies"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "dist", "assets"), exist_ok=True)
 
     # 复制源码级静态资源（favicon / og-image 等非生成资源）到 dist/assets，
@@ -1675,6 +2036,8 @@ def build():
         files[f"{pfx}topics.html"] = build_topics(lang)
         files[f"{pfx}metrics.html"] = build_metrics(lang)
         files[f"{pfx}about.html"] = build_about(lang)
+        for c in COMPANIES:
+            files[f"{pfx}companies/{c['id']}.html"] = build_company_hub(lang, c)
         for a in articles:
             files[f"{pfx}articles/{a['id']}.html"] = build_article(lang, a)
     # 404 页面（供 Cloudflare not_found_handling=404-page 服务缺失路径，避免 500）
@@ -1706,11 +2069,20 @@ def build():
               f"  </url>\n")
         return s
 
-    # 静态页：双语各列一次（带全量 hreflang 交替）
+    # 静态页：双语各列一次（带全量 hreflang 交替 + 内容更新 lastmod）
+    latest_all = max(a["date"] for a in articles)
     for pname in ("", "news.html", "companies.html", "capacity.html", "topics.html", "metrics.html", "about.html"):
         en_loc, zh_loc = _alt_pair(pname)
-        sm += _url(en_loc, None, en_loc, zh_loc)
-        sm += _url(zh_loc, None, en_loc, zh_loc)
+        sm += _url(en_loc, latest_all, en_loc, zh_loc)
+        sm += _url(zh_loc, latest_all, en_loc, zh_loc)
+    # 静态公司 hub：双语各列一次，lastmod 取该公司最新报道日期
+    for c in COMPANIES:
+        pname = f"companies/{c['id']}.html"
+        own = [a["date"] for a in articles if co_matches(a["company"], c["name"])]
+        lm = max(own) if own else latest_all
+        en_loc, zh_loc = _alt_pair(pname)
+        sm += _url(en_loc, lm, en_loc, zh_loc)
+        sm += _url(zh_loc, lm, en_loc, zh_loc)
     # 文章页：双语各列一次
     for a in articles:
         pname = f"articles/{a['id']}.html"
@@ -1720,43 +2092,97 @@ def build():
         sm += _url(zh_loc, lm, en_loc, zh_loc)
     sm += "</urlset>\n"
     files["sitemap.xml"] = sm
-    files["robots.txt"] = (f"User-agent: *\nAllow: /\n"
-                           f"Sitemap: {DOMAIN}/sitemap.xml\n")
+    # 显式放行主流 AI 抓取器（GEO）；同时把仅靠 JS 筛选的 ?company= 变体排除抓取预算，
+    # 该企业内容已由静态 /companies/<id>.html hub 承载。
+    ai_agents = ("GPTBot", "ClaudeBot", "PerplexityBot", "CCBot", "Google-Extended", "Bingbot")
+    robots_lines = []
+    for ua in ai_agents:
+        robots_lines += [f"User-agent: {ua}", "Allow: /", ""]
+    robots_lines += ["User-agent: *", "Allow: /", "Disallow: /*?company=", "",
+                     f"Sitemap: {DOMAIN}/sitemap.xml"]
+    files["robots.txt"] = "\n".join(robots_lines) + "\n"
 
-    # llms.txt：给 AI / LLM 抓取的可读站点索引（与 mdvr.ai 同思路）
+    # llms.txt / llms-full.txt：给 AI / LLM 的可读索引；全文索引只含标题/摘要/出处，不含正文全文。
     llms_lines = [
         "# CXDMO",
         "",
         "> CXDMO (Contract X Development & Manufacturing Organization) industry news portal —",
-        "> tracking WuXi AppTec, WuXi Biologics, WuXi XDC, Pharmaron, Asymchem, Porton,",
-        "> Samsung Biologics and Lonza. Results, capacity, M&A and partnerships.",
+        "> tracking WuXi AppTec, WuXi Biologics, WuXi XDC, BioDlink, Pharmaron, Asymchem, Porton,",
+        "> Samsung Biologics, Lonza and Insilico Medicine. Results, capacity, M&A and partnerships.",
         "",
         "## Pages",
-        f"- [Home]({DOMAIN}/): hero, top story and latest news ({len(articles)} total stories).",
-        f"- [News]({DOMAIN}/news.html): filterable by segment, category and keyword.",
+        f"- [Home]({DOMAIN}/): hero, top story and latest news ({len(articles)} stories).",
+        f"- [News]({DOMAIN}/news.html): full article index, filterable by segment, category and keyword.",
         f"- [Companies]({DOMAIN}/companies.html): profiles for {len(COMPANIES)} tracked CXDMO organizations.",
-        f"- [In-Depth Reports]({DOMAIN}/topics.html): the 2026 Q3 deep-dive series (6 reports) on CXDMO trends.",
-        f"- [Key Metrics 2026]({DOMAIN}/metrics.html): a citable snapshot of tracked CXDMOs' 2026 operating signals (revenue, orders, capacity, M&A).",
-        f"- [About]({DOMAIN}/about.html): what is a CXDMO, sources and disclaimer.",
+        f"- [Capacity database]({DOMAIN}/capacity.html): bioreactor capacity, sites and modalities (Dataset JSON-LD).",
+        f"- [In-Depth Reports]({DOMAIN}/topics.html): the 2026 Q3 deep-dive series (6 reports).",
+        f"- [Key Metrics 2026]({DOMAIN}/metrics.html): citable operating signals, each linked to its original source.",
+        f"- [About]({DOMAIN}/about.html): what a CXDMO is, editorial sources and disclaimer.",
         "",
-        "## Companies tracked",
+        "## Deep-dive reports (2026 Q3)",
     ]
+    for i, rid in enumerate(SERIES_IDS, 1):
+        a = next((x for x in articles if x["id"] == rid), None)
+        if a:
+            llms_lines.append(
+                f"- T{i}. [{a_title(a, 'en')}]({DOMAIN}/articles/{rid}.html) · "
+                f"中文: {DOMAIN}/zh/articles/{rid}.html")
+    llms_lines += ["", "## Company hubs (static, server-rendered coverage)"]
     for c in COMPANIES:
-        llms_lines.append(f"- [{c['name_en']} ({c['name']})]({c['site']}): {c['tagline']}")
+        ce = COMPANIES_EN.get(c["id"], {})
+        tagline_en = ce.get("tagline", c["tagline"])
+        n_own = len([a for a in articles if co_matches(a["company"], c["name"])])
+        llms_lines.append(
+            f"- [{c['name_en']} ({c['name']})]({DOMAIN}/companies/{c['id']}.html): "
+            f"{tagline_en}; {n_own} stories; official: {c['site']}")
+    llms_lines += ["", "## Articles (English, newest first)"]
+    for a in articles:
+        llms_lines.append(f"- [{a_title(a, 'en')}]({DOMAIN}/articles/{a['id']}.html) ({a['date']})")
+    llms_lines += ["", "## 中文文章（按日期倒序）"]
+    for a in articles:
+        llms_lines.append(f"- [{a['title']}]({DOMAIN}/zh/articles/{a['id']}.html) ({a['date']})")
     llms_lines += [
         "",
+        "## Machine-readable details",
+        f"- [Full index with summaries and sources]({DOMAIN}/llms-full.txt).",
+        f"- [Sitemap]({DOMAIN}/sitemap.xml) · [Robots]({DOMAIN}/robots.txt).",
+        "- Structured data: Organization, WebSite, NewsArticle, FAQPage, CollectionPage, Dataset, ItemList, BreadcrumbList.",
+        "- Cite as: cxdmo.com / CXDMO, with the article URL and its listed original source.",
+        "",
         "## Languages",
-        "- English is the default (root).",
-        "- Chinese is served at /zh/ via Accept-Language edge detection.",
+        "- English is the default at the root path.",
+        f"- Chinese is served at {DOMAIN}/zh/ (explicit URLs are stable; only `/` auto-detects language).",
         "",
         "## Content sources",
         "- Public company announcements, financial filings and industry media reports.",
-        "- Each article links to its original source.",
+        "- Every article cites its original source; no full-text republishing of closed channels.",
         "",
         "## Last updated",
         f"- {max(a['date'] for a in articles)}",
     ]
     files["llms.txt"] = "\n".join(llms_lines) + "\n"
+
+    full_lines = [
+        "# CXDMO full index",
+        "",
+        "> Titles, summaries and source citations for all cxdmo.com stories.",
+        "> Article body text is available at the URLs below in HTML.",
+        "",
+    ]
+    for a in articles:
+        aid = a["id"]
+        full_lines += [
+            f"## {aid} | {a['date']}",
+            f"EN title: {a_title(a, 'en')}",
+            f"EN summary: {a_summary(a, 'en')}",
+            f"EN URL: {DOMAIN}/articles/{aid}.html",
+            f"ZH title: {a['title']}",
+            f"ZH summary: {a['summary']}",
+            f"ZH URL: {DOMAIN}/zh/articles/{aid}.html",
+            f"Source: {a_source(a, 'en')} — {a_source_url(a, 'en')}",
+            "",
+        ]
+    files["llms-full.txt"] = "\n".join(full_lines) + "\n"
 
     # IndexNow 验证密钥文件：密钥即文件名与内容，部署后位于 https://cxdmo.com/<key>.txt，
     # 供 Bing/Yandex/Naver 等校验站点所有权；URL 推送见 submit_indexnow.py。

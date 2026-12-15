@@ -14,6 +14,36 @@ https://cxdmo.com/zh/companies.html
 https://cxdmo.com/topics.html
 https://cxdmo.com/zh/topics.html
 
+## 一之二、12/15 SEO/GEO 新增与强化页（建议优先重提，刷新结构化数据）
+# 静态公司 hub（10 家 × 2，服务端渲染全部报道，取代仅靠 JS 的 ?company= 深链）
+https://cxdmo.com/companies/wuxi-apptec.html
+https://cxdmo.com/zh/companies/wuxi-apptec.html
+https://cxdmo.com/companies/wuxi-biologics.html
+https://cxdmo.com/zh/companies/wuxi-biologics.html
+https://cxdmo.com/companies/wuxi-xdc.html
+https://cxdmo.com/zh/companies/wuxi-xdc.html
+https://cxdmo.com/companies/biodlink.html
+https://cxdmo.com/zh/companies/biodlink.html
+https://cxdmo.com/companies/pharmaron.html
+https://cxdmo.com/zh/companies/pharmaron.html
+https://cxdmo.com/companies/asymchem.html
+https://cxdmo.com/zh/companies/asymchem.html
+https://cxdmo.com/companies/porton.html
+https://cxdmo.com/zh/companies/porton.html
+https://cxdmo.com/companies/samsung-biologics.html
+https://cxdmo.com/zh/companies/samsung-biologics.html
+https://cxdmo.com/companies/lonza.html
+https://cxdmo.com/zh/companies/lonza.html
+https://cxdmo.com/companies/insilico.html
+https://cxdmo.com/zh/companies/insilico.html
+# 数据/LLM 入口（Dataset、CollectionPage、AboutPage、llms 索引已强化）
+https://cxdmo.com/metrics.html
+https://cxdmo.com/zh/metrics.html
+https://cxdmo.com/capacity.html
+https://cxdmo.com/zh/capacity.html
+https://cxdmo.com/llms.txt
+https://cxdmo.com/llms-full.txt
+
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
 # 12/14 默克 113 亿美元完成收购 Bio-Techne（史上第二大并购+上游工具整合/CDMO剥离镜像，2张官方图+对比表+FAQ，中英双语，优先提交）
 https://cxdmo.com/zh/articles/merck-biotechne-acquisition-2026.html

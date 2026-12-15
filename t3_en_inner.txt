@@ -2,7 +2,7 @@
         "title": "New-Molecule Q3 Reality Check: Which of TIDES / ADC / CGT Is Actually Booking Revenue",
         "summary": "Peptides, ADCs and CGT have been pitched as the 'second growth curve' of CDMO for three years. The 2026 Q3 reports hand the microphone back to the financials: WuXi's TIDES booked RMB 11.52bn in 9M, WuXi XDC posted RMB 3.70bn in H1 with orders +50-62%, while Hoyuan and Porton's CGT revenues together are under RMB 0.3bn and still loss-making. Who is booking real revenue, and who is still drawing on the whiteboard?",
         "source": "CXDMO Editorial (sourced from companies' 2026 Q3/interim reports, earnings announcements and investor-relations disclosures)",
-        "source_url": "https://cxdmo.com/research/2026-q3-new-molecule",
+        "source_url": "https://www.wuxiapptec.cn/news/wuxi-news/shbdem6jcwoulz2c82uz9qdh#tides",
         "body": [
             {"lead": "Peptides, ADCs and CGT — for three years these three 'new modalities' have been repeatedly framed as the CDMO industry's 'second growth curve.' After enough storytelling, the market now wants evidence. The 2026 Q3 and interim reports are exactly the moment the microphone is handed back to the numbers: some tracks have already turned orders into revenue, while others are still trading losses for capacity. This piece places all three tracks on the same 'realization' axis to see who is actually booking revenue."},
             {"h": "1. TIDES (peptides & oligonucleotides): the most certain revenue engine today"},
