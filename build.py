@@ -291,7 +291,7 @@ def seo_desc(desc, lang):
     return _clip_at_boundary(desc, 100 if lang == "zh" else 158, lang)
 
 
-def _render_body(body):
+def _render_body(body, lang="en"):
     """渲染文章正文：字符串 -> <p>；dict 块 -> 对应结构。
 
     支持的块：
@@ -304,6 +304,8 @@ def _render_body(body):
       {"quote": "引语", "by": "发言人"}          —— 引语块 <blockquote>
       {"table": {"caption":"...", "head":[...],  —— 对比表 <div class="tbl-wrap">
                  "rows":[[...],[...]], "notes":"..."}}
+      {"links": [{"text":"...", "id":"<文章id>"}, —— 正文语境化内链「延伸阅读」段
+                 ...]}
     """
     out = []
     for item in body:
@@ -365,6 +367,14 @@ def _render_body(body):
                 f'<table class="cmp">{thead_html}<tbody>{body_rows}</tbody></table>'
                 f"{notes_html}</div>"
             )
+        elif isinstance(item, dict) and item.get("links") is not None:
+            # 正文语境化内链：渲染成「延伸阅读」行内链接，指向站内文章
+            label = "延伸阅读：" if lang == "zh" else "Related reading: "
+            chips = " · ".join(
+                f'<a href="{lang_path(lang, "articles/" + lk["id"] + ".html")}">{esc(lk["text"])}</a>'
+                for lk in item["links"] if lk.get("id") and lk.get("text")
+            )
+            out.append(f'<p class="body-xref">{label}{chips}</p>')
         elif isinstance(item, dict) and item.get("p") is not None:
             out.append(f"<p>{esc(item['p'])}</p>")
         else:
@@ -1686,7 +1696,7 @@ def build_article(lang, a):
       </article>''' for x in related)
     if not rel_html:
         rel_html = f'<p><a class="see-all" href="{lang_path(lang, "news.html")}">{t["all_news"]}</a></p>'
-    paragraphs = "".join(_render_body(a_body(a, lang)))
+    paragraphs = "".join(_render_body(a_body(a, lang), lang))
     faqs = _extract_faq(a_body(a, lang))
     crumb_co = a_company(a, lang)
     crumb_co_path = company_hub_path(lang, a["company"]) or f'{lang_path(lang, "news.html")}?company={esc(crumb_co)}'
@@ -1868,6 +1878,9 @@ img{max-width:100%}
 .prose blockquote{margin:24px 0 26px;padding:16px 22px;background:var(--bg);border-left:3px solid var(--primary);border-radius:0 10px 10px 0}
 .prose blockquote p{margin:0;color:#2a3a47;font-size:16px;line-height:1.75}
 .prose blockquote footer{margin-top:10px;font-size:13px;color:var(--muted);font-weight:600}
+.prose .body-xref{margin:22px 0;padding:13px 16px;background:#f4f9fc;border:1px solid #dcebf5;border-left:3px solid var(--primary);border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.7;color:var(--muted)}
+.prose .body-xref a{color:#0a5c8c;font-weight:600;text-decoration:none;border-bottom:1px dotted #7fb0cf}
+.prose .body-xref a:hover{color:var(--primary-dark);border-bottom-style:solid}
 .prose ul{margin:0 0 18px 22px;color:#2a3a47}
 .prose li{margin-bottom:8px}
 .prose .tbl-wrap{margin:26px 0;overflow-x:auto}
