@@ -45,6 +45,13 @@ https://cxdmo.com/llms.txt
 https://cxdmo.com/llms-full.txt
 
 ## 二、最新 8 篇（新鲜度信号强，中英双语各一条）
+# 12/24 本批 3 篇（英矽智能宜兴 AI 自动化环肽平台+2张官方图 / 博腾生物 HL99 自体 T 细胞 IND 获批+冻存模型降本50%+2张官方图 / 三星生物 EGFR×c-MET 双抗 ADC+新型 TOP1 载荷官方示意图，中英双语，正文含 3 条延伸阅读内链，最新优先提交）
+https://cxdmo.com/zh/articles/insilico-yixing-cyclic-peptide-2026.html
+https://cxdmo.com/articles/insilico-yixing-cyclic-peptide-2026.html
+https://cxdmo.com/zh/articles/porton-hl99-ind-clearance-2026.html
+https://cxdmo.com/articles/porton-hl99-ind-clearance-2026.html
+https://cxdmo.com/zh/articles/samsung-bsadc-egfr-met-2026.html
+https://cxdmo.com/articles/samsung-bsadc-egfr-met-2026.html
 # 12/20 本批 3 篇（Lonza 收购 GeminiMab ADC 偶联平台 IP / BD×药明生物战略合作+3张官方实拍 / 英矽智能 ISM6200 滴眼液 PCC+2张官方图，中英双语，正文含 3 条延伸阅读内链，最新优先提交）
 https://cxdmo.com/zh/articles/lonza-geminimab-syndivia-2026.html
 https://cxdmo.com/articles/lonza-geminimab-syndivia-2026.html
@@ -191,4 +198,4 @@ https://cxdmo.com/articles/cdmo-monthly-2026-10.html
 
 # 四、sitemap 重新提交
 # GSC → 「站点地图」→ 确认 https://cxdmo.com/sitemap.xml 已提交且无错误 → 点「重新提交」
-# （当前共 350 条：158 篇×2 语言 + 20 静态公司 hub + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
+# （当前共 356 条：161 篇×2 语言 + 20 静态公司 hub + 7 静态页×2：index/news/companies/capacity/topics/metrics/about）
