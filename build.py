@@ -500,6 +500,49 @@ def company_hub_path(lang, company_raw):
     return lang_path(lang, f"companies/{cid}.html") if cid else None
 
 
+def _build_body_xref_map():
+    """每篇挑 2 条语境化正文内链，优先与 related 三卡互补（同公司/同赛道/专题相邻/时间邻近）。"""
+    result = {}
+    inbound = Counter()
+    for a in articles:
+        used = set(RELATED_BY_ID.get(a["id"], []))
+        ai = SERIES_IDS.index(a["id"]) if a["id"] in SERIES_IDS else -1
+        cid = company_hub_id(a["company"])
+
+        def score(x):
+            s = 0.0
+            if x["company"] == a["company"]:
+                s += 8
+            elif cid and company_hub_id(x["company"]) == cid:
+                s += 4
+            if x["category"] == a["category"]:
+                s += 4
+            xi = SERIES_IDS.index(x["id"]) if x["id"] in SERIES_IDS else -1
+            if ai >= 0 and xi >= 0:
+                s += 5 if abs(ai - xi) <= 2 else 2
+            gap = abs(_date_num(a["date"]) - _date_num(x["date"]))
+            if gap <= 30:
+                s += 3
+            elif gap <= 120:
+                s += 2
+            elif gap <= 365:
+                s += 1
+            if x["id"] in used:
+                s -= 100  # 正文内链尽量与底部 related 三卡互补，扩大内链覆盖面
+            s -= min(inbound[x["id"]], 12) * 0.4
+            s += _jitter(a["id"] + "|xref", x["id"])
+            return s
+
+        picks = sorted((x for x in articles if x["id"] != a["id"]), key=score, reverse=True)[:2]
+        result[a["id"]] = [x["id"] for x in picks]
+        for x in picks:
+            inbound[x["id"]] += 1
+    return result
+
+
+BODY_XREF_BY_ID = _build_body_xref_map()
+
+
 # ---- 语言上下文 ----
 T = {
     "zh": {
@@ -699,6 +742,13 @@ def org_website_jsonld(lang):
                 "url": f"{DOMAIN}/",
                 "logo": {"@type": "ImageObject", "url": OG_IMG},
                 "description": T[lang]["footer_about"],
+                "email": CONTACT_EMAIL,
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "contactType": "editorial",
+                    "email": CONTACT_EMAIL,
+                    "availableLanguage": ["en", "zh-CN"],
+                },
             },
             {
                 "@type": "WebSite",
@@ -707,6 +757,7 @@ def org_website_jsonld(lang):
                 "url": f"{DOMAIN}/",
                 "inLanguage": "en" if lang == "en" else "zh-CN",
                 "publisher": {"@id": f"{DOMAIN}/#organization"},
+                "copyrightNotice": "© 2026 cxdmo.com · CXDMO Insight",
             },
         ],
     }
@@ -758,6 +809,12 @@ def article_jsonld(lang, a):
         "articleSection": a_cat(a, lang),
         "keywords": f"{a_company(a, lang)}, {a_cat(a, lang)}, CXDMO",
         "isAccessibleForFree": True,
+        "speakable": {"@type": "SpeakableSpecification",
+                      "cssSelector": ["h1", ".prose .lead"]},
+        "isPartOf": [
+            {"@type": "WebSite", "@id": f"{DOMAIN}/#website"},
+            {"@type": "CollectionPage", "@id": f"{DOMAIN}{lang_path(lang, 'news.html')}#collection"},
+        ],
     }
     if src_url:
         article["citation"] = [src_url]
@@ -913,6 +970,7 @@ def page(lang, title, desc, active, content, p="index.html", extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0a5c8c">
 <meta name="author" content="CXDMO Editorial">
+{"" if p == "404.html" else '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">'}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical_path(lang, p)}">
@@ -990,10 +1048,13 @@ def friendly_links(lang):
 
 
 def tag(lang, company):
+    """追踪企业标签指向静态可索引 hub；其余标签渲染为纯文本，避免产生被 robots 禁止的 ?company= 内链。"""
     color = COMPANY_COLORS.get(company, "#5b6b7a")
     label = a_company({"company": company}, lang)
-    return (f'<a class="tag" href="{lang_path(lang, "news.html")}?company={esc(label)}" '
-            f'style="--tag-color:{color}">{esc(label)}</a>')
+    hub = company_hub_path(lang, company)
+    if hub:
+        return f'<a class="tag" href="{hub}" style="--tag-color:{color}">{esc(label)}</a>'
+    return f'<span class="tag" style="--tag-color:{color}">{esc(label)}</span>'
 
 
 def card(lang, a, featured=False):
@@ -1013,7 +1074,7 @@ def build_index(lang):
     head = articles[0]
     rest = articles[1:7]
     co_chips = "".join(
-        f'<a class="chip" href="{lang_path(lang, "news.html")}?company={esc(a_company({"company": c["name"]}, lang))}"'
+        f'<a class="chip" href="{lang_path(lang, "companies/" + c["id"] + ".html")}"'
         f' style="--tag-color:{COMPANY_COLORS.get(c["name"], "#0a5c8c")}">{esc(c["name_en"] if lang == "en" else c["name"])}</a>'
         for c in COMPANIES)
     industry = [a for a in articles if a["company"] == "行业观察"][:2]
@@ -1044,7 +1105,7 @@ def build_index(lang):
     <div class="card-grid two">{"".join(card(lang, a) for a in industry)}</div>
   </section>
   <section class="section">
-    <div class="section-head"><h2>{t["newdrug"]}{f' <span>{t["newdrug_en"]}</span>' if t["newdrug_en"] else ''}</h2><a class="see-all" href="{lang_path(lang, "news.html")}?company={esc("新药动态" if lang == "zh" else "New Drugs")}">{t["all_news"]}</a></div>
+    <div class="section-head"><h2>{t["newdrug"]}{f' <span>{t["newdrug_en"]}</span>' if t["newdrug_en"] else ''}</h2><a class="see-all" href="{lang_path(lang, "news.html")}">{t["all_news"]}</a></div>
     <div class="card-grid two">{"".join(card(lang, a) for a in newdrug)}</div>
   </section>
 </main>'''
@@ -1512,7 +1573,7 @@ def build_topics(lang):
     <ol class="topic-chain">{chain_html}</ol>
   </section>
   <section class="section">
-    <div class="section-head"><h2>{'六篇深度专题' if lang == 'zh' else 'Six Reports'}<span>{'6 Reports' if lang == 'zh' else 'The series'}</span></h2><a class="see-all" href="{lang_path(lang, 'news.html')}?cat={esc('深度专题' if lang == 'zh' else 'In-depth')}">{t["all_news"]}</a></div>
+    <div class="section-head"><h2>{'六篇深度专题' if lang == 'zh' else 'Six Reports'}<span>{'6 Reports' if lang == 'zh' else 'The series'}</span></h2><a class="see-all" href="{lang_path(lang, 'news.html')}">{t["all_news"]}</a></div>
     <div class="card-grid two">{''.join(cards)}</div>
   </section>
 </main>'''
@@ -1696,10 +1757,19 @@ def build_article(lang, a):
       </article>''' for x in related)
     if not rel_html:
         rel_html = f'<p><a class="see-all" href="{lang_path(lang, "news.html")}">{t["all_news"]}</a></p>'
-    paragraphs = "".join(_render_body(a_body(a, lang), lang))
+    body = list(a_body(a, lang))
+    if not any(isinstance(b, dict) and b.get("links") is not None for b in body):
+        xref_links = [
+            {"text": _clip_at_boundary(a_title(by_id[rid], lang), 24 if lang == "zh" else 44, lang),
+             "id": rid}
+            for rid in BODY_XREF_BY_ID.get(a["id"], []) if rid in by_id and rid != a["id"]
+        ]
+        if xref_links:
+            body.append({"links": xref_links})
+    paragraphs = "".join(_render_body(body, lang))
     faqs = _extract_faq(a_body(a, lang))
     crumb_co = a_company(a, lang)
-    crumb_co_path = company_hub_path(lang, a["company"]) or f'{lang_path(lang, "news.html")}?company={esc(crumb_co)}'
+    crumb_co_path = company_hub_path(lang, a["company"]) or lang_path(lang, "news.html")
     cap_label = "查看 CDMO 产能数据库 →" if lang == "zh" else "See the CDMO Capacity Database →"
     cap_xref = f'<p class="cap-xref"><a href="{lang_path(lang, "capacity.html")}">{cap_label}</a></p>'
     hub_topics = "深度专题合集 →" if lang == "zh" else "In-depth reports →"
@@ -2061,7 +2131,8 @@ def build():
     # sitemap（双语 + hreflang 交替 + 文章页 lastmod）
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
-          '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
+          '        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n'
+          '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n')
 
     def _alt_pair(pname):
         """给定路径（'' | 'news.html' | 'articles/x.html'），返回 (en_loc, zh_loc)。"""
@@ -2072,14 +2143,19 @@ def build():
         zh = f"{DOMAIN}/zh/{pname}" if pname else f"{DOMAIN}/zh/"
         return (en, zh)
 
-    def _url(loc, lastmod, en_loc, zh_loc):
+    def _url(loc, lastmod, en_loc, zh_loc, img=None, img_title=None):
         s = f"  <url>\n    <loc>{loc}</loc>\n"
         if lastmod:
             s += f"    <lastmod>{lastmod}</lastmod>\n"
         s += (f'    <xhtml:link rel="alternate" hreflang="en" href="{en_loc}"/>\n'
               f'    <xhtml:link rel="alternate" hreflang="zh-CN" href="{zh_loc}"/>\n'
-              f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en_loc}"/>\n'
-              f"  </url>\n")
+              f'    <xhtml:link rel="alternate" hreflang="x-default" href="{en_loc}"/>\n')
+        if img:
+            s += f"    <image:image>\n      <image:loc>{img}</image:loc>\n"
+            if img_title:
+                s += f"      <image:title>{esc(img_title)}</image:title>\n"
+            s += "    </image:image>\n"
+        s += "  </url>\n"
         return s
 
     # 静态页：双语各列一次（带全量 hreflang 交替 + 内容更新 lastmod）
@@ -2101,8 +2177,10 @@ def build():
         pname = f"articles/{a['id']}.html"
         en_loc, zh_loc = _alt_pair(pname)
         lm = date_iso(a["date"])
-        sm += _url(en_loc, lm, en_loc, zh_loc)
-        sm += _url(zh_loc, lm, en_loc, zh_loc)
+        sm += _url(en_loc, lm, en_loc, zh_loc,
+                   f"{DOMAIN}/assets/img/{a['id']}-en.png", a_title(a, "en"))
+        sm += _url(zh_loc, lm, en_loc, zh_loc,
+                   f"{DOMAIN}/assets/img/{a['id']}.png", a_title(a, "zh"))
     sm += "</urlset>\n"
     files["sitemap.xml"] = sm
     # 显式放行主流 AI 抓取器（GEO）；同时把仅靠 JS 筛选的 ?company= 变体排除抓取预算，
@@ -2128,9 +2206,15 @@ def build():
         f"- [News]({DOMAIN}/news.html): full article index, filterable by segment, category and keyword.",
         f"- [Companies]({DOMAIN}/companies.html): profiles for {len(COMPANIES)} tracked CXDMO organizations.",
         f"- [Capacity database]({DOMAIN}/capacity.html): bioreactor capacity, sites and modalities (Dataset JSON-LD).",
-        f"- [In-Depth Reports]({DOMAIN}/topics.html): the 2026 Q3 deep-dive series (6 reports).",
+        f"- [In-Depth Reports]({DOMAIN}/topics.html): the 2026 Q3 deep-dive series ({len(SERIES_IDS)} reports).",
         f"- [Key Metrics 2026]({DOMAIN}/metrics.html): citable operating signals, each linked to its original source.",
         f"- [About]({DOMAIN}/about.html): what a CXDMO is, editorial sources and disclaimer.",
+        "",
+        "## 中文入口 / Chinese entry points",
+        f"- [首页]({DOMAIN}/zh/): 中文首页与最新报道。",
+        f"- [资讯]({DOMAIN}/zh/news.html): 全部 {len(articles)} 篇中文报道。",
+        f"- [企业]({DOMAIN}/zh/companies.html): {len(COMPANIES)} 家追踪企业档案。",
+        f"- [产能数据库]({DOMAIN}/zh/capacity.html) · [深度专题]({DOMAIN}/zh/topics.html) · [关键指标]({DOMAIN}/zh/metrics.html) · [关于]({DOMAIN}/zh/about.html).",
         "",
         "## Deep-dive reports (2026 Q3)",
     ]
@@ -2146,7 +2230,8 @@ def build():
         tagline_en = ce.get("tagline", c["tagline"])
         n_own = len([a for a in articles if co_matches(a["company"], c["name"])])
         llms_lines.append(
-            f"- [{c['name_en']} ({c['name']})]({DOMAIN}/companies/{c['id']}.html): "
+            f"- [{c['name_en']} ({c['name']})]({DOMAIN}/companies/{c['id']}.html) · "
+            f"中文档案: {DOMAIN}/zh/companies/{c['id']}.html: "
             f"{tagline_en}; {n_own} stories; official: {c['site']}")
     llms_lines += ["", "## Articles (English, newest first)"]
     for a in articles:
@@ -2159,8 +2244,15 @@ def build():
         "## Machine-readable details",
         f"- [Full index with summaries and sources]({DOMAIN}/llms-full.txt).",
         f"- [Sitemap]({DOMAIN}/sitemap.xml) · [Robots]({DOMAIN}/robots.txt).",
-        "- Structured data: Organization, WebSite, NewsArticle, FAQPage, CollectionPage, Dataset, ItemList, BreadcrumbList.",
+        "- Structured data: Organization, WebSite, NewsArticle (speakable + citation), FAQPage, CollectionPage, Dataset, ItemList, BreadcrumbList.",
+        "- Sitemap includes hreflang alternates and per-article image URLs.",
         "- Cite as: cxdmo.com / CXDMO, with the article URL and its listed original source.",
+        "",
+        "## Citation conventions",
+        "- Each story is dated by publication date (ISO 8601) and names its original source with a direct URL.",
+        "- Financial figures follow the reporting currency and period stated by the issuer (e.g. CNY/RMB, USD, KRW);",
+        "  do not mix quarterly, nine-month and full-year figures without noting the period.",
+        "- When two figures look similar, the article text and FAQ clarify whether they refer to the same metric.",
         "",
         "## Languages",
         "- English is the default at the root path.",
@@ -2178,23 +2270,37 @@ def build():
     full_lines = [
         "# CXDMO full index",
         "",
-        "> Titles, summaries and source citations for all cxdmo.com stories.",
+        "> Titles, summaries, entity labels, FAQs and source citations for all cxdmo.com stories.",
         "> Article body text is available at the URLs below in HTML.",
         "",
     ]
     for a in articles:
         aid = a["id"]
+        en_faq = _extract_faq(a_body(a, "en"))
+        zh_faq = _extract_faq(a_body(a, "zh"))
         full_lines += [
             f"## {aid} | {a['date']}",
             f"EN title: {a_title(a, 'en')}",
             f"EN summary: {a_summary(a, 'en')}",
             f"EN URL: {DOMAIN}/articles/{aid}.html",
+            f"EN entity: {a_company(a, 'en')} | category: {a_cat(a, 'en')}",
             f"ZH title: {a['title']}",
             f"ZH summary: {a['summary']}",
             f"ZH URL: {DOMAIN}/zh/articles/{aid}.html",
+            f"ZH entity: {a_company(a, 'zh')} | category: {a_cat(a, 'zh')}",
             f"Source: {a_source(a, 'en')} — {a_source_url(a, 'en')}",
-            "",
         ]
+        if en_faq:
+            full_lines.append("EN FAQ:")
+            for f in en_faq[:5]:
+                full_lines.append(f"  Q: {f.get('q', '')}")
+                full_lines.append(f"  A: {f.get('a', '')}")
+        if zh_faq:
+            full_lines.append("中文 FAQ:")
+            for f in zh_faq[:5]:
+                full_lines.append(f"  Q: {f.get('q', '')}")
+                full_lines.append(f"  A: {f.get('a', '')}")
+        full_lines.append("")
     files["llms-full.txt"] = "\n".join(full_lines) + "\n"
 
     # IndexNow 验证密钥文件：密钥即文件名与内容，部署后位于 https://cxdmo.com/<key>.txt，
