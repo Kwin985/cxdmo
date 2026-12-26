@@ -3991,6 +3991,327 @@ ARTICLES_EN = {
         "source": 'Pharmaron Announcement No. 2026-083 (CNINFO, 2026-12-10)',
         "source_url": 'https://static.cninfo.com.cn/finalpage/2026-12-10/1225715640.PDF',
         "body": [{'lead': "FDA, HSA and Swissmedic approvals are already in place; revenue in the first nine months of 2026 was $92,400. Pharmaron's second ~$20M injection is a bet on how fast Singapore formulation capacity converts into orders."}, "Approved by Pharmaron's board on December 9 and disclosed on December 10, 2026 (Announcement No. 2026-083), the deal has PharmaGend Global Medical Services Pte. Ltd. — a Singapore-registered drug-product CDMO at 3 Tuas South Avenue 4 — issuing 32,102,728 Series A+ preferred shares for total proceeds of $39,999,999.08, primarily to expand production facilities and procure equipment and machinery for production modules.", 'Pharmaron (Hong Kong) International and a CMS Medical Venture entity each subscribe 16,051,364 shares for $19,999,999.54 in cash; Legend Fund and Rxilient Health waived their preemptive rights. The subscription price works out to roughly $1.25 per share, and closing remains subject to NDRC, MOFCOM and SAFE filings or approvals.', {'img': '/assets/img/pharmaron-singapore-pharmagend-2026/singapore-site.webp', 'caption': "PharmaGend's drug-product manufacturing site in Tuas Biomedical Park, Singapore (official photo from Pharmaron's website)"}, {'h': '$58.5M cumulative investment, largest shareholder — still off balance sheet'}, "This is Pharmaron's fifth capital injection into PharmaGend. It first invested $10.5 million in October 2023, followed by $7 million in September 2024 and $10.5 million each in March 2025 and January 2026, for $38.5 million to date. After closing, cumulative investment will reach $58,499,999.54 and the stake will rise from 31.98% to 35.77%, edging past CMS's 34.91% to become the largest shareholder.", "The filing is explicit, however, that Pharmaron will not obtain control and that PharmaGend will remain outside its consolidated statements; Series A+ shares carry the same rights and restrictions as Series A. The transaction is a related-party deal because Pharmaron's employee-representative director and CFO Gilbert Li Shing Chung sits on PharmaGend's board, and because Legend Fund's look-through controller Legend Capital employed former Pharmaron non-executive director Li Jiaqing until June 12, 2026. Director Li abstained and the board approved the motion 7-for-0 with 1 abstention.", {'h': 'The real ledger: credentials first, revenue still climbing'}, "PharmaGend's site traces back to the Tuas plant that Pharmaron, CMS and partners took over in December 2023 by leasing the building and buying equipment from Strides Pharma. Production resumed in August 2024 and US FDA approval followed in November 2024; in 2025 the site added an HSA Drug Manufacturing License, Swissmedic approval and an HSA GMP Certificate. PharmaGend's website lists oral solid dosage as its commercial platform today, with nasal sprays, creams/ointments and sterile injectables under expansion; according to CMS interim reporting and media coverage, the existing oral solid line has a ceiling of about 1.5 billion tablets per year and has completed engineering batches under tech-transfer and supply agreements.", {'table': {'caption': 'PharmaGend financials and deal terms (Pharmaron Announcement 2026-083)', 'head': ['Metric', 'FY2025 (audited)', '9M 2026 (unaudited)'], 'rows': [['Total assets', '$124.582M', '$128.417M'], ['Net assets', '$73.3195M', '$50.437M'], ['Revenue', '$0.7855M', '$0.0924M'], ['Net profit', '-$23.9694M', '-$23.6748M']], 'notes': 'Source: Pharmaron CNINFO filing. Related-party transactions with PharmaGend in 2026 to the disclosure date totalled RMB 2.8835 million excluding this capital increase.'}}, {'h': 'Why double down now: the dual-sourcing logic in Southeast Asia'}, 'The strategic logic is straightforward. Western drugmakers run API development and manufacturing in China, but may want formulation, packaging and regional supply in Southeast Asia; Tuas can take that finishing step. Partner CMS already has regional distribution and supply agreements of its own. Compared with building from greenfield, taking over an existing plant with FDA, HSA and Swissmedic credentials saves years of regulatory ramp-up.', "It is part of a wider pattern. WuXi XDC completed its first GMP delivery of bioconjugate drug substance and drug product from Singapore in November 2026, proving a Chinese CXDMO can execute client orders from an overseas base; WuXi Biologics has likewise combined a Hangzhou Xiaoshan acquisition with Irish capacity expansion for dual sourcing. Pharmaron's structure is lighter — a minority, non-consolidated stake rather than a wholly owned site — keeping capital commitments inside a joint venture.", "The risks are equally explicit in the filing: 9M 2026 revenue was just $92,400, the net loss reached $23.67 million, net assets fell from $73.32 million to $50.44 million, and the capital increase still awaits outbound-investment approvals. For CDMO watchers, those numbers are more informative than any 'Southeast Asia expansion' headline: regulatory credentials and lines can be built first, but revenue follows only after client tech transfer and firm purchase orders. Utilisation at Tuas over the next 12–24 months is the real test of this $58.5 million commitment.", {'links': [{'text': 'WuXi XDC Singapore completes first GMP delivery of bioconjugate DS and DP', 'id': 'wuxi-xdc-singapore-first-gmp-2026'}, {'text': 'Pharmaron Q3 2026 results and CDMO order momentum', 'id': 'pharmaron-q3-2026'}, {'text': "Global CDMO capacity versus China's outbound build-out", 'id': 'cxdmo-global-vs-china-2026'}]}, {'faq': [{'q': 'How much is Pharmaron investing and how does its stake change?', 'a': 'Pharmaron (Hong Kong) International will invest $19,999,999.54 for 16,051,364 Series A+ preferred shares, matching CMS. Cumulative investment rises to about $58.5 million and the stake moves from 31.98% to 35.77%, making Pharmaron the largest shareholder without control or consolidation.'}, {'q': 'What is the $40 million financing for?', 'a': "According to the filing, primarily expanding production facilities and procuring equipment and machinery for production modules — supporting the site's drug-product CDMO capabilities, including dosage forms beyond oral solids such as nasal sprays, creams/ointments and injectables."}, {'q': 'Is PharmaGend profitable yet?', 'a': "No; it remains in an investment phase. Pharmaron's filing reports FY2025 revenue of $0.7855 million and a net loss of $23.9694 million, and 9M 2026 revenue of $0.0924 million with a net loss of $23.6748 million; net assets declined to $50.437 million."}]}]
+    },
+    "bioxcellence-eur1b-orders-2026": {
+      "title": "Boehringer BioXcellence Books Over EUR 1 Billion in Biologics Contracts: Six New Customers, Supply Starting 2027",
+      "summary": "Boehringer Ingelheim's contract manufacturing arm BioXcellence signed long-term biologics agreements with six customers across Europe, Asia and the US worth over EUR 1 billion, spanning mammalian and microbial production from 2027.",
+      "source": "Boehringer Ingelheim",
+      "source_url": "https://www.boehringer-ingelheim.com/partnering/boehringer-ingelheim-bioxcellence/boehringer-ingelheim-bioxcellence-strengthens-biologics-portfolio",
+      "body": [
+        {
+          "lead": "On 9 December 2026, Boehringer Ingelheim BioXcellence announced long-term biologics manufacturing agreements with six new customers from Europe, Asia and the United States, with a cumulative contract value exceeding EUR 1 billion. Manufacturing services are scheduled to begin in 2027, while customer launches and planned commercial supply remain subject to regulatory approvals. It is one of the largest single order packages disclosed by a European biologics CDMO this year, and it brings a player long shadowed by its parent's in-house manufacturing into clear view."
+        },
+        {
+          "h": "What the EUR 1 billion package actually covers"
+        },
+        {
+          "p": "According to the official release, the six programmes combine additional business with existing partners and newly onboarded customers. They cover late-stage and commercial biologics across multiple molecule formats, primarily in oncology and immunology, and draw on both mammalian cell culture and microbial manufacturing within BioXcellence's global network. The business cites a track record of 49 marketed products and lists six reasons customers chose it: scientific expertise, relevant technology experience, speed to GMP manufacturing, responsiveness, close collaboration and flexibility."
+        },
+        {
+          "img": "/assets/img/bioxcellence-eur1b-orders-2026/g104-biberach.jpg",
+          "caption": "Two employees in cleanroom attire walk through Boehringer Ingelheim's G104 biologics production facility in Biberach, Germany (source: Boehringer Ingelheim)"
+        },
+        {
+          "h": "Why a pharma-owned CDMO won this cycle"
+        },
+        {
+          "p": "BioXcellence is not a stand-alone pure-play CDMO; it is Boehringer Ingelheim's externally offered contract manufacturing business, built on decades of producing the group's own innovative medicines. Running mammalian and microbial platforms inside one global network helps customers developing antibodies, fusion proteins and microbial-expressed molecules reduce cross-platform tech transfers and supplier overhead. Rather than competing on newly built capacity alone, BioXcellence sells an established quality system and a 49-product commercial delivery record."
+        },
+        {
+          "p": "The contract figure still needs careful reading: over EUR 1 billion is the cumulative nominal value of long-term agreements, not booked sales of approved medicines. Services start in 2027, and commercial supply depends on regulatory approvals. That distinction matches the yardstick applied in our coverage of Samsung Biologics' existing-contract add-ons: order value measures demand lock-in, while conversion depends on clinical and registration progress."
+        },
+        {
+          "table": {
+            "caption": "Recent order and expansion models among leading biologics CDMOs",
+            "head": [
+              "Company",
+              "Recent move",
+              "Disclosed scale",
+              "Growth logic"
+            ],
+            "rows": [
+              [
+                "Boehringer Ingelheim BioXcellence",
+                "9 Dec: six long-term customer agreements",
+                "Cumulative >EUR 1bn; services from 2027",
+                "Pharma-owned system plus mammalian/microbial dual platform"
+              ],
+              [
+                "Samsung Biologics",
+                "4 new contracts + 6 existing-contract increases in 2026",
+                "KRW 1.5869tn disclosed manufacturing orders; ~KRW 428.7bn add-ons",
+                "Existing-client volume expansion ~27% of annual orders"
+              ],
+              [
+                "Lonza",
+                "15 Dec: GeminiMab IP acquisition; 11 Dec: Visp small-molecule expansion",
+                "Deal value undisclosed",
+                "Locking ADC and small molecules via IP plus capacity"
+              ],
+              [
+                "WuXi Biologics",
+                "2 Dec: Hangzhou Xiaoshan integrated site acquisition",
+                "Drug substance capacity expected +20%; 21 drug product sites",
+                "M&A filling integrated DS/DP capacity"
+              ]
+            ],
+            "notes": "Currencies, reporting bases and disclosure dates differ; figures are not directly additive. All taken from official disclosures and previously published CXDMO coverage."
+          }
+        },
+        {
+          "h": "Three signals for the supply chain"
+        },
+        {
+          "p": "First, biologics outsourcing is shifting from single-modality antibody capacity to multi-format, dual-platform networks. Second, a delivery start in 2027 shows that GMP tech transfer and capacity reservation lead times remain long, leaving little room for late spot orders. Third, European incumbents compete on quality systems and delivery history rather than price, mirroring the growth divergence discussed in our global-versus-China CDMO analysis."
+        },
+        {
+          "links": [
+            {
+              "text": "27% of new orders from existing clients: Samsung Biologics contract add-ons",
+              "id": "samsung-existing-contract-addons-2026"
+            },
+            {
+              "text": "From capacity to technology: Lonza acquires all GeminiMab IP",
+              "id": "lonza-geminimab-syndivia-2026"
+            },
+            {
+              "text": "Global vs China CDMO: Q3 growth gap and order shifts",
+              "id": "cxdmo-global-vs-china-2026"
+            }
+          ]
+        },
+        {
+          "faq": [
+            {
+              "q": "Does the over EUR 1 billion figure equal recognised revenue?",
+              "a": "No. It is the cumulative nominal value of six long-term manufacturing agreements covering late-stage and commercial programmes. Services begin in 2027 and customer launches or commercial supply remain subject to regulatory approval."
+            },
+            {
+              "q": "How does BioXcellence differ from other large biologics CDMOs?",
+              "a": "It is Boehringer Ingelheim's contract manufacturing business built on the group's own production system, combining mammalian cell culture and microbial manufacturing in one global network, with a cited track record of 49 marketed products."
+            },
+            {
+              "q": "Why does a 2027 start date matter?",
+              "a": "Late-stage biologics require advance GMP tech transfer, process validation and slot reservation. A 2027 start indicates that lead times at leading facilities remain extended and near-term spot capacity is limited."
+            }
+          ]
+        }
+      ]
+    },
+    "schott-pharma-psm-45pct-2026": {
+      "title": "SCHOTT Pharma Takes 45% Stake in PSM: Packaging Leader Moves Into Aseptic Fill-Finish CDMO",
+      "summary": "SCHOTT Pharma acquired a 45% stake in German boutique CDMO PSM to pair pre-validated containment with low-loss aseptic fill-finish for high-value biologics, orphan drugs and small-to-medium batches.",
+      "source": "SCHOTT Pharma (EQS News)",
+      "source_url": "https://www.eqs-news.com/news/corporate/accelerating-go-to-market-for-biologics-schott-pharma-and-german-boutique-cdmo-psm-intensify-their-collaboration-on-aseptic-fill-and-finish-processes-for-specialty-drugs/8c4a322d-6151-4ba1-8a06-24c9396cccb7_en",
+      "body": [
+        {
+          "lead": "On 21 December 2026, SCHOTT Pharma, a leader in drug containment and delivery systems, announced the acquisition of a 45% stake in German aseptic fill-finish CDMO PSM. The purchase price was not disclosed. This is not a controlling acquisition but a capital tie-up between a container supplier and a boutique fill-finish CDMO: SCHOTT Pharma adds fill-finish expertise to its portfolio while PSM gains pre-validated packaging formats and faster access to new formats, shortening time-to-market for high-value biologics."
+        },
+        {
+          "h": "Two gaps connected by a 45% stake"
+        },
+        {
+          "p": "PSM GmbH is a family-owned CDMO based in Schiffweiler, Saarland, specialising in aseptic fill-finish of small and medium batches of high-value biopharmaceuticals in vials, prefilled syringes and cartridges, from clinical through commercial GMP supply. As an EU GMP Annex 1 compliant one-stop shop, it covers method and process development, analytics, aseptic filling, visual inspection, secondary packaging, GMP storage and GDP-compliant transport, with cold chain down to -70 degrees C and controlled 2-8 degrees C logistics."
+        },
+        {
+          "img": "/assets/img/schott-pharma-psm-45pct-2026/psm-schott-ceos.jpg",
+          "caption": "Bianca Bohrer, CEO of PSM (left), and Dr. Christian Mias, CEO of SCHOTT Pharma (right) (source: SCHOTT Pharma; photo by Johannes Schembs)"
+        },
+        {
+          "p": "For customers, the immediate practical change is that SCHOTT Pharma's glass and polymer prefilled syringes, glass vials and cartridges are already pre-installed on PSM's lines. Container selection and filling conditions defined in clinical phases can be scaled directly to commercial production, avoiding re-validation and delays from late packaging changes."
+        },
+        {
+          "h": "Why small batches have become a bottleneck for high-value biologics"
+        },
+        {
+          "quote": "Most CDMOs are perfectly positioned to manufacture large drug quantities for numerous patient populations. Yet, biological drugs are becoming increasingly individualized and tailored to specific patient groups. Therefore, pharmaceutical companies need partners to manufacture smaller batches without compromising quality and to reduce product losses in fill and finish to a minimum by design. This is what PSM stands for.",
+          "by": "Bianca Bohrer, CEO of PSM (SCHOTT Pharma official release, 21 Dec 2026)"
+        },
+        {
+          "p": "For orphan drugs and high-value biologics, every millilitre of drug substance is costly, so fill-finish rework or loss translates directly into commercial expense. SCHOTT Pharma CEO Christian Mias said pharmaceutical fill-and-finish is subject to strict regulatory requirements and described the collaboration as another building block in reducing complexity and saving time for customers. SCHOTT Pharma already offers Container Closure Integrity Testing and has worked with SmartSkin Technologies on filling-line efficiency; the PSM stake extends its service beyond small-sample filling into clinical and commercial batches."
+        },
+        {
+          "table": {
+            "caption": "Boutique small-batch fill-finish versus large-scale CDMO positioning",
+            "head": [
+              "Dimension",
+              "PSM (small/medium-batch boutique CDMO)",
+              "Large integrated CDMO (typical)"
+            ],
+            "rows": [
+              [
+                "Core batches",
+                "Orphan drugs, rare-disease therapies and high-value biologics in small/medium batches",
+                "Large commercial batches for broad patient populations"
+              ],
+              [
+                "Container fit",
+                "SCHOTT glass/polymer PFS, vials and cartridges pre-installed on lines",
+                "Multi-container compatibility; separate container and process validation"
+              ],
+              [
+                "Cold chain and loss",
+                "-70 degrees C GMP storage, 2-8 degrees C GDP transport, low-loss process design",
+                "Standardised large-scale lines with different changeover and small-batch loss constraints"
+              ],
+              [
+                "Clinical to commercial",
+                "Same partner and process scale-up, reducing tech transfer",
+                "Tech transfer often required between clinical and commercial sites"
+              ]
+            ],
+            "notes": "Comparison based on SCHOTT Pharma's 21 December 2026 official description of PSM's capabilities and market positioning; not a generalisation about all large CDMOs."
+          }
+        },
+        {
+          "h": "Redrawing the boundary between packaging and CDMO"
+        },
+        {
+          "p": "SCHOTT Pharma generated EUR 1,054 million in fiscal 2026 revenue across 17 manufacturing sites, more than 5,000 employees and over 1,800 customers; every minute more than 30,000 injections are packed in a SCHOTT Pharma product. The stake moves the company from selling containers toward container-plus-fill-process coordination, echoing Pharmaron's Singapore drug-product investment and Curia's sterile API expansion: formulation and fill-finish are becoming competitive moats in their own right. Notably, 45% is not a controlling stake, preserving PSM's short decision paths and flexible scheduling."
+        },
+        {
+          "links": [
+            {
+              "text": "Suzhou Porton clears EU QP audit across four modalities",
+              "id": "porton-suzhou-eu-qp-2026"
+            },
+            {
+              "text": "Curia's USD 28m sterile API expansion in Spain",
+              "id": "curia-sterile-api-spain-2026"
+            },
+            {
+              "text": "Pharmaron's Singapore PharmaGend equity increase and investment ledger",
+              "id": "pharmaron-singapore-pharmagend-2026"
+            }
+          ]
+        },
+        {
+          "faq": [
+            {
+              "q": "Does SCHOTT Pharma's 45% stake mean it controls PSM?",
+              "a": "No. The official announcement describes a 45% equity stake and deeper collaboration, with no purchase price disclosed and no announcement of control; PSM remains a family-owned company."
+            },
+            {
+              "q": "Why would a drug containment supplier invest in a fill-finish CDMO?",
+              "a": "For high-value biologics, container choice and filling conditions are tightly coupled. The stake gives SCHOTT Pharma fill-finish and low-loss process expertise while giving PSM early access to pre-validated formats, reducing customers' time-to-market."
+            },
+            {
+              "q": "What do PSM's -70 degrees C cold chain and Annex 1 compliance offer clients?",
+              "a": "Frozen drug substance handling, controlled thawing, aseptic filling and 2-8 degrees C GDP transport can run within one quality system, cutting transfer risk and product loss for small, high-value batches."
+            }
+          ]
+        }
+      ]
+    },
+    "shilpa-peptide-50m-raichur-2026": {
+      "title": "India's Shilpa CDMO Commits USD 50m to Peptide Capacity: 10 kL SPPS, First Commercial Line Due in December",
+      "summary": "Shilpa CDMO is investing USD 50 million in phases at Raichur Unit-I to add 10 kL of SPPS reactor capacity; its first commercial line, due to open in December 2026, is designed for up to one metric tonne a year.",
+      "source": "BioPharm International (Shilpa CDMO press release)",
+      "source_url": "https://www.biopharminternational.com/view/shilpa-cdmo-50-million-peptide-manufacturing-expansion-raichur-india",
+      "body": [
+        {
+          "lead": "Shilpa CDMO is deploying USD 50 million in phased investments to expand peptide manufacturing at its Unit-I campus in Raichur, Karnataka, adding 10 kL of solid-phase peptide synthesis (SPPS) reactor capacity. A fourth line dedicated to commercial manufacturing is scheduled to open in December 2026, with commercial supply ramping through 2027. Equipped with 500 L and 1,000 L reactors, the line is designed for annual output of up to one metric tonne, moving Indian peptide outsourcing from clinical scale into commercial tonne-scale supply."
+        },
+        {
+          "h": "10 kL SPPS and one tonne a year: the money goes to purification too"
+        },
+        {
+          "p": "The commercial line builds on three existing clinical-phase lines, with further 2 kL, 3 kL and 5 kL SPPS reactors planned in phases to create six parallel cGMP lines, one of them dedicated to cytotoxic peptide manufacturing. Downstream equipment is the real focal point: two 2-metre dynamic axial compression (DAC) columns, a preparative HPLC system rated at 10,000 litres per hour, 1,000 litres per hour nanofiltration and a 1,000-litre lyophiliser. The company explicitly frames the investment around peptide purification bottlenecks, which often constrain long-chain and complex peptides before reactor volume does."
+        },
+        {
+          "img": "/assets/img/shilpa-peptide-50m-raichur-2026/unit1-reactor.jpg",
+          "caption": "Reactor room in Unit 1 at Shilpa CDMO, Raichur, India (source: Shilpa CDMO press release image)"
+        },
+        {
+          "h": "Beyond GLP-1s, the bet is on complex peptide chemistry"
+        },
+        {
+          "p": "The expanded platform supports SPPS, liquid-phase peptide synthesis (LPPS) and hybrid SPPS plus LPPS routes across linear, cyclic and branched peptides, including unnatural and D-amino acids, lipidation, conjugation and radioligand peptides. The wider 34-acre campus also handles APIs, commercial linkers, HPAPIs across OEB 1-6 and peptide-drug conjugates, backed by a centralised distributed control system with integrated PAT and UV monitoring."
+        },
+        {
+          "quote": "Peptides are becoming one of the most important areas of pharmaceutical development, but the opportunity goes well beyond current GLP-1 demand. Innovator pipelines in oncology and rare diseases are producing increasingly sophisticated molecules and conjugates that require much greater expertise in route design, synthesis, purification and scale-up.",
+          "by": "Keshav Bhutada, CEO of Shilpa CDMO (company press release)"
+        },
+        {
+          "p": "Senior Vice President of CDMO Services Dipak Kalita added that longer peptides may shift from solid-phase synthesis to a hybrid fragment-based route as volumes grow, underlining why multi-route flexibility matters more than reactor volume alone. Shilpa CDMO launched in October 2026 as a dedicated complex-molecule brand of Shilpa Pharma Lifesciences, making this expansion its first major capacity move as a standalone brand."
+        },
+        {
+          "table": {
+            "caption": "Recent peptide commercial-capacity moves in China, Korea and India",
+            "head": [
+              "Company",
+              "Recent move",
+              "Disclosed scale",
+              "Strategic focus"
+            ],
+            "rows": [
+              [
+                "Shilpa CDMO (India)",
+                "Raichur Unit-I phased expansion; first commercial line due 12/2026",
+                "10 kL SPPS added; first line up to 1 tonne/year; six parallel cGMP lines at completion",
+                "GLP-1 plus complex peptides; Indian tonne-scale platform"
+              ],
+              [
+                "Asymchem (China)",
+                "Tianjin new-modality project",
+                "CNY 3.5bn investment; CNY 5.5bn across two deals in eight months",
+                "TIDES capacity build-out"
+              ],
+              [
+                "Samsung Biologics (Korea)",
+                "Tender offer for peptide leader PolyPeptide",
+                "97.66% of shares secured on 2 Nov 2026",
+                "Biologics major entering peptides"
+              ],
+              [
+                "WuXi AppTec (China)",
+                "Ongoing TIDES integrated capacity expansion",
+                "See CXDMO's T6 modality landscape report",
+                "One-stop CRDMO service premium"
+              ]
+            ],
+            "notes": "Disclosure bases differ (capex, reactor volume, equity share) and cannot be converted into a single capacity unit; all figures from company announcements and prior CXDMO coverage."
+          }
+        },
+        {
+          "h": "The real test after capacity lands"
+        },
+        {
+          "p": "The boundaries matter: Shilpa has not named customers, programmes or committed volumes, and has given no timeline for the later 2 kL, 3 kL and 5 kL reactors; the description of one of India's largest multi-tonne peptide capacities is the company's own characterisation. As Chinese, Korean and Indian peptide capacity comes online in overlapping windows, competition will shift from whether a company owns tonne-scale reactors to whether impurity control, purification yield and US/EU regulatory compliance hold up consistently. That matches our earlier conclusions on the two peptide businesses and the second half of the GLP-1 capacity race."
+        },
+        {
+          "links": [
+            {
+              "text": "The second half of the GLP-1 gold rush: from tonne-scale capacity to compliance",
+              "id": "peptide-glp1-cdmo-2026"
+            },
+            {
+              "text": "Two peptide businesses: API price war versus TIDES service premium",
+              "id": "peptide-two-businesses-2026"
+            },
+            {
+              "text": "Post-Q3 gold map: capacity and key data across new modalities",
+              "id": "cxdmo-modality-landscape-2026"
+            }
+          ]
+        },
+        {
+          "faq": [
+            {
+              "q": "How do 10 kL of SPPS capacity and one tonne per year relate?",
+              "a": "They are different measures. 10 kL is the phased addition of total SPPS reactor volume, while one tonne per year is the design ceiling of the first commercial line (500 L + 1,000 L reactors). Timelines and output for later reactors have not been disclosed."
+            },
+            {
+              "q": "Why does the company emphasise purification equipment?",
+              "a": "For long-chain and complex peptides, crude impurity profiles and preparative chromatography throughput often become the bottleneck before synthesis capacity. The first line adds two 2-metre DAC columns, 10,000 L/h preparative HPLC, 1,000 L/h nanofiltration and a 1,000 L lyophiliser."
+            },
+            {
+              "q": "What are the attraction and risk of Indian peptide capacity for global buyers?",
+              "a": "The attraction is cost, delivery speed and an established API export base; the risk is whether analytical quality, impurity control and regulatory compliance meet US/EU expectations consistently, and whether undisclosed anchor orders can support later reactor phases."
+            }
+          ]
+        }
+      ]
     }
 }
 

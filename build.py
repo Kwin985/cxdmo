@@ -47,6 +47,9 @@ COMPANY_COLORS = {
     "英矽智能": "#6a3aa0", "Insilico Medicine": "#6a3aa0",
     "行业观察": "#5b6b7a",
     "新药动态": "#b5179e",
+    "勃林格殷格翰 BioXcellence": "#0b5ea8",
+    "SCHOTT Pharma / PSM": "#7a2e8e",
+    "Shilpa CDMO": "#b45309",
 }
 
 # 文章 company（中文）→ 英文显示名
@@ -66,6 +69,9 @@ CO_EN = {
     "英矽智能": "Insilico Medicine",
     "行业观察": "Industry Insight",
     "新药动态": "New Drugs",
+    "勃林格殷格翰 BioXcellence": "Boehringer Ingelheim BioXcellence",
+    "SCHOTT Pharma / PSM": "SCHOTT Pharma / PSM",
+    "Shilpa CDMO": "Shilpa CDMO",
 }
 GROUP_EN = {"药明系": "WuXi Group", "国内 CXDMO": "Domestic", "海外前沿": "Global", "行业观察": "Insight", "新药动态": "New Drugs"}
 CAT_EN = {
