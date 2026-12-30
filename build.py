@@ -50,6 +50,8 @@ COMPANY_COLORS = {
     "勃林格殷格翰 BioXcellence": "#0b5ea8",
     "SCHOTT Pharma / PSM": "#7a2e8e",
     "Shilpa CDMO": "#b45309",
+    "FUJIFILM Toyama Chemical": "#0f766e",
+    "Vetter 斐特": "#1d4ed8",
 }
 
 # 文章 company（中文）→ 英文显示名
@@ -72,6 +74,8 @@ CO_EN = {
     "勃林格殷格翰 BioXcellence": "Boehringer Ingelheim BioXcellence",
     "SCHOTT Pharma / PSM": "SCHOTT Pharma / PSM",
     "Shilpa CDMO": "Shilpa CDMO",
+    "FUJIFILM Toyama Chemical": "FUJIFILM Toyama Chemical",
+    "Vetter 斐特": "Vetter Pharma",
 }
 GROUP_EN = {"药明系": "WuXi Group", "国内 CXDMO": "Domestic", "海外前沿": "Global", "行业观察": "Insight", "新药动态": "New Drugs"}
 CAT_EN = {
