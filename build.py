@@ -287,6 +287,20 @@ def _clip_at_boundary(text, limit, lang):
     return text[:limit - 1].rstrip(" ,;:，、；：") + "…"
 
 
+def _anchor_text(a, lang, variant=0):
+    """内链锚文本：取自然句读边界，不用硬截省略号；按 variant 变化长度以减少锚文本重复。"""
+    t = _clean_snippet(a_title(a, lang))
+    limit = (28, 36, 44)[variant % 3] if lang == "zh" else (48, 62, 78)[variant % 3]
+    if len(t) <= limit:
+        return t
+    marks = ("，", "、", "；", "：", "（", " / ", " | ") if lang == "zh" else (", ", "; ", ": ", " - ", " | ")
+    pos = max((t.rfind(m, 0, limit + 1) for m in marks), default=-1)
+    if pos >= max(8, limit * 0.55):
+        return t[:pos].rstrip(" ,;:，、；：/|-")
+    # 无自然边界时用完整标题而非硬切加省略号
+    return t
+
+
 def seo_title(title, lang):
     """保留品牌后缀，截断过长标题；实体词尽量留在前半段。"""
     title = _clean_snippet(title)
@@ -376,6 +390,14 @@ def _render_body(body, lang="en"):
                 f'<div class="tbl-wrap">{cap_html}'
                 f'<table class="cmp">{thead_html}<tbody>{body_rows}</tbody></table>'
                 f"{notes_html}</div>"
+            )
+        elif isinstance(item, dict) and item.get("inline_link") is not None:
+            # 正文靠前的语境衔接内链，避免所有内链堆在文末
+            il = item["inline_link"]
+            label = "相关报道：" if lang == "zh" else "Related coverage: "
+            out.append(
+                f'<p class="inline-xref">{label}'
+                f'<a href="{lang_path(lang, "articles/" + il["id"] + ".html")}">{esc(il["text"])}</a></p>'
             )
         elif isinstance(item, dict) and item.get("links") is not None:
             # 正文语境化内链：渲染成「延伸阅读」行内链接，指向站内文章
@@ -511,10 +533,16 @@ def company_hub_path(lang, company_raw):
 
 
 def _build_body_xref_map():
-    """每篇挑 2 条语境化正文内链，优先与 related 三卡互补（同公司/同赛道/专题相邻/时间邻近）。"""
+    """每篇挑 3 条语境化正文内链，与 related 三卡互补，并做入链均衡与零入链兜底。"""
     result = {}
     inbound = Counter()
+    # 手工写了 {"links":...} 的文章使用自己的语境化内链，不参与自动 xref 的选出/兜底
+    manual_ids = {a["id"] for a in articles
+                  if any(isinstance(b, dict) and b.get("links") is not None for b in a_body(a, "zh"))}
     for a in articles:
+        if a["id"] in manual_ids:
+            result[a["id"]] = []
+            continue
         used = set(RELATED_BY_ID.get(a["id"], []))
         ai = SERIES_IDS.index(a["id"]) if a["id"] in SERIES_IDS else -1
         cid = company_hub_id(a["company"])
@@ -539,14 +567,40 @@ def _build_body_xref_map():
                 s += 1
             if x["id"] in used:
                 s -= 100  # 正文内链尽量与底部 related 三卡互补，扩大内链覆盖面
-            s -= min(inbound[x["id"]], 12) * 0.4
+            s -= min(inbound[x["id"]], 15) * 0.65
             s += _jitter(a["id"] + "|xref", x["id"])
             return s
 
-        picks = sorted((x for x in articles if x["id"] != a["id"]), key=score, reverse=True)[:2]
+        picks = sorted((x for x in articles if x["id"] != a["id"]), key=score, reverse=True)[:3]
         result[a["id"]] = [x["id"] for x in picks]
         for x in picks:
             inbound[x["id"]] += 1
+
+    # 兜底：多轮迭代，若仍有文章从未被任何正文内链指向，从高入链 donor 中换出一条
+    # （要求被换出目标入链 >=2，避免制造新的零入链）。
+    by_id = {a["id"]: a for a in articles}
+    for _ in range(4):
+        zeros = [m["id"] for m in articles if inbound[m["id"]] == 0]
+        if not zeros:
+            break
+        for mid in zeros:
+            m = by_id[mid]
+            donors = sorted(
+                (a for a in articles if a["id"] != mid and a["id"] not in manual_ids),
+                key=lambda a: (0 if a["company"] == m["company"] or a["category"] == m["category"] else 1,
+                               inbound[a["id"]]),
+            )
+            for d in donors:
+                ids = result[d["id"]]
+                if mid in ids:
+                    break
+                ci = max(range(len(ids)), key=lambda i: inbound[ids[i]])
+                old = ids[ci]
+                if inbound[old] >= 2 and old != mid:
+                    inbound[old] -= 1
+                    ids[ci] = mid
+                    inbound[mid] += 1
+                    break
     return result
 
 
@@ -1365,10 +1419,21 @@ def _hq_en(hq):
     return HQ_EN.get(hq, hq)
 
 
+def _static_article_section(lang, label, en_label, items):
+    """静态页追加文章直达区块，强化静态页 → 文章的内链覆盖。"""
+    if not items:
+        return ""
+    return (f'<section class="section">'
+            f'<div class="section-head"><h2>{esc(label)}<span>{esc(en_label)}</span></h2>'
+            f'<a class="see-all" href="{lang_path(lang, "news.html")}">{T[lang]["all_news"]}</a></div>'
+            f'<div class="card-grid three">{"".join(card(lang, a) for a in items)}</div>'
+            f'</section>')
+
+
 # ---------------- 关于页 ----------------
 def build_about(lang):
     if lang == "en":
-        content = ABOUT_EN
+        content = ABOUT_EN.replace("</main>", _static_article_section(lang, "Latest coverage", "From the newsroom", articles[:6]) + "\n</main>")
         return page(lang, T["en"]["about_title"], T["en"]["about_desc"], "about.html", content, "about.html",
                     extra_head=about_jsonld(lang))
     content = '''
@@ -1398,6 +1463,7 @@ def build_about(lang):
     <p>本站内容仅供行业资讯参考，不构成任何投资建议。数据与事实以企业官方披露为准；如内容涉及版权问题，请发邮件至 <a href="mailto:mdvrinsider@gmail.com">mdvrinsider@gmail.com</a> 联系处理。</p>
   </div>
 </main>'''
+    content = content.replace("</main>", _static_article_section(lang, "最新报道", "Latest coverage", articles[:6]) + "\n</main>")
     return page(lang, T["zh"]["about_title"], T["zh"]["about_desc"], "about.html", content, "about.html",
                 extra_head=about_jsonld(lang))
 
@@ -1586,6 +1652,7 @@ def build_topics(lang):
     <div class="section-head"><h2>{'六篇深度专题' if lang == 'zh' else 'Six Reports'}<span>{'6 Reports' if lang == 'zh' else 'The series'}</span></h2><a class="see-all" href="{lang_path(lang, 'news.html')}">{t["all_news"]}</a></div>
     <div class="card-grid two">{''.join(cards)}</div>
   </section>
+  {_static_article_section(lang, '延伸深度阅读', 'Further reading', [a for a in articles if a['id'] not in SERIES_IDS][:6])}
 </main>'''
     title = ("深度专题合集 — CXDMO" if lang == "zh" else "In-Depth Reports — CXDMO")
     desc = t["site_desc"]
@@ -1769,13 +1836,18 @@ def build_article(lang, a):
         rel_html = f'<p><a class="see-all" href="{lang_path(lang, "news.html")}">{t["all_news"]}</a></p>'
     body = list(a_body(a, lang))
     if not any(isinstance(b, dict) and b.get("links") is not None for b in body):
-        xref_links = [
-            {"text": _clip_at_boundary(a_title(by_id[rid], lang), 24 if lang == "zh" else 44, lang),
-             "id": rid}
-            for rid in BODY_XREF_BY_ID.get(a["id"], []) if rid in by_id and rid != a["id"]
-        ]
-        if xref_links:
-            body.append({"links": xref_links})
+        xref_ids = [rid for rid in BODY_XREF_BY_ID.get(a["id"], [])
+                    if rid in by_id and rid != a["id"]]
+        if xref_ids:
+            # 第 1 条前置到导语之后（正文靠前），其余 2 条留文末延伸阅读
+            first = xref_ids[0]
+            inline_at = 1 if body and isinstance(body[0], dict) and body[0].get("lead") else 0
+            body.insert(inline_at, {"inline_link": {"id": first,
+                                                    "text": _anchor_text(by_id[first], lang, 0)}})
+            tail = [{"text": _anchor_text(by_id[rid], lang, i + 1), "id": rid}
+                    for i, rid in enumerate(xref_ids[1:])]
+            if tail:
+                body.append({"links": tail})
     paragraphs = "".join(_render_body(body, lang))
     faqs = _extract_faq(a_body(a, lang))
     crumb_co = a_company(a, lang)
@@ -1961,6 +2033,9 @@ img{max-width:100%}
 .prose .body-xref{margin:22px 0;padding:13px 16px;background:#f4f9fc;border:1px solid #dcebf5;border-left:3px solid var(--primary);border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.7;color:var(--muted)}
 .prose .body-xref a{color:#0a5c8c;font-weight:600;text-decoration:none;border-bottom:1px dotted #7fb0cf}
 .prose .body-xref a:hover{color:var(--primary-dark);border-bottom-style:solid}
+.prose .inline-xref{margin:14px 0;padding:9px 14px;background:#f8fbfd;border-left:2px solid #9dc6e0;border-radius:0 6px 6px 0;font-size:13px;line-height:1.65;color:var(--muted)}
+.prose .inline-xref a{color:#0a5c8c;font-weight:600;text-decoration:none;border-bottom:1px dotted #7fb0cf}
+.prose .inline-xref a:hover{color:var(--primary-dark);border-bottom-style:solid}
 .prose ul{margin:0 0 18px 22px;color:#2a3a47}
 .prose li{margin-bottom:8px}
 .prose .tbl-wrap{margin:26px 0;overflow-x:auto}
