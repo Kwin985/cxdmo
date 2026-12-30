@@ -84,6 +84,7 @@ CAT_EN = {
 }
 
 articles = sorted(ARTICLES, key=lambda a: a["date"], reverse=True)
+BUILD_DATE = _date.today().isoformat()
 
 # 2026 Q3 六篇深度专题的叙事顺序（T1→T6），用于系列互链与相关文章加权。
 SERIES_IDS = [
@@ -255,6 +256,27 @@ def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+_IMG_DIMS = {}
+
+
+def _img_dims(src):
+    """返回本地图片真实 width/height 属性，防止布局偏移（CLS）；读不到时返回空串。"""
+    if src in _IMG_DIMS:
+        return _IMG_DIMS[src]
+    dims = ""
+    if isinstance(src, str) and src.startswith("/assets/"):
+        p = os.path.join("assets", src[len("/assets/"):])
+        if os.path.exists(p):
+            try:
+                from PIL import Image
+                with Image.open(p) as im:
+                    dims = f' width="{im.width}" height="{im.height}"'
+            except Exception:
+                dims = ""
+    _IMG_DIMS[src] = dims
+    return dims
+
+
 # ---------------- SEO 摘要截断 ----------------
 # 仅作用于 <title>/meta description/og:title 等搜索与社交展示位，不改正文。
 # 英文目标 66 字符（含品牌后缀）、中文目标 42 字符；描述英文 158、中文 100。
@@ -349,11 +371,12 @@ def _render_body(body, lang="en"):
             cap_html = f'<figcaption>{esc(cap)}</figcaption>' if cap else ""
             out.append(
                 f'<figure class="art-img"><img src="{esc(item["img"])}" '
-                f'alt="{esc(cap)}" loading="lazy" decoding="async">{cap_html}</figure>'
+                f'alt="{esc(cap)}"{_img_dims(item["img"])} loading="lazy" decoding="async">{cap_html}</figure>'
             )
         elif isinstance(item, dict) and item.get("video"):
             v = item["video"]
             cover = esc(v.get("cover", ""))
+            cover_dims = _img_dims(v.get("cover", ""))
             url = esc(v.get("url", ""))
             cap = v.get("caption") or ""
             cap_html = (
@@ -368,7 +391,7 @@ def _render_body(body, lang="en"):
                 f'<figure class="art-video">'
                 f'<a class="video-link" href="{url}" target="_blank" rel="noopener" '
                 f'aria-label="{esc(cap)}">'
-                f'<img src="{cover}" alt="{esc(cap)}" loading="lazy" decoding="async">'
+                f'<img src="{cover}" alt="{esc(cap)}"{cover_dims} loading="lazy" decoding="async">'
                 f'<span class="play-btn" aria-hidden="true">▶</span>'
                 f'</a>{cap_html}</figure>'
             )
@@ -859,6 +882,7 @@ def article_jsonld(lang, a):
     article = {
         "@type": "NewsArticle",
         "@id": url + "#article",
+        "identifier": a["id"],
         "headline": a_title(a, lang),
         "description": a_summary(a, lang),
         "datePublished": date_iso(a["date"]),
@@ -882,6 +906,7 @@ def article_jsonld(lang, a):
     }
     if src_url:
         article["citation"] = [src_url]
+        article["sameAs"] = [src_url]
         article["isBasedOn"] = {"@type": "CreativeWork", "name": src_name, "url": src_url}
     if entity:
         article["about"] = [entity]
@@ -1005,6 +1030,9 @@ def page(lang, title, desc, active, content, p="index.html", extra_head=""):
     t = T[lang]
     # 搜索/社交展示位统一截断；正文与 JSON-LD 仍使用完整原始标题与摘要。
     title, desc = seo_title(title, lang), seo_desc(desc, lang)
+    # 首图（LCP 候选）立即加载，其余图片保持懒加载
+    if 'loading="lazy"' in content:
+        content = content.replace('loading="lazy"', 'loading="eager" fetchpriority="high"', 1)
     nav = "".join(
         f'<a href="{lang_path(lang, h)}"{" class=\"active\"" if h == active else ""}>{label}{f"<span>{en}</span>" if en else ""}</a>'
         for h, label, en in t["nav"])
@@ -1376,6 +1404,14 @@ def build_company_hub(lang, c):
       </article>''' for a in own)
     if not list_html:
         list_html = f'<p>{("暂无收录报道。" if lang == "zh" else "No stories yet.")}</p>'
+    peers = [x for x in COMPANIES if x["id"] != c["id"] and x["group"] == c["group"]]
+    peer_html = ""
+    if peers:
+        peer_links = " · ".join(
+            f'<a href="{lang_path(lang, "companies/" + x["id"] + ".html")}">'
+            f'{esc(x["name_en"] if lang == "en" else x["name"])}</a>' for x in peers)
+        peer_html = (f'<p class="peer-hubs"><b>{"同板块企业" if lang == "zh" else "Same segment"}</b>'
+                     f'{"：" if lang == "zh" else ": "}{peer_links}</p>')
     content = f'''
 <section class="page-head">
   <div class="wrap">
@@ -1392,6 +1428,7 @@ def build_company_hub(lang, c):
       <span>{group_label} {esc(group)}</span>
     </div>
     <p>{esc(desc)}</p>
+    {peer_html}
     <p><a class="see-all" href="{c["site"]}" target="_blank" rel="noopener">{official_label} ↗</a> ·
        <a class="see-all" href="{lang_path(lang, "companies.html")}">{("返回企业名录" if lang == "zh" else "Back to Companies")} →</a> ·
        <a class="see-all" href="{lang_path(lang, "metrics.html")}">{("关键指标" if lang == "zh" else "Key metrics")} →</a> ·
@@ -1655,7 +1692,9 @@ def build_topics(lang):
   {_static_article_section(lang, '延伸深度阅读', 'Further reading', [a for a in articles if a['id'] not in SERIES_IDS][:6])}
 </main>'''
     title = ("深度专题合集 — CXDMO" if lang == "zh" else "In-Depth Reports — CXDMO")
-    desc = t["site_desc"]
+    desc = ("2026 Q3 CXDMO 深度专题合集：从财报全景、上游设备、新分子兑现，到全球坐标、扩产周期与模态淘金，六篇报告串起完整产业链逻辑。"
+            if lang == "zh" else
+            "Six 2026 Q3 CXDMO deep-dive reports: earnings panorama, upstream equipment, new modalities, global shifts, capex cycle and modality capacity.")
     return page(lang, title, desc, "topics.html", content, "topics.html",
                 extra_head=topics_jsonld(lang))
 
@@ -1912,7 +1951,7 @@ STYLE = '''/* CXDMO 资讯站 样式 */
 body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-img{max-width:100%}
+img{max-width:100%;height:auto}
 
 /* header */
 .site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
@@ -2036,6 +2075,9 @@ img{max-width:100%}
 .prose .inline-xref{margin:14px 0;padding:9px 14px;background:#f8fbfd;border-left:2px solid #9dc6e0;border-radius:0 6px 6px 0;font-size:13px;line-height:1.65;color:var(--muted)}
 .prose .inline-xref a{color:#0a5c8c;font-weight:600;text-decoration:none;border-bottom:1px dotted #7fb0cf}
 .prose .inline-xref a:hover{color:var(--primary-dark);border-bottom-style:solid}
+.peer-hubs{margin:12px 0;font-size:13.5px;color:var(--muted)}
+.peer-hubs a{color:var(--primary);font-weight:600;text-decoration:none}
+.peer-hubs a:hover{text-decoration:underline}
 .prose ul{margin:0 0 18px 22px;color:#2a3a47}
 .prose li{margin-bottom:8px}
 .prose .tbl-wrap{margin:26px 0;overflow-x:auto}
@@ -2243,12 +2285,12 @@ def build():
         s += "  </url>\n"
         return s
 
-    # 静态页：双语各列一次（带全量 hreflang 交替 + 内容更新 lastmod）
+    # 静态页：双语各列一次（带全量 hreflang 交替；每次构建均刷新列表/内链，lastmod 用构建日）
     latest_all = max(a["date"] for a in articles)
     for pname in ("", "news.html", "companies.html", "capacity.html", "topics.html", "metrics.html", "about.html"):
         en_loc, zh_loc = _alt_pair(pname)
-        sm += _url(en_loc, latest_all, en_loc, zh_loc)
-        sm += _url(zh_loc, latest_all, en_loc, zh_loc)
+        sm += _url(en_loc, BUILD_DATE, en_loc, zh_loc)
+        sm += _url(zh_loc, BUILD_DATE, en_loc, zh_loc)
     # 静态公司 hub：双语各列一次，lastmod 取该公司最新报道日期
     for c in COMPANIES:
         pname = f"companies/{c['id']}.html"
@@ -2329,7 +2371,7 @@ def build():
         "## Machine-readable details",
         f"- [Full index with summaries and sources]({DOMAIN}/llms-full.txt).",
         f"- [Sitemap]({DOMAIN}/sitemap.xml) · [Robots]({DOMAIN}/robots.txt).",
-        "- Structured data: Organization, WebSite, NewsArticle (speakable + citation), FAQPage, CollectionPage, Dataset, ItemList, BreadcrumbList.",
+        "- Structured data: Organization, WebSite, NewsArticle (identifier, sameAs, speakable, citation), FAQPage, CollectionPage, Dataset, ItemList, BreadcrumbList.",
         "- Sitemap includes hreflang alternates and per-article image URLs.",
         "- Cite as: cxdmo.com / CXDMO, with the article URL and its listed original source.",
         "",
